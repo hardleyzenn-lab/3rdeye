@@ -1,0 +1,42 @@
+{
+  "name": "Service",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Customer email"
+    },
+    "service_type": {
+      "type": "string",
+      "description": "Type of service ordered"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "in_progress",
+        "completed"
+      ],
+      "default": "pending",
+      "description": "Current service status"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Reader notes"
+    },
+    "video_url": {
+      "type": "string",
+      "description": "Recorded video URL"
+    },
+    "meeting_link": {
+      "type": "string",
+      "description": "Live session link"
+    },
+    "completed_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date completed"
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "user"
+      ],
+      "default": "user"
+    },
+    "user_tier": {
+      "type": "number",
+      "description": "Paid tier: 1=Automated, 2=Live Chat, 3=Combo/Recorded, 4=Live Reader"
+    },
+    "subscription_active": {
+      "type": "boolean",
+      "description": "Whether user has an active subscription"
+    },
+    "subscription_id": {
+      "type": "string",
+      "description": "PayPal subscription ID"
+    },
+    "subscription_end_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Subscription expiry date"
+    }
+  },
+  "required": [
+    "user_tier",
+    "subscription_active",
+    "subscription_id",
+    "subscription_end_date"
+  ]
+}

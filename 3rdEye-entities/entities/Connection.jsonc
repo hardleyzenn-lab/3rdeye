@@ -1,0 +1,40 @@
+{
+  "name": "Connection",
+  "type": "object",
+  "properties": {
+    "owner_id": {
+      "type": "string",
+      "description": "User ID of the account owner"
+    },
+    "name": {
+      "type": "string",
+      "description": "Person's name"
+    },
+    "relationship": {
+      "type": "string",
+      "enum": [
+        "romantic_partner",
+        "ex",
+        "friend",
+        "family",
+        "coworker",
+        "other"
+      ],
+      "description": "Relationship type"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date",
+      "description": "Their date of birth (optional)"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Any notes about this person or connection"
+    }
+  },
+  "required": [
+    "owner_id",
+    "name",
+    "relationship"
+  ]
+}

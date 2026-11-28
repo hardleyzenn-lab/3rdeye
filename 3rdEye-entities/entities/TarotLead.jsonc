@@ -1,0 +1,97 @@
+{
+  "name": "TarotLead",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Visitor's name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Visitor's email"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Full name for reading"
+    },
+    "full_birth_name": {
+      "type": "string",
+      "description": "Full name as on birth certificate \u2014 used for Life Path Number"
+    },
+    "married_name": {
+      "type": "string",
+      "description": "Married or current legal name (optional)"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of birth"
+    },
+    "location": {
+      "type": "string",
+      "description": "Exact birth location: City, State/Province, Country"
+    },
+    "birth_time": {
+      "type": "string",
+      "description": "Birth time or Unknown"
+    },
+    "username": {
+      "type": "string",
+      "description": "Username for the reading"
+    },
+    "consent": {
+      "type": "boolean",
+      "description": "Consent to tarot reading"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "love",
+        "career",
+        "money",
+        "general"
+      ],
+      "description": "Reading category"
+    },
+    "sub_category": {
+      "type": "string",
+      "description": "Sub-category chosen within the category"
+    },
+    "initial_card": {
+      "type": "string",
+      "description": "Initial drawn card name"
+    },
+    "spread_cards": {
+      "type": "array",
+      "description": "3-card spread card names",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reading_summary": {
+      "type": "string",
+      "description": "AI-generated reading summary"
+    }
+  },
+  "required": [
+    "email"
+  ],
+  "rls": {
+    "create": {},
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

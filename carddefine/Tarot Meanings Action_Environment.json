@@ -1,0 +1,423 @@
+{
+  "cards": [
+    {
+      "card_number": "0",
+      "card_name": "The Fool",
+      "action": [
+        "Taking a spontaneous leap of faith or calculated risk.",
+        "Dropping mental baggage, over-analysis, or past hesitations.",
+        "Stepping out onto an uncharted path with a beginner's mind.",
+        "Starting fresh from square one without waiting for perfect conditions.",
+        "Acting with pure instinct, open curiosity, and unburdened freedom."
+      ],
+      "environment": [
+        "A wide-open, unpredictable, and experimental atmosphere.",
+        "An environment lacking rigid rules, where freedom of movement is high.",
+        "A fast-moving or untamed landscape full of raw potential and zero safety nets.",
+        "A setting where everyone is starting from scratch or breaking old molds."
+      ]
+    },
+    {
+      "card_number": "1",
+      "card_name": "The Magician",
+      "action": [
+        "Channeling focus and willpower",
+        "utilizing available tools",
+        "taking active initiative",
+        "pitching ideas with conviction"
+      ],
+      "environment": [
+        "An active workspace",
+        "an environment rich in resources and raw materials",
+        "a setting where intent instantly shapes results"
+      ]
+    },
+    {
+      "card_number": "2",
+      "card_name": "The High Priestess",
+      "action": [
+        "Moving in silence",
+        "gathering intelligence behind the scenes",
+        "trusting intuition",
+        "keeping secrets close to the chest"
+      ],
+      "environment": [
+        "A quiet, mysterious, or confidential setting",
+        "an environment filled with unspoken dynamics and hidden layers"
+      ]
+    },
+    {
+      "card_number": "3",
+      "card_name": "The Empress",
+      "action": [
+        "Nurturing growth",
+        "providing physical comfort and hospitality",
+        "cultivating a supportive atmosphere",
+        "allowing things to bloom organically"
+      ],
+      "environment": [
+        "A lush, fertile, comfortable environment",
+        "a welcoming home or creative space filled with natural abundance"
+      ]
+    },
+    {
+      "card_number": "4",
+      "card_name": "The Emperor",
+      "action": [
+        "Asserting firm control",
+        "setting strict boundaries",
+        "establishing rules and standard procedures",
+        "taking structural command"
+      ],
+      "environment": [
+        "A rigid, highly organized, and disciplined setting",
+        "an authoritative or corporate hierarchy governed by clear laws"
+      ]
+    },
+    {
+      "card_number": "5",
+      "card_name": "The Hierophant",
+      "action": [
+        "Operating within established systems",
+        "seeking formal mentorship",
+        "following tradition",
+        "adhering to institutional protocols"
+      ],
+      "environment": [
+        "A structured traditional institution",
+        "a classroom",
+        "a lineage-based setting",
+        "a community bound by shared collective dogmas"
+      ]
+    },
+    {
+      "card_number": "6",
+      "card_name": "The Lovers",
+      "action": [
+        "Making a critical choice aligned with personal ethics",
+        "committing deeply to a partner",
+        "harmonizing split priorities"
+      ],
+      "environment": [
+        "An intimate, high-stakes relational crossroad",
+        "an environment demanding alignment between personal values and external choices"
+      ]
+    },
+    {
+      "card_number": "7",
+      "card_name": "The Chariot",
+      "action": [
+        "Pushing through obstacles with sheer willpower",
+        "driving a project forward rapidly",
+        "maintaining tight discipline over conflicting forces"
+      ],
+      "environment": [
+        "A fast-paced, high-momentum competitive arena",
+        "an environment requiring constant steering against opposing pulls"
+      ]
+    },
+    {
+      "card_number": "8",
+      "card_name": "Strength",
+      "action": [
+        "De-escalating tensions with patience",
+        "showing grace under pressure",
+        "mastering emotional impulses through compassion"
+      ],
+      "environment": [
+        "A high-stress, volatile setting that requires calm emotional stamina, diplomacy, and non-violent composure"
+      ]
+    },
+    {
+      "card_number": "9",
+      "card_name": "The Hermit",
+      "action": [
+        "Stepping away from outer noise",
+        "taking a solo retreat",
+        "engaging in deep introspection",
+        "shining a quiet light on internal truth"
+      ],
+      "environment": [
+        "A solitary, quiet, and isolated setting far away from public chatter or external distractions"
+      ]
+    },
+    {
+      "card_number": "10",
+      "card_name": "Wheel of Fortune",
+      "action": [
+        "Adapting quickly to sudden shifts",
+        "seizing a turning point",
+        "rolling with changing momentum",
+        "releasing the need to control"
+      ],
+      "environment": [
+        "A volatile, fast-cycling environment characterized by sudden twists of fate, luck, and shifting market conditions"
+      ]
+    },
+    {
+      "card_number": "11",
+      "card_name": "Justice",
+      "action": [
+        "Evaluating facts objectively",
+        "signing contracts",
+        "demanding accountability",
+        "balancing accounts or legal agreements fairly"
+      ],
+      "environment": [
+        "A courtroom",
+        "a formal negotiation table",
+        "a structured environment governed by cause, effect, and strict rules"
+      ]
+    },
+    {
+      "card_number": "12",
+      "card_name": "The Hanged Man",
+      "action": [
+        "Surrendering control",
+        "pausing active effort",
+        "looking at a problem from an inverted or completely new perspective"
+      ],
+      "environment": [
+        "A state of forced or voluntary suspension",
+        "a project stall",
+        "a liminal space waiting for an internal paradigm shift"
+      ]
+    },
+    {
+      "card_number": "13",
+      "card_name": "Death",
+      "action": [
+        "Letting go of dead weight",
+        "executing a clean break",
+        "ending an outgrown cycle",
+        "making a definitive pivot"
+      ],
+      "environment": [
+        "A transformative landscape marked by absolute endings, radical restructuring, and the immediate clearing away of obsolete systems"
+      ]
+    },
+    {
+      "card_number": "14",
+      "card_name": "Temperance",
+      "action": [
+        "Blending opposing forces",
+        "maintaining a steady and moderate pace",
+        "exercising quiet patience",
+        "synthesizing different skill sets"
+      ],
+      "environment": [
+        "A balanced, harmonious, and experimental lab-like setting where things are calibrated with exact, peaceful precision"
+      ]
+    },
+    {
+      "card_number": "15",
+      "card_name": "The Devil",
+      "action": [
+        "Breaking free from toxic loops",
+        "confronting shadow habits",
+        "acknowledging where you feel trapped by your own choices"
+      ],
+      "environment": [
+        "A restrictive, seductive, or co-dependent environment driven by material temptations, heavy attachments, or \"golden handcuffs\""
+      ]
+    },
+    {
+      "card_number": "16",
+      "card_name": "The Tower",
+      "action": [
+        "Weathering a sudden disruption",
+        "letting go of crumbling illusions",
+        "rebuilding from scratch after a foundational collapse"
+      ],
+      "environment": [
+        "A volatile setting undergoing sudden shock, structural breakdown, or an unexpected crisis that shatters false security"
+      ]
+    },
+    {
+      "card_number": "17",
+      "card_name": "The Star",
+      "action": [
+        "Operating with vulnerable authenticity",
+        "healing after a storm",
+        "restoring faith",
+        "pouring continuous care into your work"
+      ],
+      "environment": [
+        "A peaceful, clear, and restorative atmosphere",
+        "a calm post-crisis sanctuary illuminated by quiet hope"
+      ]
+    },
+    {
+      "card_number": "18",
+      "card_name": "The Moon",
+      "action": [
+        "Navigating uncertainty by gut instinct",
+        "facing deep subconscious fears",
+        "proceeding with extreme caution through deception"
+      ],
+      "environment": [
+        "A murky, confusing, and deceptive environment where visibility is low, shadows distort reality, and illusions abound"
+      ]
+    },
+    {
+      "card_number": "19",
+      "card_name": "The Sun",
+      "action": [
+        "Operating with total transparency",
+        "celebrating success openly",
+        "expressing vibrant joy and uninhibited authenticity"
+      ],
+      "environment": [
+        "A bright, fully illuminated, and high-visibility public stage",
+        "a warm, safe, and flourishing garden free of shadows"
+      ]
+    },
+    {
+      "card_number": "20",
+      "card_name": "Judgement",
+      "action": [
+        "Evaluating past performance",
+        "forgiving old grievances",
+        "answering a higher calling",
+        "stepping up into a major life vocation"
+      ],
+      "environment": [
+        "A watershed moment of evaluation",
+        "a transformative awakening space",
+        "an environment ringing with clear, inescapable truth"
+      ]
+    },
+    {
+      "card_number": "21",
+      "card_name": "The World",
+      "action": [
+        "Successfully completing a massive cycle",
+        "integrating multiple streams into a unified whole",
+        "celebrating ultimate milestone achievement"
+      ],
+      "environment": [
+        "A fully integrated, self-sustaining global ecosystem or finished domain where everything comes together in cosmic harmony"
+      ]
+    }
+  ],
+  "spreads": [
+    {
+      "spread_number": 1,
+      "spread_name": "10-Card Deep Exploration Spread",
+      "sections": [
+        {
+          "section_name": "Left Column: The Foundation & Internal Landscape",
+          "positions": [
+            {
+              "position": "Card 1",
+              "title": "Current Situation",
+              "description": "The core anchor of the reading—what is happening right now."
+            },
+            {
+              "position": "Card 2",
+              "title": "Challenge",
+              "description": "The primary obstacle, friction point, or lesson crossing the current situation."
+            },
+            {
+              "position": "Card 3",
+              "title": "Need to Focus On",
+              "description": "Where to direct conscious energy, attention, or effort to navigate the present."
+            },
+            {
+              "position": "Card 4",
+              "title": "Your Past / Leaving",
+              "description": "What is fading out, completed, or being left behind to make room for what is next."
+            },
+            {
+              "position": "Card 5",
+              "title": "Strengths",
+              "description": "Personal assets, skills, or foundational support available to lean on."
+            }
+          ]
+        },
+        {
+          "section_name": "Right Column: The Future & External Dynamics",
+          "positions": [
+            {
+              "position": "Card 6",
+              "title": "Near Future",
+              "description": "The immediate next step or short-term event unfolding soon."
+            },
+            {
+              "position": "Card 7",
+              "title": "Advice",
+              "description": "Recommended action or mindset to adopt for the best possible outcome."
+            },
+            {
+              "position": "Card 8",
+              "title": "Environment",
+              "description": "External influences, surroundings, or people affecting the situation."
+            },
+            {
+              "position": "Card 9",
+              "title": "Hopes and Fears",
+              "description": "Underlying desires, anxieties, or expectations shaping perception."
+            },
+            {
+              "position": "Card 10",
+              "title": "Potential Outcome",
+              "description": "Long-term resolution or ultimate trajectory if current patterns continue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spread_number": 2,
+      "spread_name": "5-Card Core Spread",
+      "positions": [
+        {
+          "position": "Card 1",
+          "title": "Present / Theme",
+          "description": "Sets the anchor for the entire reading. Every other card anchors back to this energy; if heavy, the context shifts to navigation and resolution."
+        },
+        {
+          "position": "Card 2",
+          "title": "Past Influence",
+          "description": "What brought you to this door—residual momentum, past decisions, or established patterns actively bleeding into Card 1."
+        },
+        {
+          "position": "Card 3",
+          "title": "Root Cause / Hidden Factor",
+          "description": "The engine under the hood positioned directly below the Present, revealing subconscious motives, unacknowledged fears, or hidden dynamics."
+        },
+        {
+          "position": "Card 4",
+          "title": "Advice / Action",
+          "description": "Positioned above as an overarching guide on how to align your mindset or behavior to navigate Card 1 effectively."
+        },
+        {
+          "position": "Card 5",
+          "title": "Potential Outcome",
+          "description": "The projected destination based on your current vector if you follow the Advice (Card 4) and maintain momentum."
+        }
+      ]
+    },
+    {
+      "spread_number": 3,
+      "spread_name": "3-Card Quick Spread",
+      "positions": [
+        {
+          "position": "Card 1",
+          "title": "Who / What",
+          "description": "Pinpoints the central subject, key player, or dominant force currently active in the dynamic."
+        },
+        {
+          "position": "Card 2",
+          "title": "Action / Environment",
+          "description": "Describes the surrounding conditions, active pressures, or key behavior unfolding around Card 1."
+        },
+        {
+          "position": "Card 3",
+          "title": "Most Likely Outcome (Near Future)",
+          "description": "The immediate next evolution of the situation, reflecting low-resistance momentum as Card 1 acts within Card 2."
+        }
+      ]
+    }
+  ]
+}

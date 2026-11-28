@@ -1,0 +1,831 @@
+[
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single sprouting wand",
+      "leaves",
+      "cloud",
+      "hand",
+      "castle on hill",
+      "river",
+      "rolling hills",
+      "sky",
+      "leaf droplets"
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "two wands (one fixed, one held)",
+      "globe",
+      "standing man",
+      "castle battlements/ramparts",
+      "ocean",
+      "sailing ships",
+      "roses and lilies symbol",
+      "tunic"
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "three wands planted in ground",
+      "standing man back turned",
+      "headband",
+      "cape/cloak",
+      "ocean",
+      "ships",
+      "golden sky",
+      "cliff edge"
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "four wands tied with flower garland",
+      "canopy",
+      "two dancing women",
+      "flower wreaths",
+      "bouquet",
+      "castle/manor in background",
+      "crowd of people"
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "five crossed wands",
+      "five young men",
+      "colorful tunics",
+      "uneven ground",
+      "combat/sparring stance"
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single wand with laurel wreath (held)",
+      "five surrounding wands",
+      "mounted rider",
+      "white horse",
+      "horse blanket",
+      "laurel crown",
+      "crowd of supporters"
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single wand (held in defense)",
+      "six wands thrusting upward",
+      "standing man",
+      "mismatched boots/shoes",
+      "high cliff/hilltop"
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "eight sprouting wands",
+      "clear sky",
+      "river",
+      "green landscape",
+      "hill",
+      "flying wands/arrows"
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single wand (held)",
+      "eight wands standing like a fence/wall in background",
+      "wounded man",
+      "head bandage",
+      "tunic",
+      "green hill"
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "suit": "Wands",
+    "category": "Pip Card",
+    "visual_tags": [
+      "ten heavy wands",
+      "walking man bent over",
+      "city/town in background",
+      "red tunic",
+      "green fields"
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "suit": "Wands",
+    "category": "Court Card",
+    "visual_tags": [
+      "single sprouting wand",
+      "youth figure",
+      "feathered hat",
+      "tunic with salamander print",
+      "desert landscape",
+      "pyramids in background"
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "suit": "Wands",
+    "category": "Court Card",
+    "visual_tags": [
+      "single sprouting wand",
+      "armor",
+      "rearing horse",
+      "yellow tunic with black salamander print",
+      "red cloak",
+      "helmet plume",
+      "desert landscape",
+      "pyramids"
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "suit": "Wands",
+    "category": "Court Card",
+    "visual_tags": [
+      "single sprouting wand",
+      "sunflower",
+      "lion throne",
+      "black cat",
+      "queen",
+      "crown",
+      "yellow robe",
+      "mantle",
+      "green hills background"
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "suit": "Wands",
+    "category": "Court Card",
+    "visual_tags": [
+      "single sprouting wand",
+      "lion and salamander throne",
+      "king",
+      "crown",
+      "salamander necklace",
+      "red cape",
+      "yellow robe",
+      "lizard/salamander at foot"
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single upright sword",
+      "golden crown",
+      "palm branch",
+      "olive branch",
+      "cloud",
+      "hand",
+      "floating mountain peaks",
+      "blue sky"
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "two crossed swords",
+      "blindfolded seated woman",
+      "white dress",
+      "stone bench",
+      "calm sea/water",
+      "jagged rocks/islands",
+      "crescent moon"
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single heart",
+      "three piercing swords",
+      "rain clouds",
+      "rain streaks",
+      "gray sky"
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "three hanging wall swords",
+      "single sword lying beneath bench",
+      "knight effigy statue",
+      "stained-glass window (depicting a saint/figure)",
+      "stone tomb/bench",
+      "hands folded in prayer"
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "three picked-up swords",
+      "two dropped/ground swords",
+      "smiling man",
+      "two weeping/retreating figures",
+      "stormy clouds",
+      "sea shore"
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "six upright swords in boat",
+      "ferryman with pole",
+      "cloaked woman",
+      "small child",
+      "wooden rowboat",
+      "rippled water (foreground)",
+      "calm water (background)",
+      "distant shore"
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "five stolen swords in arms",
+      "two standing swords in ground",
+      "sneaking man looking back",
+      "military tents",
+      "encampment",
+      "yellow sky"
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "eight surrounding swords planted in mud",
+      "bound woman",
+      "blindfold",
+      "red cloth wraps",
+      "muddy pool of water",
+      "castle on cliff background"
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "nine hanging wall swords",
+      "sitting figure in bed",
+      "head in hands",
+      "carved bed frame (depicting a duel)",
+      "quilt with roses and astrological signs"
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "suit": "Swords",
+    "category": "Pip Card",
+    "visual_tags": [
+      "ten swords piercing figure's back",
+      "lying fallen man",
+      "red cloak/drape",
+      "calm sea",
+      "dark sky",
+      "yellow sunrise horizon"
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "suit": "Swords",
+    "category": "Court Card",
+    "visual_tags": [
+      "single held sword",
+      "standing youth figure",
+      "windy hair",
+      "tunic",
+      "flying birds",
+      "turbulent clouds",
+      "green hills"
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "suit": "Swords",
+    "category": "Court Card",
+    "visual_tags": [
+      "single sword raised in charge",
+      "galloping white horse",
+      "armor",
+      "red cloak",
+      "butterfly motif harness",
+      "wind-blown trees",
+      "jagged clouds"
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "suit": "Swords",
+    "category": "Court Card",
+    "visual_tags": [
+      "single upright sword",
+      "seated queen",
+      "butterfly carved throne",
+      "tassel at wrist",
+      "outstretched hand",
+      "clouds",
+      "single soaring bird"
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "suit": "Swords",
+    "category": "Court Card",
+    "visual_tags": [
+      "single upright sword",
+      "seated king",
+      "butterfly and crescent throne",
+      "purple robe",
+      "blue cape",
+      "pair of flying birds",
+      "calm sky"
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single cup",
+      "water streams",
+      "lily pad pond",
+      "dove",
+      "host/wafer",
+      "clouds",
+      "hand",
+      "upside-down 'M' or 'W'",
+      "water droplets"
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "two cups",
+      "winged lion",
+      "caduceus/staff",
+      "man",
+      "woman",
+      "floral wreath",
+      "red house",
+      "rolling hills"
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "three cups",
+      "three women",
+      "flower wreaths",
+      "grapes",
+      "harvested fruit",
+      "dancing figures"
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "three cups on grass",
+      "one floating cup",
+      "cloud",
+      "hand",
+      "sitting man",
+      "tree",
+      "crossed arms",
+      "green hill"
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "three spilled cups",
+      "two standing cups",
+      "cloaked figure",
+      "river",
+      "arch bridge",
+      "grey castle",
+      "dark cloak"
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "six cups filled with flowers",
+      "older child",
+      "younger child",
+      "stone courtyard",
+      "village house",
+      "armored guard in background"
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "seven cups on clouds",
+      "shadow figure",
+      "castle",
+      "jewels",
+      "laurel wreath",
+      "dragon",
+      "snake",
+      "human head",
+      "veiled figure"
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "eight stacked cups",
+      "walking figure",
+      "staff",
+      "red cloak",
+      "mountains",
+      "crescent moon",
+      "full moon eclipse",
+      "stream"
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "nine cups on curved table",
+      "seated man",
+      "red turban",
+      "folded arms",
+      "yellow arch background",
+      "bench"
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "suit": "Cups",
+    "category": "Pip Card",
+    "visual_tags": [
+      "ten cups in rainbow arch",
+      "man",
+      "woman",
+      "two dancing children",
+      "country cottage",
+      "river",
+      "green meadow",
+      "stream"
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "suit": "Cups",
+    "category": "Court Card",
+    "visual_tags": [
+      "single cup",
+      "fish popping out of cup",
+      "youth figure",
+      "beret/feathered hat",
+      "tunic with water lily print",
+      "wavy sea background"
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "suit": "Cups",
+    "category": "Court Card",
+    "visual_tags": [
+      "single golden cup",
+      "white horse",
+      "winged helmet",
+      "tunic with fish print",
+      "river",
+      "stream",
+      "cloak"
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "suit": "Cups",
+    "category": "Court Card",
+    "visual_tags": [
+      "ornate covered chalice/cup",
+      "shell throne",
+      "sea shore",
+      "pebbles",
+      "cherub carving",
+      "robes",
+      "water",
+      "sea waves"
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "suit": "Cups",
+    "category": "Court Card",
+    "visual_tags": [
+      "single golden cup",
+      "scepter",
+      "floating throne",
+      "jumping fish",
+      "sailing ship",
+      "necklace with fish pendant",
+      "turbulent sea waves"
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "single large golden pentacle coin",
+      "cloud",
+      "hand",
+      "floral garden archway",
+      "white lilies",
+      "red roses",
+      "mountain peaks",
+      "path",
+      "green grass"
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "two pentacles",
+      "infinity symbol (lemniscate) cord",
+      "juggling man",
+      "tall feather hat",
+      "rolling sea waves",
+      "two sailing ships"
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "three carved stone pentacles",
+      "young stone mason",
+      "chisel and mallet tools",
+      "monk/priest",
+      "nobleman/architect holding blueprint scroll",
+      "gothic cathedral archway"
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "four pentacles (one on crown, one held to chest, two under feet)",
+      "seated crowned figure",
+      "red cloak",
+      "stone bench",
+      "city skyline background"
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "two pentacles on stained glass",
+      "two impoverished figures (one on crutches, one cloaked)",
+      "snow",
+      "winter ground",
+      "church window"
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "six pentacles",
+      "merchant/wealthy figure",
+      "measuring scales",
+      "two kneeling beggars",
+      "red cloak",
+      "coins dropping from hand"
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "seven pentacles on lush vine bush",
+      "standing gardener figure",
+      "leaning hoe/shovel tool",
+      "field",
+      "boots",
+      "green landscape"
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "eight carved pentacles (some mounted on wood, one on workbench)",
+      "seated craftsman figure",
+      "hammer tool",
+      "chisel",
+      "bench",
+      "red tunic",
+      "distant town/castle line"
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "nine pentacles on berry vines",
+      "elegant woman",
+      "hooded falcon/bird of prey",
+      "gloved hand",
+      "yellow hat",
+      "manor house estate background",
+      "snail"
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "suit": "Pentacles",
+    "category": "Pip Card",
+    "visual_tags": [
+      "ten pentacles arranged in Tree of Life pattern",
+      "multi-generational family (elderly man, woman, man, young child)",
+      "two white dogs",
+      "stone archway",
+      "family crest",
+      "estate background"
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "suit": "Pentacles",
+    "category": "Court Card",
+    "visual_tags": [
+      "single golden pentacle held carefully in hands",
+      "standing youth figure",
+      "green tunic",
+      "red scarf turban",
+      "plowed field",
+      "trees",
+      "distant mountains"
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "suit": "Pentacles",
+    "category": "Court Card",
+    "visual_tags": [
+      "single golden pentacle held in hand",
+      "knight on dark heavy plow horse",
+      "full armor",
+      "red helmet plume",
+      "plowed field",
+      "green horizon"
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "suit": "Pentacles",
+    "category": "Court Card",
+    "visual_tags": [
+      "single golden pentacle held in lap",
+      "seated queen",
+      "fruit and goat-carved throne",
+      "lush floral background",
+      "rabbit in foreground",
+      "trees",
+      "stream"
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "suit": "Pentacles",
+    "category": "Court Card",
+    "visual_tags": [
+      "single golden pentacle held on knee",
+      "scepter",
+      "bull-carved throne",
+      "vine and grape robes",
+      "castle estate background",
+      "flowers",
+      "armor boots"
+    ]
+  }
+]

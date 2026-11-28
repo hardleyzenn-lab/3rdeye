@@ -1,0 +1,39 @@
+{
+  "name": "Reading",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "User ID"
+    },
+    "session_id": {
+      "type": "string",
+      "description": "Session ID for linking before login"
+    },
+    "spread_type": {
+      "type": "number",
+      "description": "Number of cards in spread"
+    },
+    "category": {
+      "type": "string",
+      "description": "Reading category"
+    },
+    "cards": {
+      "type": "array",
+      "description": "Cards drawn",
+      "items": {
+        "type": "object"
+      }
+    },
+    "full_interpretation": {
+      "type": "object",
+      "description": "AI interpretation result"
+    },
+    "is_locked": {
+      "type": "boolean",
+      "description": "Whether reading is locked behind subscription",
+      "default": true
+    }
+  },
+  "required": []
+}

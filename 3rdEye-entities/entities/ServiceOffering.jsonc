@@ -1,0 +1,79 @@
+{
+  "name": "ServiceOffering",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "description": "Stable identifier used by secure checkout"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name"
+    },
+    "price": {
+      "type": "number",
+      "description": "One-time price in USD \u2014 the server-side source of truth"
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Emoji icon shown on the card"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description shown under the name"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "What is included"
+    },
+    "allows_reading_assignment": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether an admin may attach a Reading to an order of this service"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Highlights the card as most popular"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Only active offerings can be purchased"
+    },
+    "sort_order": {
+      "type": "number",
+      "description": "Display order (ascending)"
+    }
+  },
+  "required": [
+    "code",
+    "name",
+    "price"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

@@ -1,0 +1,799 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "archetype": "The Divine Innocent / The Hero",
+    "number_meaning": "It isn't #1 because #1 represents the first intentional step of creation. Zero is the unformed cipher—the circle of infinity, pure unmanifest potential, and the realm of spirit before it enters physical space.",
+    "symbol_meanings": {
+      "The White Dog": "Dogs represent primal instinct and loyalty. The white color signifies pure, uncorrupted motivation. He isn't barking to attack; he is an eager guide leaping at the Fool's heels, nudging him forward or warning him of the threshold between the conscious and subconscious mind.",
+      "The Cliff's Edge & Mountains": "The high precipice shows that the Fool stands between the familiar world and the unknown depth. The distant, snow-capped peaks in the background show the cold, high spiritual truths he has yet to climb, starting all the way down in the valley of physical experience.",
+      "The Small Bundle & Rose": "He carries a tiny sack on a stick—meaning he travels light, unburdened by past regrets, dogmas, or material baggage. The white rose in his left hand shows pure, innocent desire, held gently without gripping.",
+      "The Sun & Tunic": "The bright yellow sun behind him is divine favor illuminating his path. His patterned tunic (often adorned with wheels or flowers) reflects the dormant seeds of life experiences that will unfold as he walks the deck."
+    },
+    "connection_to_archetype": ""
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "archetype": "The Alchemist / Manifestor",
+    "number_meaning": "One is the spark, conscious initiation, and willful unity. Unlike 0—which is pure unformed potential waiting on the cliff—1 is the moment energy focuses into a single point of intent and says, \"I am going to make something happen.\"",
+    "symbol_meanings": {
+      "The Four Suit Symbols on the Table": "Wands, cups, swords, and pentacles sit laid out in front of him. This shows you don't have to wait for missing pieces or wish for magic from nowhere—you already have fire/drive, emotion/intuition, intellect/words, and material/practical tools right in front of you to work with.",
+      "One Hand Raised, One Hand Pointed Down": "He acts as a conductor or bridge between above and below—drawing down ideas, inspiration, or higher intent and grounding them into physical reality rather than leaving them floating in your head.",
+      "The Infinity Symbol & Ouroboros": "The infinity loop above his head and the snake eating its tail (often worn as a belt) point to continuous, self-sustaining creative energy and cyclical renewal—manifestation isn't a one-time fluke when you understand how energy loops back into creation."
+    },
+    "connection_to_archetype": "He is The Alchemist / Manifestor because he takes raw thought, focus, and available tools and deliberately shapes them into tangible results."
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "archetype": "The Divine Feminine / Oracle",
+    "number_meaning": "Two is duality, polarity, reflection, and stepping back from pure outer action (1). Instead of pushing forward or forcing an outcome, 2 creates space to compare, feel, and notice what is happening beneath the surface.",
+    "symbol_meanings": {
+      "Seated Between Black and White Pillars": "The dark and light pillars frame opposing forces—light and dark, conscious and unconscious, active and receptive, yes and no. Sitting between them means she isn't trapped on one side or reacting impulsively; she holds the tension of opposites in stillness.",
+      "The Veil & Scroll": "Truth isn't always out in the open or loud. The patterned curtain/veil behind her represents the boundary between what is visible and what is hidden, while the scroll (often labeled TORA or hidden wisdom) shows deeper knowledge that comes through quiet observation and inner discernment rather than force.",
+      "The Crescent Moon & Flowing Water": "A crescent moon under her feet and water flowing behind the veil tie her to emotional tides, intuition, cycles, and the subconscious mind—things you sense and read rather than measure with a ruler."
+    },
+    "connection_to_archetype": "She is The Divine Feminine / Oracle because she accesses inner knowing, reads unspoken dynamics, and trusts stillness when outward action isn't the answer."
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "archetype": "The Great Mother / Creatrix",
+    "number_meaning": "Three is birth, creative expression, and fertile multiplication. In numerology, 3 happens when 1 (initiation/spark) and 2 (receptivity/reflection) come together to produce something living and real.",
+    "symbol_meanings": {
+      "Lush Landscape, Grain, and Flowing Water": "Surrounding nature, ripening crops, and moving water show life growing naturally and abundantly. Nothing here is forced or stiff—it's an environment where seeds are watered, fed, and allowed to bloom.",
+      "Comfort, Cushions, and Flowing Robes": "Unlike rigid, armor-heavy authority, her relaxed posture and soft, flowing garments show ease, physical comfort, warmth, and sensory richness—receiving and nurturing life without constant strain.",
+      "Venus / Earth Symbolism": "Her connection to love, beauty, and physical nourishment grounds spiritual or creative ideas into real-world comfort, care, and tangible growth."
+    },
+    "connection_to_archetype": "She is The Great Mother / Creatrix because she embodies organic creation, warmth, emotional and physical nourishment, and abundance bearing fruit."
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "archetype": "The Father / Sovereign",
+    "number_meaning": "Four is foundation, stability, containment, and boundaries—like four walls holding up a roof or four legs keeping a table steady. Once creation grows (3), 4 is what gives it shape and durability so it doesn't scatter or collapse.",
+    "symbol_meanings": {
+      "The Stone Throne & Ram Carvings": "Solid stone signals permanence, weight, and unshakeable structure—he isn't blowing in the wind. Ram heads on the throne tie into bold drive, headstrong authority, and commanding leadership backed by strength.",
+      "The Orb and Scepter": "The orb represents the structured world/domain under his order, and the scepter represents active rule and executive command. Together they show authority that governs through law, standards, and clear limits.",
+      "Upright, Firm Posture & Armor": "His straight, composed stance shows self-discipline, emotional control, and accountability—leading through structure and clear boundaries rather than mood swings."
+    },
+    "connection_to_archetype": "He is The Father / Sovereign because he builds lasting order, sets firm boundaries, and protects what has been created through discipline and structure."
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "archetype": "The Mentor / Traditionalist",
+    "number_meaning": "Five breaks the neat, closed stability of 4. In progression, after you build your own four-cornered structure (4), 5 introduces friction, movement, adaptation, and outside systems—forcing you to interact with broader rules, traditions, and teachings.",
+    "symbol_meanings": {
+      "Seated Between Pillars with Crossed Keys": "The two pillars echo a sacred doorway or institution, and the crossed keys symbolize access to established teachings, spiritual lineage, and time-tested doctrine.",
+      "Raised Hand in Blessing & Two Followers": "His hand gesture and the two figures kneeling before him show instruction, mentorship, and passing knowledge down. It highlights learning the shared language, ethics, or structure of a group or tradition.",
+      "Ceremonial Robes & Triple Crown": "Formal vestments and layered crowns point to institutional authority, ritual, and collective belief systems—showing how individual lives get shaped by tradition and shared values."
+    },
+    "connection_to_archetype": "He is The Mentor / Traditionalist because he connects the individual to established wisdom, formal teaching, and collective frameworks—while also raising the question of whether those rules still fit your truth."
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "archetype": "The Partner / Dual Choice",
+    "number_meaning": "Six represents harmony, synthesis, balance, and conscious choice. After being schooled by societal rules and traditions in 5, 6 is where you step forward as an individual to make personal choices based on what you truly love, value, and desire.",
+    "symbol_meanings": {
+      "The Dual Figures (Adam and Eve)": "Standing naked and unashamed before each other, they represent raw vulnerability, radical honesty, and the union of opposing forces (masculine/feminine, conscious/subconscious, active/receptive). Nakedness shows having zero hidden agendas or emotional armor.",
+      "The Two Trees (Life & Knowledge)": "Behind the woman stands a tree bearing fruit and wrapped by a serpent, signaling the subconscious, instinct, and temptation. Behind the man stands a tree of twelve flames, signaling conscious passion, drive, and spiritual energy. Together, they show that a true union requires integrating both primal desire and conscious direction.",
+      "The Angel (Raphael) & The Sun": "Archangel Raphael hovers above in a cloud, extending a blessing over a blazing yellow sun. This shows that true alignment isn't just a physical or surface attraction—it is a higher spiritual blessing that occurs when your heart and mind align with your core values."
+    },
+    "connection_to_archetype": "This is The Partner / Dual Choice because it depicts the moment of critical choice: choosing paths, partners, and moral alignments that honor your authentic self rather than relying on external conditioning."
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "archetype": "The Hero Victorious / Warrior",
+    "number_meaning": "Seven represents mastery, triumph, focused determination, and movement. Having chosen your direction in 6, 7 is the momentum required to drive through obstacles and conquer the physical world through sheer force of will.",
+    "symbol_meanings": {
+      "The Black and White Sphinxes": "Resting in front of the chariot are two sphinxes—one black, one white—pulling in opposite directions. They represent dualities: emotion vs. logic, wild instinct vs. restraint, light vs. dark. Notice there are no reins holding them; the driver controls these pulling, contradictory forces entirely through mental focus and willpower.",
+      "The Armor & Star-Covered Canopy": "The driver wears heavy armor decorated with crescent moons and geometric symbols, under a blue canopy covered in white stars. The armor shows boundary setting and self-protection in the battlefield of life, while the starry canopy connects his worldly drive back to divine inspiration.",
+      "Standing (Not Sitting) inside a Square Chariot": "He doesn't sit lazily on a throne; he stands upright inside a solid, stone square chariot. The square represents earth and physical structure. He is actively steering his destiny through real-world action rather than sitting back."
+    },
+    "connection_to_archetype": "This is The Hero Victorious / Warrior because it shows how inner discipline and focused willpower harness wild, opposing energies to drive forward and claim victory."
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "archetype": "The Compassionate Warrior",
+    "number_meaning": "Eight represents internal authority, infinite resilience, balance, and quiet power. After pushing through outer obstacles with force in 7, 8 shifts to inner maturity: real power doesn't come from aggressive control, but from quiet self-mastery.",
+    "symbol_meanings": {
+      "The Woman & The Lion": "A gentle maiden in a white dress calmly closes or strokes the open jaw of a roaring red lion. The lion represents raw primal instincts, wild passions, ego, and rage. Rather than using weapons, chains, or violence to subdue the beast, she tames it through patience, gentleness, and non-violent compassion.",
+      "The Infinity Symbol (Lemniscate)": "Just like on The Magician, an infinity loop hovers over her head. In 1, it was the power to manifest out in the world; here in 8, it represents the boundless, infinite endurance of spiritual strength over physical force.",
+      "The White Dress & Floral Garlands": "Her white robe symbolizes pure intent, while the chains of roses binding her to the lion represent the gentle, beautiful bond created when you embrace and integrate your shadow self rather than trying to suppress it."
+    },
+    "connection_to_archetype": "This is The Compassionate Warrior because it proves that true strength isn't muscle or aggression—it is emotional composure, patience, and mastering your own ego through love."
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "archetype": "The Wise Elder / Seeker",
+    "number_meaning": "Nine represents culmination, introspection, and wisdom gathered before a major cycle completes. Having mastered outer conquest (7) and inner composure (8), 9 requires you to step away from all external noise to find your own fundamental truth.",
+    "symbol_meanings": {
+      "The Solitary Figure on the Mountain Peak": "He stands alone on a cold, snow-capped mountain peak wrapped in a gray cloak. The high peak shows he has climbed far above the chaos of the valley below, while the gray cloak represents wisdom, neutrality, and stepping away from worldly distractions.",
+      "The Lantern with a Six-Pointed Star": "In his right hand, he holds up a glowing lantern. Inside it shines a six-pointed star (the Seal of Solomon). He doesn't light up the whole mountain; he only illuminates the immediate next step, showing that wisdom isn't knowing every future detail, but trusting the light you have right now.",
+      "The Staff in His Left Hand": "He leans on a wooden staff (the staff of the patriarch/seeker). It grounds him on slippery slopes, representing the personal experience and self-reliance he uses to support his journey."
+    },
+    "connection_to_archetype": "He is The Wise Elder / Seeker because he embodies soul-searching, quiet solitude, and looking inward to become your own beacon of light rather than following the crowd."
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "archetype": "The Fated Wheel / Weaver",
+    "number_meaning": "Ten is the completion of a major cycle (reducing to 1: 1+0=1), representing fate, karma, complete wheels, and inevitable turning points. Coming out of the solitude of 9, 10 brings you back to the realization that life operates in cycles and change is the only constant.",
+    "symbol_meanings": {
+      "The Great Wheel & Hebrew/Alchemical Letters": "The central wheel is inscribed with the letters T-A-R-O (or ROTA, TORA), interspaced with the Hebrew letters for Yahweh (YHVH), alongside alchemical symbols for mercury, sulfur, water, and salt. This shows that divine law, hidden order, and natural alchemy govern all life shifts.",
+      "The Rising Sphinx, Hermanubis, and Typhon": "Atop the wheel sits a blue sphinx holding a sword, representing balance and wisdom at the center. Ascending on the right is Hermanubis (rising luck/evolution), while descending on the left is Typhon, a snake-like creature (downward cycles/involution). This highlights that what goes up must come down, and vice versa.",
+      "The Four Winged Creatures in the Corners": "In the four corners sit an angel, an eagle, a lion, and a bull—each winged and reading a holy book. They represent the four fixed astrological signs (Aquarius, Scorpio, Leo, Taurus) and the four elements, staying calm and studying eternal truth while the wheel of fate spins in the middle."
+    },
+    "connection_to_archetype": "This is The Fated Wheel / Weaver because it represents karma, destiny, and learning to stay centered while life's external circumstances spin through ups and downs."
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "archetype": "The Impartial Judge",
+    "number_meaning": "Eleven (reducing to 2: 1+1=2) represents higher master alignment, objective truth, and absolute balance. Coming after the turning cycles of the Wheel of Fortune (10), 11 demands accountability: every cause produces its exact effect, and past actions must be brought into balance with truth.",
+    "symbol_meanings": {
+      "The Impartial Seated Figure & Purple Veil": "Seated between two stone pillars (much like the High Priestess), she sits before a purple curtain representing higher spiritual sovereignty and wisdom. She isn't driven by passion, bias, or anger; she sits with calm, unyielding posture to deliver objective truth.",
+      "The Scales in the Left Hand": "In her left (receptive/intuitive) hand, she holds a balanced set of golden scales. This shows weighing facts, intent, and karma to determine what is truly fair, equal, and honest.",
+      "The Upright Sword in the Right Hand": "In her right (active) hand, she holds a double-edged sword pointed straight up to the sky. The double edge signifies that truth cuts both ways—exposing deception on one side while holding you accountable on the other—and its vertical angle shows decisive, unwavering judgment.",
+      "The Square Gem on Her Crown & Exposed Red Robes": "The small square on her crown and the red tunic underneath her mantle signal structured physical reality and energetic conviction guided by clear law."
+    },
+    "connection_to_archetype": "She is The Impartial Judge because she embodies cause and effect, karmic alignment, objective truth, and total accountability."
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "archetype": "The Enlightened Surrender",
+    "number_meaning": "Twelve (reducing to 3: 1+2=3) represents creative surrender, inversion, and shifting perspective. When logic, laws, and effort hit an impasse in 11, 12 shows that further forcing will not work; progress comes only by surrendering control and viewing the world upside down.",
+    "symbol_meanings": {
+      "Suspended Upside Down by One Foot": "He hangs suspended from a T-shaped living wooden gallows (a Tau cross), tied only by his right ankle. He is not forced or tortured; his posture is relaxed, showing that this pause and sacrifice are entirely voluntary.",
+      "The Halo of Light Around His Head": "Bright golden light shines around his head like a halo. By sacrificing outer momentum and hanging upside down, his mind receives enlightened insights, sudden downloads, and radical clarity that normal posture could never reveal.",
+      "The Inverted Triangle & Crossed Legs": "His leg forms a figure \"4\" and his arms form an inverted triangle pointing down. This geometry shows bringing high spiritual energy down into the physical plane through complete surrender of the ego.",
+      "Green Tunic & Red Tights": "Green signifies organic growth taking place beneath the surface during this pause, while red represents physical drive kept still."
+    },
+    "connection_to_archetype": "He is The Enlightened Surrender because he proves that true breakthroughs often require letting go of control, pausing, and looking at life from a totally inverted angle."
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "archetype": "The Transformer / The Reaper",
+    "number_meaning": "Thirteen (reducing to 4: 1+3=4) represents structural dissolution, radical transformation, and clearing space for new foundations. Following complete surrender (12), 13 is the natural, inevitable collapse of what has run its course so new life can take root.",
+    "symbol_meanings": {
+      "The Skeleton in Black Armor on a White Horse": "A armored skeleton rides a pale horse slowly through a landscape. Skeletons represent what endures after all superficial fluff burns away, black armor signifies invincibility against human pleading, and the white horse represents pure, uncorrupted natural law moving relentlessly forward.",
+      "The Black Banner with the Mystic Rose": "Death carries a black flag bearing a five-petaled white rose (the Rosicrucian rose). The five petals represent life, rebirth, and purity—a visual reminder that death is never just an end, but a cleansing clearing for new growth.",
+      "The Fallen King, Maiden, Child, and Bishop": "Before the horse lie figures of every social standing: a king lies dead, a bishop pleads, a maiden turns her head, and a child looks on in innocent curiosity. This shows that change and mortality are absolute equals—no amount of wealth, status, or dogma can buy exemption from nature's cycles.",
+      "The Sunrise Between Two Distant Towers": "In the background horizon, a golden sun rises between two towers over a calm river. This proves the night is over; death is simply the dawn of a brand-new cycle."
+    },
+    "connection_to_archetype": "This is The Transformer / The Reaper because it marks the essential end of obsolete cycles, purging dead weight to make way for radical rebirth."
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "archetype": "The Alchemist of Peace",
+    "number_meaning": "Fourteen (reducing to 5: 1+4=5) represents middle paths, quiet alchemy, synthesis, and harmony following chaos. After the complete purge of Death (13), 14 is the slow, deliberate process of blending opposing elements back together in exact measure.",
+    "symbol_meanings": {
+      "The Winged Angel (Archangel Michael)": "An angelic figure with fiery red wings stands at the water's edge, wearing a white robe with a square and triangle emblem (the divine spark within physical structure).",
+      "Pouring Water Between Two Golden Chalices": "The angel holds two chalices, pouring liquid continuously back and forth between them without spilling a drop. This symbolizes fluid synthesis, moderation, patience, and energetic alchemy—testing proportions until perfect harmony is reached.",
+      "One Foot on Land, One Foot in Water": "The angel places one foot in the pool of subconscious emotion/intuition and one foot on the solid earth of physical reality. This illustrates grounding spiritual insights directly into practical daily life while keeping your emotions balanced.",
+      "The Golden Path to the Crowned Mountain": "In the background, a winding path leads past iris flowers toward a glowing mountain peak crowned with a golden light, showing that steady moderation leads directly to higher spiritual enlightenment."
+    },
+    "connection_to_archetype": "She is The Alchemist of Peace because she embodies emotional moderation, patience, and the art of blending opposites into sustainable harmony."
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "archetype": "The Shadow / Captive",
+    "number_meaning": "Fifteen (reducing to 6: 1+5=6) represents shadow harmony, material attachment, temptation, and self-imposed traps. In sequence, after achieving peaceful balance (14), you are tested by material indulgence, fear, and toxic attachments that mock the divine union seen in The Lovers (6).",
+    "symbol_meanings": {
+      "The Horned Baphomet Figure on a Black Altar": "A horned, bat-winged creature sits perched on a solid black stone pedestal. He raises his right hand in a twisted salute and holds a flaming torch pointing down toward the earth with his left, illustrating material obsession that burns away spiritual awareness.",
+      "The Man and Woman Chained to the Pedestal": "Male and female figures stand naked before the altar, wearing small horns and animal tails. Chains run from the altar around their necks. However, if you look closely at the chains, the loops are huge and loose—they could slip them off over their heads at any moment. They remain trapped only because they believe they are powerless.",
+      "The Inverted Pentagram on the Devil's Head": "Above the Devil's forehead sits an upside-down pentagram (pointing down toward the earth). This symbolizes spirit subordinated to matter—allowing physical cravings, money, status, or fear to rule higher wisdom.",
+      "The Fiery Tails of the Figures": "The woman's tail is a cluster of grapes (sensual luxury/addiction) and the man's tail is a flame (primal rage/lust), showing how unchecked desires warp healthy human nature."
+    },
+    "connection_to_archetype": "He is The Shadow / Captive because he reflects self-imposed bondage, shadow habits, material traps, and the illusion of powerlessness."
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "archetype": "The Lightning Bolt / Disruptor",
+    "number_meaning": "Sixteen (reducing to 7: 1+6=7) represents sudden collapse, revelation, and the breakdown of false structures. If you refuse to slip off the chains of illusion in 15, the universe sends a sudden bolt of lightning to shatter the false foundation for you.",
+    "symbol_meanings": {
+      "The Lightning Striking the Mountain Tower": "A jagged bolt of lightning strikes the top of a tall stone tower built high on a rocky mountain. The lightning represents divine truth breaking through, while the tower represents ego-driven structures, false beliefs, and defenses built on shaky ground.",
+      "The Crown Blown Off the Top": "A golden crown is knocked off the top of the structure by the strike. This shows the immediate downfall of arrogance, false authority, and the belief that human ego is invincible.",
+      "Figures Falling from the Heights": "Two figures fall headfirst from the burning building into the abyss below. Falling represents the shock, terror, and loss of control when long-held illusions crumble in an instant.",
+      "The 22 Flames (Yods) Floating in the Sky": "Floating around the collapsing tower are 22 sparks of light shaped like Hebrew Yods (representing the 22 letters of the Hebrew alphabet and the 22 Major Arcana). This signals divine grace inside destruction: the collapse clears away the fake so real truth can shine through."
+    },
+    "connection_to_archetype": "This is The Lightning Bolt / Disruptor because it forces the total shattering of false ego structures so life can be rebuilt on absolute truth."
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "archetype": "The Divine Healer / Beacon",
+    "number_meaning": "Seventeen (reducing to 8: 1+7=8) represents hope, quiet restoration, spiritual fortitude, and calm renewal. After the chaotic storm and destruction of the Tower (16), the sky clears completely, leaving quiet hope and absolute spiritual truth.",
+    "symbol_meanings": {
+      "The Naked Woman Kneeling by the Water": "A maiden kneels at the edge of a pool, completely naked. Unlike the guarded armor of earlier cards, her nakedness here represents raw vulnerability, purity, and absolute authenticity with zero defense mechanisms left to hide behind.",
+      "Pouring Water onto Land and Sea": "She holds two urns, pouring streams of water simultaneously onto the land and into the pool. The water on land nourishes five rivulets that feed the earth, while the water in the pool replenishes the subconscious, illustrating a continuous flow of creative and spiritual energy.",
+      "The Large Eight-Pointed Star & Seven Smaller Stars": "Above her blazes a large golden star surrounded by seven smaller white stars. The main star represents core cosmic guidance, while the seven smaller stars tie into chakra centers, renewal, and divine protection shining in the dark.",
+      "The Sacred Ibis Bird in the Tree": "A small bird (the ibis, associated with Thoth, god of wisdom) sits in a tree nearby, signaling quiet inspiration, returning peace, and spiritual truth settling back over your life."
+    },
+    "connection_to_archetype": "She is The Divine Healer / Beacon because she brings serene hope, vulnerability, and deep spiritual restoration after crisis."
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "archetype": "The Subconscious / Illusionist",
+    "number_meaning": "Eighteen (reducing to 9: 1+8=9) represents instinct, subconscious fear, deep night, and illusions before illumination. Walking by the quiet faith of the Star (17), you must now enter the dark night of the soul and navigate subconscious fears and distorted perceptions.",
+    "symbol_meanings": {
+      "The Shifting Moon with a Face & Droplets": "A large, moody moon gazes down with a sleeping or introspective face, shedding 15 Yod droplets of light into the dark landscape. The shifting light shows that things are not as they appear; shadows distort reality and trick the mind.",
+      "The Dog and the Wolf": "A domesticated dog and a wild wolf stand side by side, howling up at the moon. They represent two sides of your instinctual nature: the tame, conditioned self (dog) and the primal, untamed shadow self (wolf) responding to subconscious fears.",
+      "The Crayfish Crawling from the Water": "A crayfish slowly emerges from the deep, dark pool onto a narrow path. It symbolizes primal, subterranean fears, suppressed memories, and raw instincts crawling up from the deep subconscious into conscious awareness.",
+      "The Path Winding Between Two Towers": "A long, narrow path winds past the animals and stretches out between two distant towers into unknown hills. It shows that the only way to reach illumination is to keep walking forward despite fear, confusion, and deceptive shadows."
+    },
+    "connection_to_archetype": "This is The Subconscious / Illusionist because it highlights subconscious fears, intuitive tests, and navigating hidden illusions."
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "archetype": "The Radiant Child",
+    "number_meaning": "Nineteen (reducing to 10/1: 1+9=10 -> 1+0=1) represents absolute clarity, joy, success, and full illumination. Emerging from the dark, confusing shadows of the Moon (18), 19 brings bright morning light, absolute truth, and vibrant energy.",
+    "symbol_meanings": {
+      "The Beaming Sun with a Human Face": "A huge, radiant sun shines down with direct, warm rays (both straight and wavy, representing light and heat/emotion). There are no shadows, hidden corners, or illusions left—everything is brought out into the open.",
+      "The Naked Child Riding a White Horse": "A crowned child sits atop a calm white horse without saddle or reins, holding arms wide open. The child represents pure innocence, uninhibited joy, and complete authenticity, while the white horse shows mastered animal nature moving in harmony with truth.",
+      "The Red Banner & Wreath of Flowers": "The child holds a long, fluttering red banner and wears a wreath of flowers topped with a red feather. The red banner signifies vibrant life force and passion, while the flowers and feather recall the Fool's original feather, showing the journey has come full circle into conscious mastery.",
+      "The Wall of Sunflowers": "In the background stands a low stone wall topped with four blooming sunflowers. The wall shows that the child is safe in a protected garden, and the sunflowers face directly toward the light, thriving in full bloom."
+    },
+    "connection_to_archetype": "This is The Radiant Child because it embodies absolute clarity, joy, public success, and uninhibited authenticity."
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "archetype": "The Awakening Horn",
+    "number_meaning": "Twenty (reducing to 2: 2+0=2) represents higher calling, reflection, rebirth, and ultimate evaluation. Once illuminated by the Sun (19), 20 calls you to look back across your entire path, forgive the past, shed old identities, and answer a higher life calling.",
+    "symbol_meanings": {
+      "Archangel Gabriel Blowing the Trumpet": "Archangel Gabriel hovers in the clouds, blowing a golden trumpet adorned with a white flag bearing a red cross. The trumpet call represents the cosmic wake-up call—a truth so clear and loud that it cannot be ignored.",
+      "Figures Rising from Gray Tombs": "Men, women, and children stand up out of open stone coffins floating on water, stretching their arms up toward the angel in gratitude and awe. Rising from tombs signifies leaving past dead weight, guilt, and limited identities behind to step into spiritual rebirth.",
+      "Gray Mountains in the Background": "Tidal waves and towering gray ice mountains surround the scene, showing that this call transcends personal ego—it is a cosmic, universal moment of ultimate truth and alignment.",
+      "Open Arms Stretched Upward": "The figures do not cringe in fear; their open-armed posture shows total surrender, forgiveness, and willingness to step up into a higher level of living."
+    },
+    "connection_to_archetype": "This is The Awakening Horn because it represents spiritual rebirth, heeding your true vocation, and forgiving the past to step into higher purpose."
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "archetype": "Cosmic Integration",
+    "number_meaning": "Twenty-one (reducing to 3: 2+1=3) represents complete wholeness, cosmic integration, ultimate fulfillment, and the completion of a major cycle before returning to 0. After answering your higher calling in 20, 21 brings everything you have experienced, learned, and mastered together into one unified whole.",
+    "symbol_meanings": {
+      "The Dancing Figure Inside a Laurel Wreath": "A figure—often depicted as a graceful, gender-fluid or androgynous dancer wrapped in a purple scarf—dances effortlessly inside a massive oval laurel wreath bound with red ribbons at the top and bottom. The laurel wreath symbolizes victory, honor, and eternal triumph, while the dancing posture shows joy, fluidity, and total freedom within completion rather than rigid stillness.",
+      "The Purple Scarf Forming an Infinity Loop": "The purple ribbon swirling around the dancer's body forms a figure-eight or infinity sign, echoing the alchemical flow seen in The Magician and Strength. It shows that true completion isn't a dead stop—it's mastery over the ongoing loop of energy between spirit and matter.",
+      "The Two Wands Held in Each Hand": "The dancer holds a wand in each hand, representing active creative power balanced across both sides of the self—action and intuition, inner and outer, giving and receiving—working in harmony.",
+      "The Four Corner Guardians (Tetramorph)": "In the four corners of the card sit the same four winged figures from the Wheel of Fortune (10): the human/angel, the eagle, the lion, and the bull. Earlier in the Wheel, they watched the spinning cycles of fate; here in The World, they frame the completed journey, showing the four fixed elements and four pillars of existence aligned in cosmic balance."
+    },
+    "connection_to_archetype": "This is Cosmic Integration because it represents total wholeness, mastering the lessons of the journey, and feeling completely at home in the universe before stepping back to 0 to begin a new spiral of growth."
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "archetype": "The Spark of Raw Fire",
+    "number_meaning": "As an Ace, 1 represents the seed, pure potential, and the first raw burst of fire entering the physical world—like striking a match before there is a campfire.",
+    "symbol_meanings": {
+      "Single Sprouting Wand & Leaf Droplets": "Unlike a plain stick, the wand is alive with green leaves sprouting and small leaf-like droplets falling around it. That shows this isn't dead wood or empty impulse; it's living creative force, passion, and vitality bursting out with potential.",
+      "Hand Emerging from a Cloud": "Just like in the Major Arcana Aces, a disembodied hand reaches out of a cloud offering the wand. The cloud signals higher inspiration or sudden insight breaking through, and the outstretched hand shows an opportunity or creative urge being placed directly into your grasp—you still have to reach out and act on it.",
+      "Castle on a Hill, River, and Rolling Hills": "Below sits a fortified castle on a hill beside a winding river and green hills. The castle represents long-term ambitions or a domain to build, while the river and open land show movement, flow, and wide territory waiting to be claimed through action."
+    },
+    "connection_to_archetype": "This is pure creative ignition—the moment a project, desire, or spark of drive first catches fire and calls for bold action."
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "archetype": "The Horizon & The Crossroads of Vision",
+    "number_meaning": "Two is duality, weighing options, and stepping back to compare two paths before committing to one direction.",
+    "symbol_meanings": {
+      "Two Wands (One Fixed, One Held)": "One wand is firmly planted into the stone battlements while the figure holds the second wand. One foot/anchor is already in place (your current base or reality), while the second wand represents active agency—you get to decide how and where you wield your next move.",
+      "Standing Man Holding a Globe": "He stands high on the castle ramparts holding a small globe in his hand, looking out over the sea. Holding the globe shows big-picture vision, ambition, and seeing the world as full of possibilities rather than being boxed in by four walls.",
+      "Ocean, Sailing Ships, and Roses/Lilies Motif": "Out on the water sail ships—symbols of travel, trade, and venturing beyond familiar shores. The crossed roses and lilies motif often tied to the Wands/Magician lineage echoes desire (roses) and purity/intent (lilies) guiding your expansion."
+    },
+    "connection_to_archetype": "This is strategic foresight and choice—standing at the edge of your current territory and deciding whether to play it safe or expand your reach."
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "archetype": "Foresight & Momentum Taking Shape",
+    "number_meaning": "Three is outward expression, expansion, and seeing the first tangible results when an idea (1) and a choice (2) are put into motion.",
+    "symbol_meanings": {
+      "Three Wands Planted in the Ground": "All three wands are planted firmly into the ground near the cliff edge. Instead of holding or debating them, he has already set them in place—showing established groundwork, forward momentum, and a position claimed.",
+      "Standing Figure with Back Turned Looking Out": "His back is turned to the viewer as he gazes out over the open sea and golden sky. Turning away from the viewer shifts focus from looking back to looking ahead—anticipation, leadership, and watching what you set in motion unfold.",
+      "Sailing Ships & Golden Sky": "Ships move across the ocean under a bright, golden sky. The ships represent ventures, messages, or investments traveling outward and returning, while the golden sky points to optimism, clarity, and expanding horizons."
+    },
+    "connection_to_archetype": "This is expanding horizons and early payoff—stepping out of the planning phase and watching your efforts begin to travel and grow."
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "archetype": "Threshold, Celebration & Shared Ground",
+    "number_meaning": "Four is stability, structure, enclosure, and a solid foundation—turning scattered fire and movement into something grounded and secure.",
+    "symbol_meanings": {
+      "Four Wands Tied with a Flower Garland & Canopy": "Four tall wands stand upright connected by a lush garland of flowers and foliage overhead like a festive arch or shelter. Four posts create a defined space or threshold, while flowers soften strict structure with joy, warmth, and celebration.",
+      "Two Dancing Women, Wreaths, and Bouquet": "Figures dance joyfully holding flower bouquets and wreaths. This turns raw fire energy from solo drive into shared celebration, community warmth, and milestone recognition.",
+      "Castle/Manor and Crowd in the Background": "A grand house or manor sits behind a gathering of people. It symbolizes homecoming, belonging, security, and a stable base where efforts are celebrated together."
+    },
+    "connection_to_archetype": "This is milestone celebration and grounded harmony—reaching a steady plateau, coming home, or celebrating a win with people who share the moment."
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "archetype": "Friction, Sparring & Competing Sparks",
+    "number_meaning": "Five breaks the settled stability of 4, bringing tension, movement, clash, and testing against outside forces.",
+    "symbol_meanings": {
+      "Five Crossed Wands": "The wands aren't neatly lined up or planted in harmony; they are angled and crossing each other in mid-air. Crossed fire tools show clashing agendas, competing ideas, and kinetic friction.",
+      "Five Young Men in Colorful Tunics": "Five distinct figures are in motion together on uneven ground, dressed in varied, bright tunics. Different colors point to different personalities, egos, or viewpoints colliding at once, while uneven ground shows there's no easy, flat footing in the moment.",
+      "Combat / Sparring Stance (Not Lethal Weapons)": "They are brandishing wooden wands—not swords or daggers. That distinction matters: wands are for drive, passion, and testing strength, so this looks more like heated debate, competition, rivalry, or messy brainstorming than a fatal blow."
+    },
+    "connection_to_archetype": "This is creative friction and competitive tension—where clashing drives force you to sharpen your stance, compete, or negotiate chaos."
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "archetype": "Public Triumph & Earned Recognition",
+    "number_meaning": "Six represents harmony, alignment, and visible return—after competing and testing your strength in 5, 6 brings the payoff into clear view.",
+    "symbol_meanings": {
+      "Single Wand with Laurel Wreath (Held)": "The rider holds a single wand crowned with a green laurel wreath. A single wand keeps the focus on your core drive and victory, while the laurel wreath is the ancient symbol of earned triumph, honor, and crowning achievement.",
+      "Five Surrounding Wands": "Five other wands are held or raised around him. Visually, those five echo the clashing wands from the Five of Wands—now brought into order and alignment behind a central banner of success rather than fighting each other.",
+      "Mounted Rider on a White Horse": "Riding high atop a white horse gives elevation, visibility, and forward momentum. The white horse points to clean, victorious energy and moving proudly out in front rather than hiding in the background.",
+      "Laurel Crown & Crowd of Supporters": "A laurel wreath also crowns the wand/rider's triumph while a crowd cheers alongside him. This shifts Wands energy from solo hustle to public recognition, pride, and social validation."
+    },
+    "connection_to_archetype": "This is visible victory and earned acclaim—the moment your drive and persistence pay off publicly and others rally behind what you've achieved."
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "archetype": "Holding High Ground & Defending Your Fire",
+    "number_meaning": "Seven represents willpower, standing firm, and exerting control in the face of pressure or opposition.",
+    "symbol_meanings": {
+      "Single Wand (Held in Defense)": "The figure holds one wand actively to push back or ward off incoming pressure. Instead of using the wand to start something new (like the Ace), it is used right now to protect what you've built or claimed.",
+      "Six Wands Thrusting Upward": "Six wands point upward toward him from below. That creates a visual contrast between \"one against six\"—representing multiple challenges, competitors, demands, or pushbacks coming at you at once.",
+      "Standing Man on a High Cliff/Hilltop": "He stands on elevated ground looking down at the oncoming wands. High ground gives leverage, clarity, and a positional advantage—you don't have to retreat just because others are pushing upward.",
+      "Mismatched Boots/Shoes": "His mismatched footwear is one of the most telling details on the card: he reacted fast and jumped into the fray without stopping to get dressed or geared up perfectly. It shows real-world defense often happens on the fly with whatever you have on at the moment."
+    },
+    "connection_to_archetype": "This is defending your position and boundaries—standing your ground under pressure even when things feel chaotic or outnumbered."
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "archetype": "Rapid Motion, Messages & Unchecked Momentum",
+    "number_meaning": "Eight represents concentrated power, flow, and continuous movement—here turned into pure speed and trajectory.",
+    "symbol_meanings": {
+      "Eight Sprouting Wands / Flying Wands": "Eight wands streak diagonally through the air together, still showing signs of life/sprouting. Because they are airborne rather than held or planted, nothing is blocking or holding them back—ideas, messages, travel, or events are moving fast all at once.",
+      "Clear Sky & Open Landscape": "Below them lies a clean, unobstructed landscape with a river, green ground, and a hill, under a clear sky. With no walls, crowds, or obstacles in the way, the path is wide open for rapid travel, fast communication, or sudden momentum.",
+      "River Below": "A river cuts through the scene below the flying wands. Rivers naturally echo water/flow, reinforcing swift movement, quick turnarounds, and things catching a current rather than stalling out."
+    },
+    "connection_to_archetype": "This is fast momentum and swift developments—when plans, messages, trips, or shifts move quickly and everything starts happening at once."
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "archetype": "Wounded Resilience & The Final Stand",
+    "number_meaning": "Nine represents culmination and near-completion—the final stretch right before the cycle ends or tips over.",
+    "symbol_meanings": {
+      "Single Wand (Held) & Eight Wands Like a Fence/Wall": "He holds one wand in front of himself while eight wands stand lined up behind him like a palisade or barrier. Eight wands form a defensive perimeter built from past battles, and the ninth wand in his hands is his last active line of guard.",
+      "Wounded Man & Head Bandage": "He wears a bandage around his head and looks bruised/wary rather than fresh and carefree. That visual detail is crucial: he isn't undefeated or untouched—he has taken hits, felt fatigue, and carries battle scars, yet he is still standing.",
+      "Tunic & Green Hill": "Standing on a green patch of ground in a sturdy tunic shows he still has life, resilience, and ground beneath his feet, even if his guard is high and his patience is thin."
+    },
+    "connection_to_archetype": "This is battle-tested grit and guarded persistence—holding the line near the finish line when you're tired, cautious, and unwilling to quit right before the end."
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "archetype": "Overburdened Drive & Carrying Too Much",
+    "number_meaning": "Ten marks the end of the numerical sequence—where energy reaches its maximum peak and can tip into excess, heaviness, or a turning point.",
+    "symbol_meanings": {
+      "Ten Heavy Wands": "All ten wands are bundled together in one massive, awkward load. When fire/willpower piles up to ten without delegation or pacing, passion turns into heavy obligation, pressure, and overwork.",
+      "Walking Man Bent Over": "His spine is hunched forward under the weight, blocking his full view of the road ahead. That posture shows physical and mental strain—carrying responsibilities so heavily that you lose perspective and ease.",
+      "City/Town in the Background & Green Fields": "He is walking toward a town across green fields. The destination is right there ahead, meaning the finish line is in sight—but he is straining to drag the whole load there alone instead of setting some down or asking for help.",
+      "Red Tunic": "A red tunic keeps the focus on raw physical exertion, drive, and heat—showing he pushed himself hard out of duty, ambition, or stubbornness."
+    },
+    "connection_to_archetype": "This is heavy burden and overextension—taking on too much weight and responsibility until effort becomes exhausting instead of inspiring."
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "archetype": "The Blade of Pure Clarity",
+    "number_meaning": "As an Ace, 1 represents the first sharp flash of pure mental energy—the moment a clear thought, truth, or decisive insight cuts straight through fog and confusion.",
+    "symbol_meanings": {
+      "Single Upright Sword": "A single double-edged blade points straight up rather than lying flat or angled downward. Upright air/intellect signals direct truth, sharp focus, and unclouded judgment—though because swords are double-edged, truth can cut cleanly or sting depending on how it's handled.",
+      "Golden Crown, Palm Branch & Olive Branch": "The blade pierces or wears a golden crown and is framed by a palm branch and an olive branch. The crown represents victory of mind and sovereign clarity; the palm symbolizes triumph and achievement; the olive branch represents peace and resolution—showing that real mental breakthrough brings order and peace rather than endless drama.",
+      "Cloud, Hand & Floating Mountain Peaks": "A hand emerging from a cloud grips the hilt above distant, jagged mountain peaks and a blue sky. The cloud signals sudden inspiration or insight coming from above, while the high peaks reflect elevated perspective, mental altitude, and rising above petty noise."
+    },
+    "connection_to_archetype": "This is mental breakthrough and cutting truth—having a sudden moment of clarity, conviction, or decisive insight that clears away confusion."
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "archetype": "The Stalemate & Closed Eyes",
+    "number_meaning": "Two represents duality, division, and weighing two sides—here locked in a tense standoff rather than moving forward.",
+    "symbol_meanings": {
+      "Two Crossed Swords": "Two blades cross over her chest, held balanced with both hands. Crossing swords form a barrier or X—showing conflicting thoughts, opposing choices, or a mental stalemate where neither side is given room to win yet.",
+      "Blindfolded Seated Woman": "Wearing a blindfold while sitting upright means she is deliberately shutting out external sights or refusing to look at a hard reality. Often this is a chosen blindfold to avoid emotional pain or a tough decision, even though all the facts are right there.",
+      "Stone Bench, Calm Sea & Jagged Rocks/Islands": "She sits on a solid stone bench before calm water with jagged rocks or small islands rising out of the sea. The calm water hints that beneath the tension, things aren't as catastrophic as her mind might fear, while the jagged rocks show sharp hazards or tricky options waiting if she finally uncovers her eyes.",
+      "Crescent Moon": "A crescent moon in the night sky ties this pause to intuition, subtle feelings, and subconscious truth that intellect alone isn't ready to face yet."
+    },
+    "connection_to_archetype": "This is indecision and self-imposed blind spots—holding two options in balance and stalling out because choosing means facing an uncomfortable truth."
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "archetype": "Heartbreak & Piercing Truth",
+    "number_meaning": "Three represents outward expression, manifestation, and a dynamic taking visible shape—here turning painful reality into unmistakable emotional impact.",
+    "symbol_meanings": {
+      "Single Heart & Three Piercing Swords": "A single red heart hangs suspended while three swords pierce straight through it from above. Even though Swords belong to the element of Air/mind, driving three sharp blades into a heart shows how harsh words, betrayal, cold logic, or painful truths hit deep into emotional reality.",
+      "Rain Clouds, Rain Streaks & Gray Sky": "Heavy gray skies and falling rain surround the pierced heart. Rain symbolizes tears, sorrow, and emotional cleansing—showing grief that needs to be felt and released rather than bottled up."
+    },
+    "connection_to_archetype": "This is heartbreak, grief, and painful clarity—when a truth, loss, or betrayal hurts deeply, yet brings raw emotional release and honesty."
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "archetype": "Stillness, Truce & Mental Recovery",
+    "number_meaning": "Four represents foundation, containment, boundaries, and rest—building a quiet container so rattled thoughts can settle and recover.",
+    "symbol_meanings": {
+      "Three Hanging Wall Swords & One Sword Beneath Bench": "Three swords hang on the wall above while one lies resting underneath the bench. Having all four blades still present means the conflict or mental pressure hasn't vanished—it's simply been set down and suspended for a necessary pause.",
+      "Knight Effigy Statue & Stone Tomb/Bench": "A carved stone knight lies stretched out calmly atop a tomb or bench with hands folded in prayer. Stone stillness and a recumbent knight signal stepping out of active battle into quiet recovery, truce, and restoration.",
+      "Stained-Glass Window": "A stained-glass window depicting a saint or figure lets filtered light into the quiet space. It adds a sense of sanctuary, inner peace, and quiet reflection away from the noise of the outside world."
+    },
+    "connection_to_archetype": "This is rest, retreat, and mental recuperation—stepping back from overthinking, arguments, or burnout to recharge before acting again."
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "archetype": "Empty Victory & Collateral Damage",
+    "number_meaning": "Five breaks the calm boundary of 4, introducing clash, friction, disruption, and fallout.",
+    "symbol_meanings": {
+      "Three Picked-Up Swords & Two Dropped/Ground Swords": "One figure holds three swords while two other blades lie dropped on the ground. Gathering up the majority of the weapons shows someone claiming the upper hand or \"winning\" the exchange, while the dropped swords show what was discarded or left behind in the mess.",
+      "Smiling Man & Two Weeping/Retreating Figures": "A figure stands smirking or smiling triumphantly while two others walk away with bowed heads or tears. That contrast reveals a Pyrrhic victory: winning the argument, battle, or power play at the cost of trust, harmony, or decency.",
+      "Stormy Clouds & Sea Shore": "Dark, churning clouds over a shoreline reflect emotional turbulence, lingering tension, and cold waters ahead."
+    },
+    "connection_to_archetype": "This is conflict, ego battles, and hollow winning—winning a fight or proving a point while damaging relationships or walking away with bad blood."
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "archetype": "Crossing into Quieter Waters",
+    "number_meaning": "Six represents transition, movement toward balance, and shifting from struggle into a more settled state.",
+    "symbol_meanings": {
+      "Six Upright Swords in a Boat": "Six swords stand upright inside the wooden rowboat as it moves forward. You aren't dropping your mind or erasing your history—you're carrying your thoughts, lessons, and mental baggage across with you as you leave rough waters behind.",
+      "Ferryman with Pole, Cloaked Woman & Small Child": "A ferryman guides the boat with a long pole while a cloaked woman and a small child ride along. The ferryman represents steady guidance or transition assistance, the woman signals care/endurance, and the child represents vulnerability, innocence, or a new chapter being protected.",
+      "Rippled Water (Foreground) vs. Calm Water (Background) & Distant Shore": "The water right around the boat is rippled and choppy, while the water stretching ahead toward a distant shore turns smooth and calm. That visual shift shows you're actively moving out of turbulence toward calmer ground—even if the last ripples are still right beside you."
+    },
+    "connection_to_archetype": "This is transition and moving on—leaving stressful or painful waters behind and heading toward calmer territory while carrying hard-earned lessons forward."
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "archetype": "Stealth, Strategy & Sneaking Off",
+    "number_meaning": "Seven represents willpower, individual agency, and maneuvering—here turned toward cleverness, secrecy, or going solo.",
+    "symbol_meanings": {
+      "Five Stolen Swords in Arms & Two Standing Swords in Ground": "He carries five swords tucked under his arms while two blades remain stuck upright in the ground behind him. Carrying five shows taking what he wants or thinks he needs on the sly, while leaving two behind hints at incomplete work, loose ends, or things left exposed.",
+      "Sneaking Man Looking Back": "He tiptoes away while glancing back over his shoulder. Looking back shows caution, guilt, or checking to see if anyone caught on—a hallmark of covert moves, secrecy, or trying to get away with something.",
+      "Military Tents & Encampment": "Behind him sits a military camp with tents. That sets the scene in a tactical, high-stakes environment—where strategy, outsmarting opponents, or acting behind closed doors plays out.",
+      "Yellow Sky": "A bright yellow sky lights the scene clearly, creating an ironic contrast between his sneaky posture and broad daylight—meaning hidden moves aren't always as invisible as the person thinks."
+    },
+    "connection_to_archetype": "This is strategy, stealth, and hidden motives—ranging from smart tactical planning and self-reliance to secrecy, shortcuts, or going behind someone's back."
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "archetype": "Trapped by Your Own Mind",
+    "number_meaning": "Eight represents concentrated power and binding structure—here turned inward into mental constriction and feeling locked in.",
+    "symbol_meanings": {
+      "Eight Surrounding Swords Planted in Mud": "Eight swords stand driven upright into the mud in a ring around her. Swords around her look like bars or obstacles boxing her in, while the heavy mud represents feeling bogged down, stuck, and unable to move easily.",
+      "Bound Woman, Blindfold & Red Cloth Wraps": "She is bound and blindfolded with cloth wraps. Blindfolded again—just like the Two—she can't see clearly, and because she is bound and surrounded by blades, her mind treats every limit as permanent. Yet the circle of swords isn't locked shut with a padlock; there is space to step through if she slows down, looks closer, and takes off the blindfold.",
+      "Muddy Pool of Water & Castle on Cliff Background": "Muddy water pools near her feet while a distant castle sits high on a cliff. Muddy water reflects clouded emotions and anxious overthinking, while the far-off castle feels out of reach when you're trapped in your own head."
+    },
+    "connection_to_archetype": "This is self-imposed restriction and mental paralysis—feeling trapped by fear, overthinking, or limiting beliefs even when you have more room to move than you realize."
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "archetype": "Spiraling Worry & Sleepless Nights",
+    "number_meaning": "Nine represents culmination and near-completion—here the peak of mental distress, rumination, and anxious spiraling right before a shift.",
+    "symbol_meanings": {
+      "Nine Hanging Wall Swords": "Nine swords hang mounted on the dark wall behind the bed. Unlike the Eight where swords surround you on the ground, these hang overhead like heavy thoughts looming over every waking and sleeping hour.",
+      "Sitting Figure in Bed with Head in Hands": "Sitting upright in bed with hands covering the face shows exhaustion, anguish, dread, or late-night mental overload. Covering the face reflects shutting out relief or being consumed by anxious thoughts.",
+      "Carved Bed Frame (Duel) & Quilt with Roses and Astrological Signs": "Details like a carved duel on the bed frame and a quilt stitched with roses and astrological symbols blend conflict, passion, and cosmic/fate worries into the bedroom space—showing how daytime conflicts or fears follow you into rest and turn into worst-case-scenario spirals."
+    },
+    "connection_to_archetype": "This is anxiety, dread, and overthinking—lying awake or feeling weighed down by mental stress, guilt, or fear of what might go wrong."
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "archetype": "Rock Bottom & Forced Closure",
+    "number_meaning": "Ten marks the absolute end of the sequence—where mental strain hits its ceiling and forces a complete ending and reset.",
+    "symbol_meanings": {
+      "Ten Swords Piercing Figure's Back": "All ten swords are driven into his back. Having ten blades in the back symbolizes overwhelming mental/emotional defeat, betrayal, or hitting the absolute limit of what your mind and nerves can take.",
+      "Lying Fallen Man & Red Cloak/Drape": "He lies face-down or fallen flat on the ground draped in a red cloth. Being completely down means the struggle is over—there's nothing left to fight or hold up, and the red cloth still holds a thread of life force and passion even at rock bottom.",
+      "Calm Sea, Dark Sky & Yellow Sunrise Horizon": "Above him the sky is dark, yet along the horizon a bright yellow sunrise breaks over calm water. This is one of the clearest visual promises in the deck: as dark and brutal as the ending feels, the worst is over—dawn is already breaking for a brand-new cycle."
+    },
+    "connection_to_archetype": "This is absolute endings, rock bottom, and the dawn after the storm—a painful cycle reaching its final stop so a clean slate can begin."
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "archetype": "The Overflowing Chalice & Grace",
+    "number_meaning": "As an Ace, 1 is the first pure wellspring of emotional and spiritual water—an open heart and fresh overflow before attachments, comparisons, or past baggage complicate it.",
+    "symbol_meanings": {
+      "Single Cup & Water Streams": "A single chalice overflows with streams of water pouring down into a pond. Overflowing water shows emotions that aren't stingy, dry, or trapped—love, compassion, and intuition are spilling over naturally into life.",
+      "Lily Pad Pond & Water Droplets": "Water lilies floating on a calm pond with droplets around the cup tie this emotional surge to purity, renewal, and tranquil beauty blooming out of still water.",
+      "Dove & Host/Wafer": "A white dove descends carrying a sacred wafer (host) toward the cup. The dove represents peace, spirit, and gentle grace, while the host symbolizes spiritual nourishment—showing this emotional opening carries deeper soul meaning rather than mere fleeting moodiness.",
+      "Cloud & Hand": "A hand reaching out from a cloud holds the cup steady, signaling an emotional or spiritual gift offered into your life—requiring you to open your heart and receive it.",
+      "Upside-Down 'M' or 'W' Motif": "Traditional markings/ripples read by many as an 'M' or 'W' on the cup/base echo water/Mary/mind/will motifs—reinforcing intuitive flow and spiritual blessing."
+    },
+    "connection_to_archetype": "This is emotional awakening and an open heart—new love, deep empathy, creative flow, or spiritual grace pouring into your life."
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "archetype": "Mutual Exchange & Aligned Partnership",
+    "number_meaning": "Two represents pairing, reflection, and connection—here two separate people/forces meeting on equal terms rather than clashing or staying isolated.",
+    "symbol_meanings": {
+      "Two Cups": "Both figures hold up a cup in a shared gesture of exchange and toast. Offering and receiving cups side by side represents mutual emotional resonance, shared feelings, and two hearts meeting halfway.",
+      "Man and Woman & Floral Wreath": "Two figures face each other with a floral wreath/caduceus motif above them. Flowers and mutual posture point to warmth, attraction, harmony, and an open, welcoming bond.",
+      "Winged Lion & Caduceus/Staff": "Above their cups rises a staff/caduceus crowned with a winged lion. The winged lion blends fiery passion/courage with higher spiritual elevation, while the staff/caduceus symbolizes healing, balance, and intertwined energies coming into harmony.",
+      "Red House & Rolling Hills": "A red building and green rolling hills in the background suggest warmth, home/belonging, and fertile ground where a real connection can grow."
+    },
+    "connection_to_archetype": "This is partnership, attraction, and mutual harmony—a balanced connection built on reciprocal care, respect, and emotional alignment."
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "archetype": "Shared Joy, Sisterhood & Celebration",
+    "number_meaning": "Three represents outward expression, social expansion, and fertile multiplication—turning one-on-one feeling (2) into shared community celebration.",
+    "symbol_meanings": {
+      "Three Cups": "Three cups are raised together in celebration. Having three chalices visible shows shared enjoyment, mutual cheers, and emotional abundance multiplying when people gather in good faith.",
+      "Three Women & Dancing Figures": "Three women link arms or dance together in a circle. Dancing together with open, celebratory movement shows release, camaraderie, friendship, and joy expressed openly rather than kept locked inside.",
+      "Flower Wreaths, Grapes & Harvested Fruit": "Garlands/wreaths and harvested fruit or grapes around the scene connect celebration to bounty, harvest, and reaping the rewards of community and good times."
+    },
+    "connection_to_archetype": "This is friendship, celebration, and collective joy—sharing milestones, laughter, support, and emotional warmth with your circle."
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "archetype": "Emotional Apathy & The Overlooked Offer",
+    "number_meaning": "Four represents containment, stillness, and enclosure—here settling into a bubble of introspection or disengagement that can turn into boredom or tunnel vision.",
+    "symbol_meanings": {
+      "Three Cups on Grass & One Floating Cup": "Three cups sit on the grass in front of him while a fourth cup is held out from a cloud on the side. The three cups on the ground represent familiar emotional routines or past experiences he's already sitting with, while the fourth cup offered from the cloud represents a fresh opportunity, feeling, or invitation right beside him.",
+      "Sitting Man, Crossed Arms & Tree": "He sits leaning against a tree with arms crossed and eyes cast downward. Crossed arms and a closed-off posture show emotional withdrawal, reluctance, or mental preoccupation—so absorbed in what feels dull or lacking that he misses what's being offered.",
+      "Green Hill": "A green hill gives solid ground beneath him, reminding us this isn't a crisis of survival—it's an inner pause or mood slump where perspective needs to shift."
+    },
+    "connection_to_archetype": "This is contemplation, withdrawal, and missed openings—feeling uninspired, overly inward, or blind to a new offer because you're stuck in your own head."
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "archetype": "Grief, Regret & Looking at Spilled Water",
+    "number_meaning": "Five breaks the settled stillness of 4, introducing emotional shock, loss, disappointment, and disruption.",
+    "symbol_meanings": {
+      "Three Spilled Cups & Two Standing Cups": "Three cups lie knocked over and spilled on the ground in front of him, while two cups remain standing upright behind him. That split is the whole story of the card: real loss and sorrow have happened (three spilled), yet something meaningful still remains standing (two full) if he turns around.",
+      "Cloaked Figure & Dark Cloak": "A figure wearing a dark cloak stands hunched with head bowed, staring down at the spilled cups. The dark cloak and bowed head show grief, regret, mourning, or dwelling on what went wrong.",
+      "River, Arch Bridge & Grey Castle": "Behind the figure flows a river crossed by an arch bridge leading toward a grey castle. The bridge and castle symbolize a way forward and eventual shelter/stability once grief is processed—even if everything currently feels grey and heavy."
+    },
+    "connection_to_archetype": "This is heartbreak, regret, and selective focus—grieving a loss or disappointment so intensely that you overlook what can still be saved or built next."
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "archetype": "Nostalgia, Innocence & Past Roots",
+    "number_meaning": "Six represents harmony, connection, and memory—here turning back toward history, childhood, and simple, unguarded warmth.",
+    "symbol_meanings": {
+      "Six Cups Filled with Flowers": "Six cups sit arranged around the courtyard, each holding white/light blossoms. Flowers in cups turn emotion into gentle beauty, sweetness, and innocent affection rather than heavy drama.",
+      "Older Child & Younger Child": "An older figure hands a flower-filled cup to a younger child. That dynamic highlights innocence, generosity, sibling/family bonds, or an older/wiser part of you tending to a younger, more vulnerable part.",
+      "Stone Courtyard, Village House & Armored Guard": "They stand in a courtyard before a home/village with a guard in the background. The home and courtyard evoke past roots, family history, and childhood memory, while the distant guard quietly signals boundaries or protection around that space."
+    },
+    "connection_to_archetype": "This is nostalgia, innocence, and past connections—revisiting memories, reconnecting with people or roots from your past, or tapping into simple, unjaded warmth."
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "archetype": "Daydreams, Illusions & Too Many Options",
+    "number_meaning": "Seven represents willpower, imagination, and sorting through possibilities—here where emotion and fantasy swirl with multiple choices and illusions.",
+    "symbol_meanings": {
+      "Seven Cups on Clouds": "Seven cups rest on floating clouds in front of a dark silhouette/figure. Placing the cups on clouds shows these options are floating in imagination, wishful thinking, or ungrounded fantasies rather than solid reality yet.",
+      "The Visions Inside the Cups (Castle, Jewels, Laurel Wreath, Dragon, Snake, Human Head, Veiled Figure)": "Each cup holds a distinct symbol—power/grandeur (castle), wealth/desire (jewels), victory/fame (laurel wreath), fierce challenge/passion (dragon), cunning/instinct or hidden threat (snake), intellect/identity (head), and mystery/spirituality or illusion (veiled figure). Together they show how appealing—and confusing—it is when every option looks tempting or loaded with meaning.",
+      "Shadow Figure": "A dark silhouette looks at the array of cups, showing a moment of internal sorting where desires, fears, and fantasies all compete for attention before a grounded choice is made."
+    },
+    "connection_to_archetype": "This is illusion, fantasy, and multiple choices—daydreaming, weighing lots of possibilities, and needing to separate real substance from shiny illusions."
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "archetype": "Walking Away to Seek Deeper Meaning",
+    "number_meaning": "Eight represents concentrated momentum and inner commitment—here channeled into a deliberate departure rather than staying put.",
+    "symbol_meanings": {
+      "Eight Stacked Cups": "Eight cups sit stacked neatly in two rows/tiers on the ground. Neatly stacked cups show something that was built or assembled—it isn't broken or empty, yet it no longer satisfies what the heart truly needs.",
+      "Walking Figure, Staff & Red Cloak": "A cloaked figure carrying a walking staff turns their back on the cups and walks away. Walking away with a staff shows an intentional journey or quest—leaving behind surface comfort or an outgrown situation to look for deeper emotional or spiritual truth.",
+      "Mountains, Crescent Moon, Full Moon Eclipse & Stream": "Ahead rise mountains and water under a sky showing both a crescent moon and an eclipsed/full moon. Mountains signal an uphill climb and deeper quest, water reflects ongoing emotional flow, and lunar imagery highlights intuition, inner change, and moving through a shadowed transition."
+    },
+    "connection_to_archetype": "This is stepping away and seeking depth—leaving behind something familiar or \"fine on paper\" because your heart is calling you toward something more real."
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "archetype": "Contentment, Pleasure & Wish Fulfillment",
+    "number_meaning": "Nine represents culmination and near-completion—here the full bloom of emotional comfort, satisfaction, and enjoying what you have.",
+    "symbol_meanings": {
+      "Nine Cups on a Curved Table": "Nine full cups are lined up across a curved table/display behind him. Having nine cups arrayed cleanly in view shows emotional abundance, pleasure, and gratification right at hand.",
+      "Seated Man, Red Turban, Folded Arms & Bench": "He sits comfortably on a bench with arms folded across his chest, wearing a vibrant red turban/headgear. His relaxed, self-assured posture and red headdress show personal satisfaction, sensory enjoyment, and feeling good in your own skin—though folded arms can also hint at keeping things comfortably to yourself or resting on your laurels.",
+      "Yellow Arch Background": "A warm yellow backdrop/arch adds golden warmth, optimism, and good spirits to the scene."
+    },
+    "connection_to_archetype": "This is emotional satisfaction and wish fulfillment—feeling content, grateful, and enjoying the fruits of emotional or personal well-being."
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "archetype": "Lasting Harmony, Family & Emotional Wholeness",
+    "number_meaning": "Ten brings the emotional sequence to its full arc—where personal contentment expands into shared, lasting peace and belonging.",
+    "symbol_meanings": {
+      "Ten Cups in a Rainbow Arch": "Ten golden cups form a sweeping rainbow arc across the sky. A rainbow bridges heaven and earth after rain, and ten cups arranged in that arch turn individual feelings into an overarching canopy of blessing, harmony, and completeness.",
+      "Man, Woman, Two Dancing Children & Country Cottage": "A couple stands together with arms raised as two children dance joyfully beside them, looking toward a cozy home/cottage. This depicts multi-person emotional harmony—love, family/chosen family, security, and shared happiness rooted in a real home life.",
+      "River, Green Meadow & Stream": "Lush green fields and flowing water anchor the scene in life, peace, and steady emotional flow rather than fleeting excitement."
+    },
+    "connection_to_archetype": "This is deep emotional fulfillment and harmony—long-term peace, loving relationships, and feeling whole within your home and community."
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "archetype": "The Seed of Tangible Opportunity",
+    "number_meaning": "As an Ace, 1 is the first seed of physical, material, or earthly manifestation—a real, grounded opening ready to be built into something lasting rather than a passing thought or mood.",
+    "symbol_meanings": {
+      "Single Large Golden Pentacle Coin": "A big, gleaming gold coin/pentacle held out prominently shows substantial potential, value, or material opportunity placed right in front of you.",
+      "Cloud & Hand": "Just like the other Aces, a hand emerging from a cloud offers the pentacle—signaling a real-world opening or blessing that still requires you to reach out, claim it, and put practical work behind it.",
+      "Floral Garden Archway, White Lilies & Red Roses": "Beneath the coin sits a lush garden with an archway, white lilies, and red roses. Gardens represent cultivation, growth, and care; lilies add purity/intention, while roses bring passion and warmth into grounded earthly reality.",
+      "Mountain Peaks, Path & Green Grass": "A clear path winds across green grass toward distant mountains—showing a tangible road ahead with real rewards and long-term peaks to climb through steady effort."
+    },
+    "connection_to_archetype": "This is grounded opportunity and material potential—a concrete start in work, money, health, or stability waiting for you to take hold of it."
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "archetype": "Juggling Priorities & Staying Flexible",
+    "number_meaning": "Two represents duality, back-and-forth movement, and balancing two things at once—here keeping two practical demands or resources moving without dropping either.",
+    "symbol_meanings": {
+      "Two Pentacles & Infinity Symbol (Lemniscate) Cord": "He juggles two coins inside a continuous figure-eight/infinity loop. That loop shows ongoing adjustment and adaptability rather than a rigid one-time fix—money, tasks, or priorities shift constantly, and balance comes from staying light on your feet.",
+      "Juggling Man & Tall Feather Hat": "A nimble figure in a tall feathered hat keeps the rhythm going. The feather adds lightness and quick adjustment so juggling obligations feels playful and adaptable rather than heavy or panicked.",
+      "Rolling Sea Waves & Two Sailing Ships": "Behind him, waves rise and fall while two ships ride the swell. Even though Pentacles is an Earth suit, rolling water in the background shows life's changing rhythms and tides—you stay upright by rolling with the waves instead of stiffening up."
+    },
+    "connection_to_archetype": "This is adaptability and managing multiple priorities—balancing budgets, schedules, or competing demands with flexibility and poise."
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "archetype": "Craftsmanship, Collaboration & Shared Skill",
+    "number_meaning": "Three represents outward expression, building, and tangible creation—here turning individual effort (1) and balancing act (2) into real work built together.",
+    "symbol_meanings": {
+      "Three Carved Stone Pentacles": "Three stone pentacles are set into the cathedral architecture. Carving them into stone shows lasting skill, structural permanence, and tangible results that stand up to inspection.",
+      "Young Stone Mason, Chisel & Mallet Tools": "A young craftsperson works directly with chisel and mallet. Hands-on tools symbolize real skill, applied technique, and honest labor shaping raw material into form.",
+      "Monk/Priest & Nobleman/Architect Holding Blueprint Scroll": "Two figures consult with the mason while holding plans/scrolls inside a gothic cathedral archway. Together, the three figures represent distinct roles aligning on one build—vision/planning, spiritual/ethical standards, and skilled execution."
+    },
+    "connection_to_archetype": "This is teamwork, skill, and quality construction—combining practical craft, clear plans, and cooperation to build something solid."
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "archetype": "Holding Tight & Protecting What You Have",
+    "number_meaning": "Four represents foundation, enclosure, and boundaries—here taken to a guarded extreme where holding onto security can tighten into control or fear of loss.",
+    "symbol_meanings": {
+      "Four Pentacles (One on Crown, One Held to Chest, Two Under Feet)": "Having four pentacles placed on his crown, held close to his chest, and planted under his feet shows total preoccupation with physical security, status, and possessions—literally surrounding himself with earthly value.",
+      "Seated Crowned Figure, Red Cloak & Stone Bench": "Sitting rigidly on a stone bench wearing a crown and red cloak signals authority, self-protection, and stubbornness. The posture is tight and guarded: he keeps everything locked down so nothing slips away, while risking cutting himself off from fresh flow.",
+      "City Skyline Background": "A city skyline behind him places his focus squarely in the bustling material world of commerce, status, and accumulation."
+    },
+    "connection_to_archetype": "This is security, conservation, and tight boundaries—smartly protecting resources or stability, or holding on so tightly out of fear that you block growth and generosity."
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "archetype": "Material Hardship & Missing Nearby Help",
+    "number_meaning": "Five breaks the closed wall of 4, introducing hardship, exposure, disruption, and feeling left out in the cold.",
+    "symbol_meanings": {
+      "Two Pentacles on Stained Glass & Church Window": "Two pentacles appear on the stained-glass window of a warm, lit church right beside the figures. That visual detail is sharp and poignant: warmth, shelter, and support exist right next to them, yet they aren't seeing or stepping into it.",
+      "Two Impoverished Figures (One on Crutches, One Cloaked)": "Two figures struggle past in ragged or cloaked attire, one leaning on crutches. Crutches and hardship show physical strain, vulnerability, financial pinch, or feeling wounded and unsupported.",
+      "Snow & Winter Ground": "Cold snow and barren winter ground strip away lush greenery—symbolizing scarcity, emotional chill, or a harsh season where resources feel thin."
+    },
+    "connection_to_archetype": "This is scarcity, hardship, and feeling shut out—going through a tough financial or emotional stretch while overlooking support or options closer than they look."
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "archetype": "Generosity, Fairness & Power Dynamics",
+    "number_meaning": "Six represents exchange, balance, and connection—here looking at how wealth, time, help, or resources move between people.",
+    "symbol_meanings": {
+      "Six Pentacles & Coins Dropping from Hand": "Six pentacles appear as coins are measured and distributed from hand to hand. This brings money and resources into active circulation rather than hoarding them under lock and key like the Four.",
+      "Merchant/Wealthy Figure & Measuring Scales": "A well-dressed figure holds balanced scales in one hand while giving coins with the other. The scales represent fairness, equity, and measuring what is right or owed—though having the scales and the coins in the same hand also reminds us that generosity can carry power, terms, or expectations.",
+      "Two Kneeling Beggars & Red Cloak": "Two figures kneel to receive help while the giver wears a rich red cloak. The dynamic highlights both real relief/generosity and unequal footing—asking whether help is given freely and respectfully or tied to strings and hierarchy."
+    },
+    "connection_to_archetype": "This is generosity, reciprocity, and fair exchange—giving, receiving, sharing resources, or navigating the balance of power in help and trade."
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "archetype": "Patience, Assessment & Long-Term Harvest",
+    "number_meaning": "Seven represents willpower, evaluation, and deliberate effort—here stepping back to check how a long-term investment is growing before rushing the next move.",
+    "symbol_meanings": {
+      "Seven Pentacles on Lush Vine Bush": "Seven pentacles grow among leaves on a flourishing bush/vine. Growing on a plant shows that real results develop organically over time—you can water and tend it, yet you can't yank a vine to make fruit ripen faster.",
+      "Standing Gardener Figure & Leaning Hoe/Shovel Tool": "He stands resting his hands on his hoe/shovel, looking down at the bush. Leaning on his tool instead of swinging it shows a pause for honest assessment: Is this growing the way I hoped? Should I stay patient, prune, or adjust my strategy?",
+      "Field, Boots & Green Landscape": "Sturdy boots, tilled soil, and green fields keep the scene grounded in practical reality and steady, unglamorous work."
+    },
+    "connection_to_archetype": "This is long-term investment and taking stock—pausing to evaluate progress, stay patient with slow growth, and decide where to put your energy next."
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "archetype": "Mastery, Repetition & Dedicated Craft",
+    "number_meaning": "Eight represents concentrated power, discipline, and steady focus—here channeled into honing a skill through consistent, detail-oriented work.",
+    "symbol_meanings": {
+      "Eight Carved Pentacles (Mounted on Wood & One on Workbench)": "Several finished pentacles hang mounted in a row while another sits on the workbench being carved. That shows visible progress and repetition—each coin represents practice, refinement, and skill built one piece at a time.",
+      "Seated Craftsman Figure, Hammer Tool, Chisel & Bench": "Sitting focused at a workbench with hammer and chisel signals deep absorption in the work itself. This isn't flashy shortcutting; it's quiet dedication and pride in doing things well.",
+      "Red Tunic & Distant Town/Castle Line": "A red tunic keeps physical drive and passion in the work, while a distant town or castle line on the horizon shows craftsmanship building toward a larger world and reputation."
+    },
+    "connection_to_archetype": "This is craftsmanship, focus, and skill mastery—putting in steady hours, sharpening your abilities, and paying close attention to detail."
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "archetype": "Self-Reliance, Refinement & Enjoying the Harvest",
+    "number_meaning": "Nine represents culmination and near-completion—here the ripe reward of independence, discipline, and cultivated comfort.",
+    "symbol_meanings": {
+      "Nine Pentacles on Berry Vines": "Nine pentacles hang richly across fruiting vines in an enclosed garden. After planting, tending, and crafting along the way, the vines are full—showing tangible abundance, self-sufficiency, and enjoying what you've built.",
+      "Elegant Woman, Gloved Hand & Yellow Hat": "She stands composed in refined attire and a bright yellow hat, looking serene and self-contained. That posture reflects earned independence, dignity, and comfort that comes from standing on your own two feet.",
+      "Hooded Falcon/Bird of Prey": "A falcon rests hooded on her gloved hand. Falcons are trained hunters, and hooding/handling one on a leather glove shows disciplined mastery over wild ambition and sharp instincts—having power and capability under calm control rather than chasing wildly.",
+      "Manor House Estate Background & Snail": "A grand manor house behind her signals established comfort and estate-level stability, while a small snail near the ground adds a subtle nod to slow, deliberate, unhurried pace and patience."
+    },
+    "connection_to_archetype": "This is self-reliance, luxury, and earned rewards—enjoying financial or personal independence, refined comfort, and the fruits of your own effort."
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "archetype": "Legacy, Family Stability & Lasting Wealth",
+    "number_meaning": "Ten completes the earthly sequence—where personal independence and hard work expand into enduring legacy, family security, and generational continuity.",
+    "symbol_meanings": {
+      "Ten Pentacles Arranged in Tree of Life Pattern": "Ten pentacles appear arranged in a sacred Tree of Life pattern above the scene. Framing earthly wealth within a Tree of Life layout connects material stability and family lineage to deeper order, purpose, and lasting structure.",
+      "Multi-Generational Family (Elderly Man, Woman, Man & Young Child)": "Figures across generations stand together—elderly wisdom, adult builders/partners, and a young child. Having multiple generations present shows continuity over time: passing down wisdom, assets, values, and security from one generation to the next.",
+      "Two White Dogs, Stone Archway, Family Crest & Estate Background": "White dogs loyal beside them, a solid stone archway, a family crest, and a grand estate all speak to belonging, protection, rootedness, and a lasting home base."
+    },
+    "connection_to_archetype": "This is legacy, generational wealth, and lasting security—building stability, family harmony, and enduring value that outlasts a single moment."
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "archetype": "The Studious Apprentice",
+    "number_meaning": "",
+    "symbol_meanings": {},
+    "connection_to_archetype": "As the apprentice seed of Earth, he stands in a plowed field with trees and distant mountains, holding a single golden pentacle carefully in both hands in a green tunic and red scarf/turban. Holding it with both hands shows careful focus, humility, and treating a new practical opportunity or skill like something precious to study and learn."
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "archetype": "The Steadfast Builder",
+    "number_meaning": "",
+    "symbol_meanings": {},
+    "connection_to_archetype": "As Earth in motion, he sits on a dark, heavy plow horse in full armor with a red helmet plume across a plowed field under a green horizon, holding a single pentacle steadily. Unlike fast, flashy knights, a heavy plow horse represents methodical stamina, reliability, routine, and unhurried determination that gets the job done thoroughly."
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "archetype": "The Nurturing Steward",
+    "number_meaning": "",
+    "symbol_meanings": {},
+    "connection_to_archetype": "As internalized Earth mastery, she sits on a throne carved with fruit and a goat (earth/sure-footedness) amid lush flora, trees, and a stream, holding a pentacle in her lap with a rabbit in the foreground. She blends practical warmth, household/business resourcefulness, bodily care, and grounded abundance—making people feel cared for and secure."
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "archetype": "The Sovereign of Abundance",
+    "number_meaning": "",
+    "symbol_meanings": {},
+    "connection_to_archetype": "As outward, structured mastery of Earth, he sits on a bull-adorned throne surrounded by vine-and-grape robes, flowers, armor boots, and a castle estate in the background, resting his hand firmly on a golden pentacle alongside a scepter. Bulls tie into earthy strength, endurance, and fertility, while the castle and vine motifs show seasoned financial/business leadership that builds and sustains real wealth."
+  }
+]

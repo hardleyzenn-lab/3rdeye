@@ -1,0 +1,782 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "present_situation": "You are standing right now at a live zero-point threshold—suspended between an old chapter that no longer defines you and brand-new territory with no pre-written script, safety net, or guaranteed roadmap attached.",
+    "mechanics": "Internally, you are experiencing a raw mixture of unjaded curiosity, restless nervous-system lightness, and willingness to experiment without knowing every downstream step in advance. Externally, conventional expectations, rigid labels, and familiar routines have loosened around you, leaving an open field where Card 2 (Challenge) tests whether your current openness stays grounded or tips into naive improvisation.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to confirm what old identity or template you have just stepped out of, and anchor your current beginner's freedom with the practical structure in Card 3 (Need to Focus On).",
+      "Align Card 7 (Advice) so you stay nimble and observant right now as your present leap moves toward Card 6 (Near Future) and matures into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "present_situation": "You are currently positioned at an active workbench of high personal agency—possessing the exact skills, contacts, communication tools, and elemental resources required to initiate tangible change in real time.",
+    "mechanics": "Internally, your mind is alert, articulate, and focused on converting abstract ideas into immediate physical execution rather than waiting passively for permission. Externally, key levers, conversations, and practical instruments are sitting directly within reach on the table right now, giving you active hands-on leverage to engage Card 2 (Challenge) directly.",
+    "cross_talks": [
+      "Verify how your present toolkit draws from Card 5 (Strengths) and aim your current bandwidth straight at the concrete priority in Card 3 (Need to Focus On) instead of scattering across side tricks.",
+      "Follow Card 7 (Advice) to keep your word and execution cleanly aligned as today's initiative carries into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "present_situation": "Your current situation is defined by quiet stillness, unspoken undercurrents, and veiled information—where the most decisive truths are operating beneath the surface rather than in loud public view.",
+    "mechanics": "Internally, your intuitive radar, dream life, and somatic gut instincts are heightened, picking up subtle discrepancies and hidden motives that surface logic cannot yet prove. Externally, overt movement is paused or shrouded in discretion, with key variables still undisclosed around Card 2 (Challenge) until the timing is ripe for revelation.",
+    "cross_talks": [
+      "Honor strict informational boundaries via Card 7 (Advice) and cross-check Card 9 (Hopes and Fears) so quiet intuitive listening does not get distorted by anxious guessing.",
+      "Watch how what you are quietly perceiving right now prepares you for the shift in Card 6 (Near Future) and clarifies Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "present_situation": "You are presently immersed in a fertile, creative, and organically unfolding environment—where ideas, relationships, or material ventures are actively gestating and responding to steady, nurturing care.",
+    "mechanics": "Internally, you are operating from embodied self-worth, sensory receptivity, and creative warmth, understanding that living growth cannot be forced on an artificial timetable. Externally, supportive relationships, tangible abundance, or artistic and business momentum surround you, softening friction from Card 2 (Challenge) through steady cultivation rather than brute force.",
+    "cross_talks": [
+      "Pair your current creative fertility with disciplined daily structure in Card 3 (Need to Focus On) and generous, grounded boundaries in Card 7 (Advice).",
+      "Track how the seeds currently rooting in your life expand through Card 6 (Near Future) toward a full harvest in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "present_situation": "Your present reality is anchored in firm structure, clear boundaries, executive accountability, and established rules—placing leadership, order, and long-term stability squarely at the center of the board.",
+    "mechanics": "Internally, you are approaching circumstances with stoic self-control, strategic discipline, and a non-negotiable demand for predictability and clear standards. Externally, formal frameworks, institutional authority, budgets, or defined hierarchies govern the room right now, testing against Card 2 (Challenge) whether structure protects progress or feels overly rigid.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 7 (Advice) to ensure your current command remains constructive and adaptable rather than defensive over-control.",
+      "Channel this structural authority into Card 3 (Need to Focus On) so present order carries reliably into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "present_situation": "You are currently operating inside an established tradition, formal institution, shared belief system, or mentorship framework—where proven protocols and recognized standards define the landscape.",
+    "mechanics": "Internally, you are weighing the value of lineage wisdom, ethical alignment, and structured guidance against your need for authentic personal conviction. Externally, formal programs, contracts, advisors, cultural norms, or institutional gatekeepers shape your immediate options, interacting directly with Card 2 (Challenge) around conformity versus legitimate mastery.",
+    "cross_talks": [
+      "Check Card 5 (Strengths) and Card 8 (External Environment) to see which proven allies or credentials support you right now, and follow Card 7 (Advice) on how to work with or refine existing rules.",
+      "Trace how your present commitment to shared standards shapes Card 6 (Near Future) and builds durable credibility in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "present_situation": "You are standing right now at a defining relational or moral crossroads—where wholehearted alignment, mutual reciprocity, and a conscious choice rooted in core values govern the present moment.",
+    "mechanics": "Internally, you are acutely aware of what genuinely resonates with your heart and conscience, making half-hearted compromise or double-mindedness impossible to ignore. Externally, a significant partnership, close collaboration, or pivotal fork in the road stands front and center, directly confronting Card 2 (Challenge) through the lens of authentic commitment.",
+    "cross_talks": [
+      "Inspect Card 9 (Hopes and Fears) to clear away lingering hesitation around choice or vulnerability, and align Card 7 (Advice) with undivided personal integrity.",
+      "Observe how the alignment you choose right now sets the trajectory for Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "present_situation": "Your current situation is charged with high-velocity momentum, fierce willpower, and determined forward drive—keeping opposing forces harnessed under focused directional command.",
+    "mechanics": "Internally, you are locking conflicting emotions and doubts into single-minded grit, refusing to stall even while tensions pull from multiple directions at once. Externally, fast-moving projects, travel, competitive pressure, or active breakthroughs keep the pace intense, colliding head-on with Card 2 (Challenge) through sheer momentum.",
+    "cross_talks": [
+      "Use Card 3 (Need to Focus On) and Card 7 (Advice) as your steering reins right now so high speed stays aligned with true direction rather than burning out.",
+      "Track how your current drive carries through Card 6 (Near Future) into hard-won victory in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "present_situation": "You are presently navigating a high-stakes or emotionally charged situation through quiet fortitude, patient self-regulation, and compassionate courage rather than noisy confrontation.",
+    "mechanics": "Internally, your nervous system is actively mastering reactive fear, anger, or impatience—holding calm poise while staying fully connected to your authentic power. Externally, a demanding dynamic, sensitive relationship, or intense pressure requires steady, non-reactive grace, disarming Card 2 (Challenge) through enduring resilience.",
+    "cross_talks": [
+      "Draw directly on your proven inner composure in Card 5 (Strengths) and maintain gentle, unshakeable boundaries via Card 7 (Advice).",
+      "Watch how your present quiet mastery stabilizes Card 6 (Near Future) and anchors lasting triumph in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "present_situation": "You are currently in a deliberate season of inward withdrawal, quiet contemplation, and autonomous truth-seeking—stepping back from external noise to consult your own inner compass.",
+    "mechanics": "Internally, superficial social chatter and external validation have lost their pull as you audit your real motives, lessons, and next direction in solitude. Externally, your pace is intentionally measured and private, creating protective distance from the immediate pressure of Card 2 (Challenge) while you clarify what is genuinely true.",
+    "cross_talks": [
+      "Honor this reflective space via Card 7 (Advice) without drifting into fearful isolation, and distill your insights straight into Card 3 (Need to Focus On).",
+      "Notice how the clarity you are gathering right now illuminates Card 6 (Near Future) and guides you into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "present_situation": "You are standing right at the center of a live, turning cycle—where shifting external timing, unexpected openings, and larger systemic currents are actively rearranging the board in real time.",
+    "mechanics": "Internally, you are recognizing that rigid control cannot dictate every variable right now, inviting nimble adaptability as circumstances rotate beneath your feet. Externally, sudden developments, serendipitous timing, or cyclical pivots are visibly underway, reshaping how Card 2 (Challenge) operates from one week to the next.",
+    "cross_talks": [
+      "Stay agile and responsive in Card 7 (Advice) while anchoring onto concrete priorities in Card 3 (Need to Focus On) so shifting momentum works in your favor.",
+      "Track where the turning wheel carries you through Card 6 (Near Future) and into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "present_situation": "Your present situation is governed by objective accountability, clear cause and effect, and an active balancing of the scales—where facts, contracts, and fairness hold primary weight.",
+    "mechanics": "Internally, you are evaluating choices with sober, unsentimental clarity, weighing consequences honestly without rationalizing away hard truths. Externally, legal matters, formal agreements, evaluations, or direct truth-telling are active on the table right now, testing Card 2 (Challenge) against impartial standards and documented reality.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 7 (Advice) to see how past actions produced today's ledger and what clean accountability requires right now.",
+      "Watch how impartial balance today carries forward into Card 6 (Near Future) and settles cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "present_situation": "You are currently suspended in an intentional pause or transitional limbo—where normal forward speed has halted so an essential shift in perspective can take place.",
+    "mechanics": "Internally, trying to force immediate answers only creates strain, whereas calm surrender reveals a radically different angle on the entire situation. Externally, timelines are temporarily stalled, decisions remain pending, or a voluntary sacrifice is in play, neutralizing the urgency of Card 2 (Challenge) until deeper insight clicks.",
+    "cross_talks": [
+      "Align Card 7 (Advice) with patient non-attachment and let this inverted viewpoint reshape your priorities in Card 3 (Need to Focus On).",
+      "Observe how today's productive suspension releases cleanly into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "present_situation": "You are standing right in the middle of an irreversible ending and profound structural transition—where an outdated role, commitment, or identity has reached its natural conclusion.",
+    "mechanics": "Internally, you are shedding expired attachments and grieving what has run its course, making psychological room for a completely regenerated chapter. Externally, a chapter, contract, relationship dynamic, or phase of life is visibly closing out right now, stripping Card 2 (Challenge) of its old foundation.",
+    "cross_talks": [
+      "Confirm what is permanently complete in Card 4 (Your Past / Leaving) and follow Card 7 (Advice) by letting go cleanly rather than clinging to expired forms.",
+      "Look across to Card 6 (Near Future) and Card 10 (Potential Outcome) to see the fresh life force emerging from cleared ground."
+    ]
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "present_situation": "Your current situation centers on active calibration, steady healing, and patient integration—blending contrasting elements, schedules, or emotions into sustainable equilibrium.",
+    "mechanics": "Internally, your nervous system is practicing moderation and self-regulation, finding the middle path between extremes rather than swinging reactively. Externally, diplomatic pacing, gradual recovery, and cooperative adjustment are underway, steadily dissolving the friction of Card 2 (Challenge) through measured balance.",
+    "cross_talks": [
+      "Anchor your daily rhythm in Card 3 (Need to Focus On) and Card 7 (Advice) while drawing on the natural poise sitting in Card 5 (Strengths).",
+      "Carry this harmonious integration steadily into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "present_situation": "You are currently entangled in—or acutely confronting—a powerful attachment, fear-driven habit, tempting compromise, or restrictive dynamic that feels tighter than it actually is.",
+    "mechanics": "Internally, scarcity panic, compulsion, shadow cravings, or limiting self-stories are exerting strong gravitational pull on your choices right now. Externally, an unhealthy contract, manipulative dynamic, material hook, or rigid obligation defines the immediate landscape, locking directly into Card 2 (Challenge) until you recognize the chains are loose.",
+    "cross_talks": [
+      "Cross-check Card 9 (Hopes and Fears) to expose the exact fear keeping you hooked, and use Card 3 (Need to Focus On) plus Card 7 (Advice) to reclaim sovereign boundaries.",
+      "Track how waking up to your real leverage today opens liberation in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "present_situation": "You are right in the midst of a sudden disruption, shocking revelation, or structural shake-up—where fragile assumptions and unstable arrangements are breaking open in real time.",
+    "mechanics": "Internally, comforting illusions have just cracked apart, delivering an intense, unmistakable wake-up call that strips away denial instantly. Externally, unexpected news, abrupt cancellations, or blunt truths have shaken the foundation around you, colliding directly with Card 2 (Challenge) as unsustainable facades collapse.",
+    "cross_talks": [
+      "Lean on your genuine, unshakeable assets in Card 5 (Strengths) and follow Card 7 (Advice) to stay grounded while unstable debris clears.",
+      "Watch how today's sudden clearing makes room for real bedrock in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "present_situation": "You are currently resting in a clear, restorative space of renewed hope, spiritual transparency, and quiet alignment—breathing fresh air after an exhausting storm.",
+    "mechanics": "Internally, cynicism and heavy tension are washing away, replaced by calm faith, unguarded authenticity, and clear creative vision. Externally, supportive goodwill, healing conversations, and encouraging signs are present in your environment, soothing the friction of Card 2 (Challenge) with steady optimism.",
+    "cross_talks": [
+      "Ground your present clarity into practical daily action via Card 3 (Need to Focus On) and unguarded honesty in Card 7 (Advice).",
+      "Trace how this quiet renewal gains momentum through Card 6 (Near Future) into tangible fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "present_situation": "Your present situation is veiled in ambiguity, shifting subtext, and heightened subconscious activity—where full visibility is not yet available and hidden currents shape the mood.",
+    "mechanics": "Internally, vivid dreams, somatic hunches, and buried anxieties are stirring close to the surface, demanding careful separation between real intuition and anxious projection. Externally, mixed signals, incomplete facts, or unspoken agendas blur the picture right now, complicating Card 2 (Challenge) until fog lifts.",
+    "cross_talks": [
+      "Rely on grounded fact-checking in Card 3 (Need to Focus On) and patient discernment in Card 7 (Advice) while keeping Card 9 (Hopes and Fears) from spiraling.",
+      "Watch how navigating today's uncertainty with calm awareness leads toward clearer ground in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "present_situation": "You are currently standing in bright daylight, unmistakable clarity, joyful vitality, and visible momentum—where truth, warmth, and positive recognition illuminate your immediate path.",
+    "mechanics": "Internally, self-doubt and heavy overthinking have cleared away, leaving radiant confidence, creative enthusiasm, and uncomplicated optimism. Externally, transparent agreements, warm collaboration, and tangible wins are active right now, cutting cleanly through the shadow of Card 2 (Challenge).",
+    "cross_talks": [
+      "Channel your present energy directly into Card 3 (Need to Focus On) and bold, generous visibility via Card 7 (Advice).",
+      "Carry this bright, transparent momentum straight through Card 6 (Near Future) into lasting fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "present_situation": "You are standing right now at a defining moment of reckoning, inner awakening, and self-evaluation—answering a clear call to rise into an upgraded standard and leave an old version of yourself behind.",
+    "mechanics": "Internally, past experiences are clicking into coherent meaning without shame, waking up your conscience and clarity about what truly matters now. Externally, a pivotal decision, major announcement, or irreversible turning point is active on the table, directly confronting Card 2 (Challenge) with higher accountability.",
+    "cross_talks": [
+      "Confirm what stays permanently closed in Card 4 (Your Past / Leaving) and align Card 7 (Advice) with answering your true calling honestly.",
+      "Watch how today's awakening reshapes Card 6 (Near Future) and culminates in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "present_situation": "You are currently standing at a point of major cycle completion, earned mastery, and integrated wholeness—having brought a significant chapter to full, coherent fruition.",
+    "mechanics": "Internally, scattered lessons have locked together into seasoned confidence, self-actualization, and deep satisfaction with how far you have come. Externally, key milestones are concluding successfully and wider horizons are opening around you, positioning you above Card 2 (Challenge) with hard-won competence.",
+    "cross_talks": [
+      "Deploy your full integration from Card 5 (Strengths) across Card 3 (Need to Focus On) and Card 7 (Advice) as you prepare for your next spiral of growth.",
+      "Carry this complete foundation smoothly into Card 6 (Near Future) and next-level expansion in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "present_situation": "You are currently holding a live, fresh spark of inspiration, creative urgency, or bold entrepreneurial impulse—standing right at the ignition point of a brand-new venture or passionate direction.",
+    "mechanics": "Internally, stale lethargy has lifted into electric curiosity, instinctive courage, and eagerness to act before overthinking cools the flame. Externally, a new idea, green light, or exciting opening has just landed in front of you, challenging Card 2 (Challenge) with raw creative momentum.",
+    "cross_talks": [
+      "Aim this live spark straight at concrete structure in Card 3 (Need to Focus On) and decisive follow-through in Card 7 (Advice) so it catches real fuel.",
+      "Track how today's ignition develops across Card 6 (Near Future) into durable mastery in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "present_situation": "You are currently standing at an elevated vantage point—holding a clear initial foundation in one hand while mapping out a bold outward expansion beyond familiar territory.",
+    "mechanics": "Internally, short-term reactive thinking has shifted into macro-level planning, strategic foresight, and restlessness to grow past old limits. Externally, two distinct horizons—staying comfortable versus stepping into wider markets or territory—define your immediate board alongside Card 2 (Challenge).",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to release expired comfort zones and align Card 7 (Advice) with committing to your broader blueprint.",
+      "Confront any hesitation in Card 9 (Hopes and Fears) as your present planning moves into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "present_situation": "You are presently positioned in active forward expansion—watching early initiatives you already launched gain traction across wider horizons while preparing for incoming returns.",
+    "mechanics": "Internally, anxious doubt has matured into seasoned foresight, strategic patience, and confident anticipation of broader growth. Externally, distant contacts, expanding collaborations, or outward ventures are actively underway, stretching you beyond local constraints in Card 2 (Challenge).",
+    "cross_talks": [
+      "Strengthen your operational readiness via Card 3 (Need to Focus On) and Card 7 (Advice) so incoming growth lands smoothly.",
+      "Watch how today's outward reach compounds through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "present_situation": "Your present situation is anchored in a joyful milestone, harmonious foundation, and supportive community recognition—giving you a stable, celebratory checkpoint right now.",
+    "mechanics": "Internally, chronic hustle tension is resting in genuine gratitude, relief, and grounded pride in what you have built so far. Externally, a home milestone, shared win, welcoming environment, or aligned team surrounds you, buffering you against the pressure of Card 2 (Challenge).",
+    "cross_talks": [
+      "Draw reinforcement from loyal allies in Card 5 (Strengths) and honor this solid base in Card 7 (Advice) while preparing your next step in Card 3 (Need to Focus On).",
+      "Carry this stable foundation forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "present_situation": "You are currently operating inside a noisy, competitive, or fragmented arena—where clashing agendas, spirited debates, and competing priorities create constant friction around you.",
+    "mechanics": "Internally, your competitive instincts are alert and tested, forcing you to sharpen your stance rather than coasting on unchallenged assumptions. Externally, rival voices, brainstorming clashes, or scattered team dynamics surround your daily bandwidth, locking directly into Card 2 (Challenge).",
+    "cross_talks": [
+      "Keep your energy laser-focused on Card 3 (Need to Focus On) and maintain strategic poise in Card 7 (Advice) instead of wasting fuel on petty ego fights.",
+      "Watch how cutting through today's static sharpens your trajectory toward Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "present_situation": "You are currently riding a wave of visible success, public validation, and confident leadership—standing in front of peers or stakeholders with clear momentum behind your banner.",
+    "mechanics": "Internally, self-doubt has given way to earned self-belief, poise, and the unmistakable assurance of knowing your strategy works. Externally, recognition, praise, promotions, or visible wins are active right now, giving you strong leverage over Card 2 (Challenge).",
+    "cross_talks": [
+      "Accept visibility gracefully in Card 7 (Advice) while keeping daily execution disciplined in Card 3 (Need to Focus On) so applause stays grounded.",
+      "Track how today's public momentum carries forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "present_situation": "You are currently holding elevated strategic ground against active pushback—standing firm to defend your position, boundaries, or hard-won gains from incoming pressure.",
+    "mechanics": "Internally, you feel fiercely protective of your convictions and determined not to yield territory you earned legitimately. Externally, critics, competitors, or demanding circumstances are testing your perimeter right now, interfacing directly with Card 2 (Challenge).",
+    "cross_talks": [
+      "Hold your line with calm, focused conviction in Card 7 (Advice) while drawing on your core resilience in Card 5 (Strengths) and Card 3 (Need to Focus On).",
+      "Watch how standing firm today secures your standing into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "present_situation": "Your present situation is moving at rapid, high-velocity speed—with messages, decisions, travel, or project developments accelerating simultaneously without bottlenecks.",
+    "mechanics": "Internally, sluggish hesitation is gone; your mind is operating with fast reflexes, decisive clarity, and urgent forward focus. Externally, quick communications, sudden green lights, and rapid movement dominate your days right now, outpacing the friction of Card 2 (Challenge).",
+    "cross_talks": [
+      "Steer this fast current accurately via Card 3 (Need to Focus On) and swift, decisive action in Card 7 (Advice).",
+      "Track where today's rapid momentum lands across Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "present_situation": "You are presently standing in the final stretch of a demanding endurance test—weary from past battles yet alert, resilient, and determined to guard your progress through the last mile.",
+    "mechanics": "Internally, battle fatigue and lingering wariness tempt you toward hyper-vigilance, even as deep inner grit keeps you upright. Externally, residual pressure or late-stage hurdles test your stamina right now, rubbing directly against Card 2 (Challenge).",
+    "cross_talks": [
+      "Draw on proven staying power in Card 5 (Strengths), release finished fights in Card 4 (Your Past / Leaving), and pace your energy wisely in Card 7 (Advice).",
+      "Carry your hard-won boundary discipline across Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "present_situation": "You are currently carrying a heavy load of overlapping responsibilities, deadlines, and operational commitments—pushing your personal bandwidth close to maximum capacity.",
+    "mechanics": "Internally, conscientious duty and stubborn self-reliance are driving you to haul everything solo, risking exhaustion and tunnel vision. Externally, high workload volume and accumulated obligations weigh directly on your shoulders right now, magnifying Card 2 (Challenge).",
+    "cross_talks": [
+      "Apply ruthless prioritization and delegation via Card 7 (Advice) and narrow your effort strictly to Card 3 (Need to Focus On).",
+      "Watch how lightening excess weight today frees you to reach Card 6 (Near Future) and Card 10 (Potential Outcome) intact."
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "present_situation": "You are currently energized by fresh creative curiosity, playful exploration, and an exciting new idea or message—approaching your situation with lively beginner's enthusiasm.",
+    "mechanics": "Internally, heavy seriousness has softened into unjaded wonder, creative agility, and eagerness to test new possibilities hands-on. Externally, fresh news, an intriguing creative spark, or a spontaneous opportunity is active around you, lightening the weight of Card 2 (Challenge).",
+    "cross_talks": [
+      "Keep your curiosity alive via Card 7 (Advice) while grounding early enthusiasm in the practical steps of Card 3 (Need to Focus On).",
+      "Track how today's playful spark matures through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "present_situation": "You are currently charging forward in a bold, high-octane sprint—driven by passionate conviction, risk-taking energy, and urgent kinetic momentum.",
+    "mechanics": "Internally, cautious hesitation has burned away into magnetic confidence, daring ambition, and immediate hunger for action. Externally, fast-paced pursuits, bold pitches, travel, or intense creative drive define the current room, confronting Card 2 (Challenge) head-on.",
+    "cross_talks": [
+      "Channel this fiery speed cleanly through Card 3 (Need to Focus On) and calibrated discipline in Card 7 (Advice) so momentum doesn't scatter.",
+      "Watch how directed daring carries into Card 6 (Near Future) and durable success in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "present_situation": "You are currently inhabiting a posture of magnetic self-assurance, creative warmth, and sovereign leadership—commanding your space with vibrant, unapologetic presence.",
+    "mechanics": "Internally, people-pleasing and self-doubt are absent; you feel grounded in your authentic fire, intuition, and personal magnetism. Externally, peers and collaborators respond to your confident energy and clear boundaries, disarming Card 2 (Challenge) with poised charisma.",
+    "cross_talks": [
+      "Lead with warm, sovereign clarity in Card 7 (Advice) while leveraging your natural strengths in Card 5 (Strengths).",
+      "Carry this radiant self-command forward through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "present_situation": "You are currently operating from visionary executive command—seeing the entire strategic landscape clearly and directing resources, people, and bold initiatives toward a high-level mission.",
+    "mechanics": "Internally, small-scale reactive worry is replaced by fearless big-picture ownership, persuasive conviction, and entrepreneurial mastery. Externally, leadership authority, enterprise decisions, or influential partnerships define your current reality, rising above Card 2 (Challenge).",
+    "cross_talks": [
+      "Pair your visionary command with disciplined execution in Card 3 (Need to Focus On) and Card 7 (Advice).",
+      "Track how today's strategic leadership builds lasting impact across Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "present_situation": "Your present situation is defined by a razor-sharp breakthrough of unvarnished truth, objective clarity, and decisive mental focus—slicing straight through lingering fog or ambiguity.",
+    "mechanics": "Internally, wishful thinking and emotional rationalization have snapped into cold, crystalline insight; you see the exact anatomy of the matter without distortion. Externally, a blunt conversation, clear verdict, piece of hard evidence, or binary decision sits squarely on the table right now, cutting directly into Card 2 (Challenge).",
+    "cross_talks": [
+      "Use clear, concise truth-telling via Card 7 (Advice) and aim your sharp mental focus directly at Card 3 (Need to Focus On).",
+      "Check Card 9 (Hopes and Fears) to steady any nerves around hard truths as today's clarity carries into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "present_situation": "You are currently holding a tense, deliberate mental stalemate—paused at a binary crossroads while two competing truths, loyalties, or options sit balanced behind a protective blindfold.",
+    "mechanics": "Internally, your nervous system is enforcing calm stillness so urgency or emotional noise cannot push you into a premature, irreversible call. Externally, a negotiation is paused, information remains incomplete, or an either/or choice stands in front of you, locking directly with Card 2 (Challenge).",
+    "cross_talks": [
+      "Maintain composed boundaries in Card 7 (Advice) while gathering missing facts quietly via Card 3 (Need to Focus On).",
+      "Inspect Card 9 (Hopes and Fears) to spot what bias keeps the blindfold tied before moving into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "present_situation": "You are currently sitting inside the raw clarity of a painful truth, emotional disappointment, or sharp disillusionment—where comforting illusions have been pierced open.",
+    "mechanics": "Internally, you are processing genuine grief, heartbreak, or the sharp sting of reality colliding with prior expectations, yet the fog of denial is finally gone. Externally, a hard conversation, rejection, separation, or sobering realization defines the immediate atmosphere around Card 2 (Challenge).",
+    "cross_talks": [
+      "Allow honest emotional processing without numbing out via Card 7 (Advice), lean on your core resilience in Card 5 (Strengths), and confirm what closes in Card 4 (Your Past / Leaving).",
+      "Watch how clean emotional truth today opens genuine healing across Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "present_situation": "Your current situation is a deliberate cognitive sanctuary and recuperation pause—stepping back from mental combat and external noise so an overloaded nervous system can reset.",
+    "mechanics": "Internally, racing thoughts and battle fatigue are slowing into stillness, quiet integration, and restorative rest. Externally, external demands have quieted or you have intentionally pulled back from active skirmishes, depriving Card 2 (Challenge) of reactive fuel.",
+    "cross_talks": [
+      "Honor this recovery window without guilt via Card 7 (Advice), consolidate lessons from Card 4 (Your Past / Leaving), and prepare rested focus for Card 3 (Need to Focus On).",
+      "Carry your restored mental clarity forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "present_situation": "You are presently navigating a sharp, zero-sum conflict, ego clash, or bad-faith dynamic—where hollow arguments and political tension contaminate the immediate environment.",
+    "mechanics": "Internally, defensive pride and the temptation to force hostile players into submission are testing your self-restraint right now. Externally, someone nearby is playing dirty, shifting goalposts, or baiting you into an unwinnable fight, amplifying Card 2 (Challenge).",
+    "cross_talks": [
+      "Disengage tactically from rigged arguments in Card 7 (Advice), verify allies in Card 8 (External Environment), and protect your core energy in Card 3 (Need to Focus On).",
+      "Watch how preserving your peace today positions you cleanly for Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "present_situation": "You are currently mid-passage in a calm, solemn, and necessary transition—steadily steering away from turbulent stress toward quieter, more rational waters.",
+    "mechanics": "Internally, emotional turbulence has settled into pragmatic acceptance; you are focused strictly on safe forward movement rather than rehashing past drama. Externally, a role change, relocation, peaceful separation, or steady recovery is underway right now, leaving Card 2 (Challenge) behind on the far shore.",
+    "cross_talks": [
+      "Keep your gaze forward rather than looking back at Card 4 (Your Past / Leaving) and steer steadily via Card 7 (Advice).",
+      "Track your arrival onto calmer, stable ground across Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "present_situation": "Your current situation involves asymmetric information, discreet strategy, or unspoken agendas—requiring street-smart discernment and careful operational discretion.",
+    "mechanics": "Internally, your intellect is tuned into subtle inconsistencies, hidden motives, and fine-print loopholes beneath polite surface appearances. Externally, either someone around you is withholding full transparency, or you are executing a quiet, independent workaround around Card 2 (Challenge).",
+    "cross_talks": [
+      "Keep sensitive plans confidential in Card 7 (Advice), verify details via Card 3 (Need to Focus On), and watch Card 8 (External Environment) closely.",
+      "Ensure clean, ethical precision today so strategy lands soundly in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "present_situation": "You are currently experiencing a tight sense of mental restriction, overthinking, or perceived entrapment—feeling boxed in by rules or anxiety loops even though an exit exists.",
+    "mechanics": "Internally, catastrophic worst-case projections and self-doubt have tightened a psychological blindfold that makes barriers look taller than they are. Externally, red tape, conflicting opinions, or intimidating obligations create pressure around you, magnifying Card 2 (Challenge).",
+    "cross_talks": [
+      "Loosen the blindfold through direct reality-testing in Card 7 (Advice), examine the fear in Card 9 (Hopes and Fears), and lean on real assets in Card 5 (Strengths).",
+      "Watch how stepping out of mental paralysis today opens movement in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "present_situation": "Your present reality is marked by acute mental strain, midnight over-analysis, and heavy worry—where anxious projections feel vivid and exhausting in the quiet hours.",
+    "mechanics": "Internally, racing thoughts, lingering self-reproach, or fear of impending accountability are overloading your nervous system right now. Externally, a stressful deadline, unresolved uncertainty, or difficult conversation weighs on your mind alongside Card 2 (Challenge).",
+    "cross_talks": [
+      "Bring every anxious scenario into objective daylight on paper via Card 7 (Advice), compare Card 9 (Hopes and Fears) with Card 10 (Potential Outcome), and take one concrete step in Card 3 (Need to Focus On).",
+      "Notice how grounding facts today relieves mental pressure across Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "present_situation": "You are standing right at the absolute rock-bottom endpoint of an exhausted struggle, failed plan, or painful betrayal—where nothing more can collapse and a clean slate begins.",
+    "mechanics": "Internally, prolonged dread and denial have finally ended because the worst has already landed, bringing a strange, quiet liberation from further worry. Externally, an expired commitment, project, or dynamic has reached total finality, stripping Card 2 (Challenge) of any remaining hold.",
+    "cross_talks": [
+      "Accept complete closure without clinging via Card 7 (Advice), confirm what is permanently buried in Card 4 (Your Past / Leaving), and focus forward.",
+      "Look straight toward the rising dawn in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "present_situation": "Your present situation is buzzing with alert curiosity, probing questions, rapid communication, and sharp scrutiny—keeping your mind agile and investigative.",
+    "mechanics": "Internally, you are vigilant, analytical, and eager to verify facts, read fine print, and ask direct questions before committing. Externally, new intelligence, candid feedback, lively debates, or close observation surround you right now, interacting directly with Card 2 (Challenge).",
+    "cross_talks": [
+      "Stay inquisitive and verify every source via Card 7 (Advice) while channeling gathered facts into Card 3 (Need to Focus On).",
+      "Track how today's sharp intelligence informs Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "present_situation": "You are currently moving with breakneck intellectual urgency, blunt directness, and fierce logical conviction—cutting straight through hesitation and red tape.",
+    "mechanics": "Internally, timid second-guessing is gone; once your mind locks onto the truth, you charge forward with relentless verbal and mental speed. Externally, fast-moving debates, urgent decisions, or direct confrontations define the immediate pace alongside Card 2 (Challenge).",
+    "cross_talks": [
+      "Aim your sharp momentum accurately via Card 3 (Need to Focus On) and calibrate delivery in Card 7 (Advice) so speed does not trample nuance.",
+      "Watch how focused decisiveness carries into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "present_situation": "You are currently occupying a position of clear-eyed discernment, firm boundaries, and unsentimental wisdom—evaluating everything by consistent actions rather than flattering words.",
+    "mechanics": "Internally, emotional fog has cleared into calm, objective self-respect and razor-sharp analytical perception. Externally, you are enforcing clean standards—or dealing directly with a candid, no-nonsense authority—cutting straight through excuses in Card 2 (Challenge).",
+    "cross_talks": [
+      "Hold your boundaries with calm, articulate poise via Card 7 (Advice) and draw on your analytical clarity in Card 5 (Strengths).",
+      "Carry this sovereign discernment forward through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "present_situation": "Your present situation is governed by impartial executive judgment, structured logic, and formal authority—placing rules, ethics, and strategic clarity at the center.",
+    "mechanics": "Internally, personal bias has yielded to cool, grandmaster elevation and principled accountability across every variable. Externally, contracts, legal frameworks, institutional standards, or decisive leadership structure the room right now, countering chaos in Card 2 (Challenge).",
+    "cross_talks": [
+      "Align your decisions with documented rigor via Card 7 (Advice) and leverage structural strengths in Card 5 (Strengths).",
+      "Track how principled command today anchors Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "present_situation": "You are currently standing inside a fresh, overflowing emotional opening—where heartfelt receptivity, spiritual grace, or inspired creative flow softens defenses and begins anew.",
+    "mechanics": "Internally, old cynicism and emotional numbness have washed away into tender openness, vulnerability, and quiet heart-led clarity. Externally, a sincere connection, warm gesture, reconciliation, or inspiring artistic spark is active right now, soothing Card 2 (Challenge).",
+    "cross_talks": [
+      "Keep your heart open without over-guarding via Card 7 (Advice) while anchoring emotional flow into steady structure in Card 3 (Need to Focus On).",
+      "Cross-check Card 9 (Hopes and Fears) to release fear of vulnerability as today's seed grows into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "present_situation": "Your present situation centers on a balanced, eye-to-eye partnership, mutual trust, and harmonious two-way reciprocity—replacing solo effort with genuine alignment.",
+    "mechanics": "Internally, defensive scorekeeping has softened into active empathy, relaxed trust, and shared emotional presence. Externally, a romantic partner, close friend, or deeply aligned collaborator meets you on equal footing right now, resolving Card 2 (Challenge) through mutual respect.",
+    "cross_talks": [
+      "Nurture balanced give-and-take via Card 7 (Advice) and lean on your natural relational assets in Card 5 (Strengths).",
+      "Watch how today's mutual bond deepens through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "present_situation": "You are currently surrounded by warm camaraderie, supportive allies, creative collaboration, and shared celebration—experiencing genuine belonging and uplifting social momentum.",
+    "mechanics": "Internally, heavy solitary pressure has lifted into gratitude, lighthearted relief, and emotional buoyancy. Externally, friendships, team milestones, reunions, or collaborative circles are active around you right now, buffering you against Card 2 (Challenge).",
+    "cross_talks": [
+      "Lean into trusted community support via Card 7 (Advice) while keeping personal priorities grounded in Card 3 (Need to Focus On).",
+      "Carry this collaborative goodwill forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "present_situation": "You are presently resting in a quiet, introspective plateau—feeling mildly uninspired or emotionally withdrawn while an unassuming new opportunity sits quietly within arm's reach.",
+    "mechanics": "Internally, fatigue or lingering disappointment from earlier experiences has pulled your focus inward, making familiar choices feel flat. Externally, surface options fail to excite you while a subtle opening waits quietly to be noticed past the fog of Card 2 (Challenge).",
+    "cross_talks": [
+      "Release lingering regret in Card 4 (Your Past / Leaving), look up consciously via Card 7 (Advice), and realign attention in Card 3 (Need to Focus On).",
+      "Observe how shifting your gaze today unlocks movement in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "present_situation": "You are currently processing a sobering emotional disappointment or sense of loss—focusing intently on what spilled while two intact cups still stand quietly behind you.",
+    "mechanics": "Internally, genuine sorrow, regret, or self-reproach demands honest acknowledgment rather than stoic suppression right now. Externally, an expectation fell short or a plan leaked away, anchoring Card 2 (Challenge) until you pivot toward what remains intact.",
+    "cross_talks": [
+      "Honor your grief cleanly without getting stuck in Card 7 (Advice), confirm what stays behind in Card 4 (Your Past / Leaving), and lean on intact assets in Card 5 (Strengths).",
+      "Watch how turning around today opens the bridge to Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "present_situation": "Your present situation is bathed in warm nostalgia, familiar goodwill, heartfelt reconnection, and unjaded simplicity—bringing comforting roots back into focus.",
+    "mechanics": "Internally, guarded adult armor has softened into tender memory, inner-child warmth, and appreciation for authentic kindness. Externally, an old friend, past collaborator, family bond, or foundational creative joy is active right now, melting tension in Card 2 (Challenge).",
+    "cross_talks": [
+      "Respond with sincere warmth via Card 7 (Advice) while checking Card 4 (Your Past / Leaving) to keep nostalgia grounded in present wisdom.",
+      "Carry this authentic goodwill forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "present_situation": "You are currently surrounded by a dazzling array of competing options, daydreams, mixed signals, and seductive possibilities—making clear discernment essential right now.",
+    "mechanics": "Internally, imaginative excitement and wishful projection are pulling your attention in several directions at once. Externally, multiple offers, flattering promises, or ambiguous agendas cloud the table, magnifying Card 2 (Challenge) until you verify real substance.",
+    "cross_talks": [
+      "Strip away illusions ruthlessly via Card 7 (Advice), confront fear of missing out in Card 9 (Hopes and Fears), and apply the filter of Card 3 (Need to Focus On).",
+      "Watch how choosing grounded substance today clarifies Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "present_situation": "You are currently in the middle of a deliberate, soul-led walk-away—quietly leaving behind an emotionally hollow or outgrown situation in search of deeper personal truth.",
+    "mechanics": "Internally, sunk-cost guilt and nostalgia have lost their hold as quiet self-respect tells you it is time to move toward higher ground. Externally, you are stepping away from an unfulfilling dynamic, role, or environment right now, stripping Card 2 (Challenge) of its leverage.",
+    "cross_talks": [
+      "Align your departure cleanly with Card 4 (Your Past / Leaving) and calm detachment in Card 7 (Advice).",
+      "Follow your upward path across Card 6 (Near Future) toward deeper alignment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "present_situation": "You are currently enjoying a deeply satisfying season of personal fulfillment, emotional contentment, and tangible pride—resting comfortably with your own cup full.",
+    "mechanics": "Internally, anxious striving has settled into relaxed self-sufficiency, gratitude, and quiet confidence in what you have earned. Externally, a cherished goal, comfortable environment, or personal milestone surrounds you right now, softening Card 2 (Challenge).",
+    "cross_talks": [
+      "Stay grounded in gratitude via Card 7 (Advice) and draw on your self-made stability in Card 5 (Strengths).",
+      "Carry this genuine contentment forward through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "present_situation": "Your present situation is anchored in deep emotional harmony, relational wholeness, and shared peace—surrounded by genuine mutual support and belonging.",
+    "mechanics": "Internally, lingering friction has given way to serene contentment, moral alignment, and emotional safety. Externally, family harmony, close partnership, or supportive community bonds flourish right now, overriding Card 2 (Challenge) with lasting warmth.",
+    "cross_talks": [
+      "Nurture your core relationships consciously via Card 7 (Advice) and lean on your supportive circle in Card 5 (Strengths).",
+      "Watch how this harmonious foundation sustains Card 6 (Near Future) and culminates in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "present_situation": "You are currently receiving—or embodying—a tender emotional message, gentle apology, intuitive nudge, or fresh creative spark marked by disarming sincerity.",
+    "mechanics": "Internally, rigid logic has softened into imaginative openness, gut sensitivity, and playful vulnerability. Externally, a heartfelt gesture, unexpected olive branch, or artistic inspiration is present right now, melting defensive tension in Card 2 (Challenge).",
+    "cross_talks": [
+      "Listen openly to subtle intuitive signals via Card 7 (Advice) while grounding early sparks in Card 3 (Need to Focus On).",
+      "Track how today's gentle opening develops across Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "present_situation": "Your current situation is infused with heartfelt idealism, romantic or artistic pursuit, and graceful emotional momentum—leading directly with what moves your spirit.",
+    "mechanics": "Internally, cold hesitation has dissolved into poetic conviction and wholehearted devotion to an inspiring vision or connection. Externally, a sincere invitation, creative pitch, or devoted ally is active on the board right now, cutting through cynicism in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lead with authentic passion via Card 7 (Advice) while balancing idealism with practical structure in Card 3 (Need to Focus On) and Card 5 (Strengths).",
+      "Watch how heart-led momentum carries into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "present_situation": "You are currently operating from deep empathic clarity, emotional poise, and intuitive attunement—reading unspoken undercurrents accurately while holding calm inner sanctuary.",
+    "mechanics": "Internally, emotional turbulence has settled into serene self-compassion and razor-sharp gut discernment. Externally, you are holding supportive space—or receiving wise, compassionate counsel—soothing volatility around Card 2 (Challenge) without losing your center.",
+    "cross_talks": [
+      "Trust your intuitive radar implicitly via Card 7 (Advice) while protecting your energetic boundaries through Card 3 (Need to Focus On).",
+      "Carry this calm emotional wisdom forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "present_situation": "You are currently exercising mature emotional mastery, diplomatic poise, and steady compassionate authority—remaining deeply grounded even in complex or sensitive waters.",
+    "mechanics": "Internally, reactive mood swings are absent; your heart and intellect operate in balanced equilibrium under pressure. Externally, calm mediation, trusted leadership, or steady emotional governance stabilizes the room right now, neutralizing friction in Card 2 (Challenge).",
+    "cross_talks": [
+      "Govern sensitive dynamics with calm diplomacy via Card 7 (Advice) and align emotional poise with Card 3 (Need to Focus On).",
+      "Track how steady emotional leadership guides Card 6 (Near Future) cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "present_situation": "You are currently holding a concrete, verifiable material seed—an incoming job or contract offer, startup capital, health reset, or tangible resource grounded in physical reality.",
+    "mechanics": "Internally, speculative worry has settled into calm, brick-by-brick pragmatism and confidence that you have something real to cultivate. Externally, a signed document, financial opening, property opportunity, or practical asset sits in front of you right now, countering Card 2 (Challenge) with tangible footing.",
+    "cross_talks": [
+      "Engage this concrete opening immediately via Card 7 (Advice) and direct consistent daily discipline in Card 3 (Need to Focus On).",
+      "Track how cultivating today's seed compounds across Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "present_situation": "Your present situation is an active, agile juggling act—balancing shifting schedules, dual projects, or fluctuating cash flows through continuous real-time adjustment.",
+    "mechanics": "Internally, rigid expectations have loosened into nimble equilibrium, allowing you to adapt smoothly as priorities move. Externally, multiple deadlines, competing commitments, or variable resources keep you in constant motion right now, testing balance against Card 2 (Challenge).",
+    "cross_talks": [
+      "Practice disciplined prioritization and time/budget tracking via Card 7 (Advice) while anchoring your core priority in Card 3 (Need to Focus On).",
+      "Watch how fluid adaptability today matures into steady stability in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "present_situation": "You are currently engaged in skilled, structured collaboration—building tangible value alongside reliable specialists, mentors, or team partners to a high standard of craft.",
+    "mechanics": "Internally, lonely self-reliance has given way to constructive openness, shared pride in quality execution, and solid confidence in your technical competence. Externally, clear roles, blueprints, and peer validation are active right now, cutting through bottlenecks in Card 2 (Challenge).",
+    "cross_talks": [
+      "Collaborate openly and leverage complementary expertise via Card 7 (Advice) while drawing on existing credentials in Card 5 (Strengths).",
+      "Carry this well-built teamwork forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "present_situation": "Your present situation is characterized by tight resource conservation, protective boundaries, and strict financial control—holding firmly onto hard-won stability.",
+    "mechanics": "Internally, caution and fiscal prudence dominate your mindset, prioritizing security and preservation over risky expansion. Externally, budgets are tightly managed, reserves are guarded, or you are holding close to familiar ground right now, insulating against Card 2 (Challenge).",
+    "cross_talks": [
+      "Maintain healthy financial discipline via Card 7 (Advice) while checking Card 9 (Hopes and Fears) to ensure prudence does not harden into scarcity fear.",
+      "Observe how protective stewardship today transitions into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "present_situation": "You are currently navigating a material squeeze, physical fatigue, unexpected expense, or feeling of being left out in the cold—testing your resilience while practical help sits nearby.",
+    "mechanics": "Internally, scarcity stress or stubborn pride threatens to narrow your vision, making support seem farther away than it actually is. Externally, a tight budget, delayed payment, or temporary setback creates pressure right now, magnifying Card 2 (Challenge) until you look toward the lit window beside you.",
+    "cross_talks": [
+      "Execute immediate expense triage and accept available support via Card 7 (Advice), draw on grit in Card 5 (Strengths), and check Card 8 (External Environment) for allies.",
+      "Watch how dropping pride today opens recovery in Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "present_situation": "Your present situation revolves around fair material reciprocity, balanced ledger settlement, or timely financial support—establishing equitable give-and-take.",
+    "mechanics": "Internally, chronic under-earning or anxious over-giving has settled into clear self-worth and ethical fairness. Externally, fair pay, funding, a settled debt, or generous mentorship is active on the table right now, resolving resource friction in Card 2 (Challenge).",
+    "cross_talks": [
+      "Keep agreements transparent and mutually respectful via Card 7 (Advice) while anchoring negotiations in Card 3 (Need to Focus On).",
+      "Track how clean reciprocity today builds lasting stability across Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "present_situation": "You are currently standing in a deliberate pause of agricultural patience and ROI assessment—inspecting steady, compounding growth while waiting for deeper roots to mature.",
+    "mechanics": "Internally, you are weighing long-term yield against short-term impatience, exercising calm wisdom that real harvest cannot be rushed. Externally, early metrics are visible, investments are maturing, and low-yield drains stand out clearly around Card 2 (Challenge).",
+    "cross_talks": [
+      "Audit your current efforts objectively and prune low-return drains via Card 7 (Advice) while focusing energy on your strongest seeds in Card 3 (Need to Focus On).",
+      "Watch how patient cultivation today ripens into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "present_situation": "You are currently immersed in dedicated, heads-down craftsmanship—building mastery and tangible output brick by brick through disciplined daily practice.",
+    "mechanics": "Internally, distractions and ego drama have faded into calm, absorbed flow and quiet satisfaction in refining technical precision. Externally, consistent work, skill upgrades, and reliable execution speak for themselves right now, dismantling Card 2 (Challenge) through sheer competence.",
+    "cross_talks": [
+      "Stay locked into deliberate daily repetition via Card 7 (Advice) aimed squarely at Card 3 (Need to Focus On).",
+      "Track how your current craftsmanship compounds into lasting dividends across Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "present_situation": "You are currently inhabiting sovereign self-sufficiency, independent financial comfort, and hard-earned autonomy—standing firmly on your own two feet without needing external rescue.",
+    "mechanics": "Internally, anxious striving has given way to poised self-worth, pride in disciplined self-investment, and calm enjoyment of your personal sanctuary. Externally, independent income, refined boundaries, and personal freedom protect your peace right now, neutralizing Card 2 (Challenge).",
+    "cross_talks": [
+      "Operate from autonomous strength via Card 7 (Advice) and leverage your self-made stability in Card 5 (Strengths).",
+      "Carry this independent mastery forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "present_situation": "Your present situation is anchored in enduring financial permanence, institutional stability, property security, or strong family/organizational backing.",
+    "mechanics": "Internally, short-term tactical worry is replaced by calm stewardship and confidence that your foundation is built to last. Externally, major assets, long-term agreements, or generational and institutional structures support your position right now, rising above Card 2 (Challenge).",
+    "cross_talks": [
+      "Steward resources with long-term vision via Card 7 (Advice) while releasing outdated ancestral or past patterns in Card 4 (Your Past / Leaving).",
+      "Watch how structural permanence today secures Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "present_situation": "You are currently engaging a tangible new opportunity, practical study path, or concrete financial blueprint—approaching your situation with grounded diligence and humble curiosity.",
+    "mechanics": "Internally, scattered energy has settled into methodical focus, respect for fundamentals, and willingness to learn step by step. Externally, a new contract proposal, training opening, budget plan, or entry-level asset sits on your desk right now, addressing Card 2 (Challenge) practically.",
+    "cross_talks": [
+      "Execute the foundational homework faithfully via Card 7 (Advice) and channel steady effort into Card 3 (Need to Focus On).",
+      "Track how today's methodical groundwork grows across Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "present_situation": "Your present situation is moving forward with slow, unstoppable, industrial-grade consistency—powered by ironclad routine, methodical persistence, and guaranteed follow-through.",
+    "mechanics": "Internally, emotional highs and impatience have leveled into steady, unshakeable work ethic built for the long haul. Externally, deadlines are met reliably, resources compound steadily, and consistent daily throughput wears down Card 2 (Challenge) systematically.",
+    "cross_talks": [
+      "Maintain your proven daily cadence via Card 7 (Advice) aimed directly at Card 3 (Need to Focus On).",
+      "Watch how unstoppable persistence today carries straight through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "present_situation": "You are currently grounded in resourceful stewardship, practical abundance, physical vitality, and warm domestic or operational harmony.",
+    "mechanics": "Internally, stress and depletion have softened into common-sense self-care, somatic calm, and capable self-assurance. Externally, budgets, workspaces, health routines, or supportive practical allies are well-tended right now, dissolving chaos in Card 2 (Challenge) effortlessly.",
+    "cross_talks": [
+      "Balance financial efficiency with physical nourishment via Card 7 (Advice) while radiating practical stability from Card 5 (Strengths).",
+      "Carry this grounded abundance forward into Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "present_situation": "You are currently operating from seasoned executive business mastery, abundant material command, and proven financial authority—standing atop a durable, scalable foundation.",
+    "mechanics": "Internally, scarcity anxiety is completely absent, replaced by the calm certainty of a master builder who understands leverage, margins, and long-term value. Externally, major financial stability, leadership authority, or reliable backing defines your current board, overriding Card 2 (Challenge).",
+    "cross_talks": [
+      "Govern assets with risk-aware discipline via Card 7 (Advice) and align strategy with Card 3 (Need to Focus On) and Card 5 (Strengths).",
+      "Track how proven material command today cements lasting prosperity across Card 6 (Near Future) and Card 10 (Potential Outcome)."
+    ]
+  }
+]

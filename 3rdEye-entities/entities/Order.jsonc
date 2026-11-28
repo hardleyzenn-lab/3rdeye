@@ -1,0 +1,131 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "order_number": {
+      "type": "string",
+      "description": "Human-friendly order reference"
+    },
+    "user_id": {
+      "type": "string",
+      "description": "Purchasing user id"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Purchasing user email"
+    },
+    "customer_name": {
+      "type": "string",
+      "description": "Customer name at time of order"
+    },
+    "offering_code": {
+      "type": "string",
+      "description": "ServiceOffering code purchased"
+    },
+    "offering_name": {
+      "type": "string",
+      "description": "Offering name at time of order"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Amount charged \u2014 copied from the server-side catalog"
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "paid",
+        "failed",
+        "cancelled"
+      ],
+      "enumColors": [
+        "yellow",
+        "green",
+        "red",
+        "gray"
+      ],
+      "default": "pending",
+      "description": "Set to paid only after server-side PayPal capture verification"
+    },
+    "fulfillment_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "in_progress",
+        "complete"
+      ],
+      "enumColors": [
+        "yellow",
+        "blue",
+        "green"
+      ],
+      "default": "pending",
+      "description": "Manual fulfillment progress, controlled by admins"
+    },
+    "paypal_order_id": {
+      "type": "string",
+      "description": "PayPal order id (server-created)"
+    },
+    "paypal_capture_id": {
+      "type": "string",
+      "description": "Verified PayPal capture id"
+    },
+    "paid_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reading_id": {
+      "type": "string",
+      "description": "Assigned Reading record (only for services that allow it)"
+    },
+    "customer_notes": {
+      "type": "string",
+      "description": "Notes from the customer"
+    },
+    "admin_notes": {
+      "type": "string",
+      "description": "Internal fulfillment notes"
+    }
+  },
+  "required": [
+    "offering_code",
+    "amount"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "$or": [
+        {
+          "data.user_email": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

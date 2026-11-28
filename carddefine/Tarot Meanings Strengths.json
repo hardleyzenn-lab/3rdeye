@@ -1,0 +1,720 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "strengths": "Radical adaptability, unjaded courage, and complete freedom from sunk-cost baggage—allowing you to approach high-stakes terrain with fresh eyes, zero fear of looking like a beginner, and total openness to unconventional breakthroughs.",
+    "mechanics": "Internally, your greatest asset right now is that your spirit is not weighed down by cynicism or rigid attachment to old scripts; you can pivot instantly when conditions shift in Card 1. Externally, while Card 2 (Challenge) tries to trap you in overthinking or fear of failure, your willingness to take an unburdened leap opens doors that overly cautious competitors never even notice.",
+    "cross_talks": [
+      "Pair this fearless openness with the concrete execution of Card 3 (Need to Focus On) so raw spontaneity lands on solid ground.",
+      "Look across to Card 6 (Near Future) and Card 10 (Potential Outcome) to see how trusting the leap unlocks unexpected rewards."
+    ]
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "strengths": "Total creative agency, sharp communicative mastery, and complete command over every elemental tool—intellect, willpower, emotion, and material resources—required to manifest your vision directly into reality.",
+    "mechanics": "Internally, you possess both the strategic blueprint and the focused concentration to turn abstract ideas into tangible results without waiting for external rescue. Externally, your ability to articulate value, connect disparate resources, and command the room gives you decisive leverage over Card 2 (Challenge), proving you already hold every ingredient needed to reshape Card 1.",
+    "cross_talks": [
+      "Aim this manifestation power directly at the priority identified in Card 3 (Need to Focus On), and check Card 7 (Advice) for the exact tactical move that activates your full skill set."
+    ]
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "strengths": "Razor-sharp intuition, sacred discretion, and deep perceptual discernment—enabling you to read unspoken subtext, sense hidden undercurrents before they surface, and maintain calm inner authority amidst surface noise.",
+    "mechanics": "Internally, your subconscious radar is tuned to maximum clarity; you don't need loud external validation to know what is true beneath Card 1. Externally, your strategic silence and refusal to tip your hand prematurely give you a decisive informational edge over Card 2 (Challenge), allowing hidden agendas to reveal themselves while your own position remains protected.",
+    "cross_talks": [
+      "Cross-check Card 9 (Hopes and Fears) to separate pure intuitive certainty from anxiety, and watch Card 6 (Near Future) for the moment your private insights are publicly validated."
+    ]
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "strengths": "Magnetic abundance, organic creativity, emotional warmth, and fertile generative power—allowing you to attract support, nurture ventures into natural growth, and cultivate thriving environments effortlessly.",
+    "mechanics": "Internally, your grounded connection to sensory presence, self-worth, and patience prevents reactive panic when Card 1 feels demanding. Externally, rather than forcing outcomes through exhausting brute strength against Card 2 (Challenge), your natural charisma, hospitality, and ability to bring ideas to lush fruition draw allies and resources directly toward you.",
+    "cross_talks": [
+      "Compare against Card 8 (Environment) to see how your nurturing magnetism elevates everyone around you, and Card 10 (Potential Outcome) for the abundant harvest ahead."
+    ]
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "strengths": "Unshakeable structural authority, ironclad boundaries, strategic governance, and disciplined executive command—giving you the bedrock stability required to organize chaos into lasting order.",
+    "mechanics": "Internally, your composure, self-mastery, and refusal to fold under emotional pressure keep you firmly anchored in Card 1. Externally, your ability to establish clear rules, enforce accountability, and defend your perimeter neutralizes Card 2 (Challenge), turning scattered variables into an airtight, protected operation.",
+    "cross_talks": [
+      "Align this structural command with Card 3 (Need to Focus On) and Card 7 (Advice) so your authority builds sustainable security rather than rigid resistance."
+    ]
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "strengths": "Proven expertise, moral integrity, institutional credibility, and deep mastery of established systems—providing a rock-solid ethical and procedural foundation that commands instant trust.",
+    "mechanics": "Internally, your alignment with core principles and hard-earned wisdom keeps you grounded when Card 1 tests your standards. Externally, your credentials, adherence to best practices, and access to trusted mentors or formal frameworks give you legitimate authority to overcome Card 2 (Challenge) cleanly and above board.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to leverage institutional allies or mentors, and Card 10 (Potential Outcome) to see how principled integrity cements lasting respect."
+    ]
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "strengths": "Uncompromising moral alignment, authentic heart-led conviction, and magnetic relational synergy—empowering you to make clear, values-driven choices and attract deeply aligned partnerships.",
+    "mechanics": "Internally, you know exactly who you are and what matters most, eliminating internal self-sabotage in Card 1. Externally, your capacity for genuine honesty, mutual trust, and unified commitment dissolves the friction of Card 2 (Challenge), creating powerful two-way alliances built on shared integrity rather than convenience.",
+    "cross_talks": [
+      "Compare directly with Card 8 (Environment) and Card 10 (Potential Outcome) to see how wholehearted alignment anchors lasting partnership and personal peace."
+    ]
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "strengths": "Relentless willpower, laser-focused directional momentum, and fierce self-mastery—enabling you to harness opposing emotions or obstacles and drive straight toward victory with unstoppable determination.",
+    "mechanics": "Internally, your grit, discipline, and refusal to surrender under pressure keep your hands firmly on the reins in Card 1. Externally, your ability to cut through hesitation, outwork competitors, and steer cleanly through turbulence smashes directly through Card 2 (Challenge), turning resistance into forward propulsion.",
+    "cross_talks": [
+      "Pair this high-octane drive with Card 3 (Need to Focus On) to keep your speed aimed accurately, and check Card 6 (Near Future) for rapid breakthrough."
+    ]
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "strengths": "Quiet inner fortitude, radical emotional composure, compassionate resilience, and the rare ability to tame volatile situations or fierce opposition through calm grace rather than brute force.",
+    "mechanics": "Internally, you possess deep nervous-system mastery—remaining centered, patient, and unintimidated even when Card 1 applies intense pressure. Externally, your steady presence disarms hostility and outlasts Card 2 (Challenge), proving that true power lies in quiet self-control rather than loud aggression.",
+    "cross_talks": [
+      "Lean on this endurance alongside Card 7 (Advice) to navigate high-stakes dynamics cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "strengths": "Hard-won inner wisdom, autonomous self-reliance, deep analytical discernment, and the ability to cut through crowd noise using your own internal lantern of truth.",
+    "mechanics": "Internally, you do not rely on external applause or peer validation to stay grounded in Card 1; your clarity comes from seasoned reflection and self-knowledge. Externally, your capacity to step back, observe objectively, and act from mature wisdom insulates you from the distractions and reactivity of Card 2 (Challenge).",
+    "cross_talks": [
+      "Apply the insights uncovered in solitude directly to Card 3 (Need to Focus On), and check Card 8 (Environment) to share guidance selectively where it counts."
+    ]
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "strengths": "Favorable cyclical timing, strategic agility, and natural alignment with incoming momentum—positioning you to ride major shifts effortlessly rather than fighting the current.",
+    "mechanics": "Internally, your philosophical perspective and adaptability allow you to stay centered at the hub while external variables spin around Card 1. Externally, broader life cycles and fortunate openings are rotating in your favor, providing unexpected leverage to bypass Card 2 (Challenge) when you move with the timing.",
+    "cross_talks": [
+      "Track Card 6 (Near Future) and Card 10 (Potential Outcome) to capitalize fully on the upward turn currently underway."
+    ]
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "strengths": "Unassailable integrity, razor-sharp objectivity, clean accountability, and structural fairness—giving you total confidence that the facts, contracts, and karmic ledger stand squarely on your side.",
+    "mechanics": "Internally, your clear conscience and commitment to unvarnished truth eliminate defensive anxiety in Card 1. Externally, your meticulous documentation, ethical conduct, and ability to argue from cold, indisputable facts neutralize bias and dismantle Card 2 (Challenge) cleanly.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome) to confirm that clean cause-and-effect resolves the entire spread in your favor."
+    ]
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "strengths": "Unconventional perspective, serene non-attachment, strategic patience, and the rare ability to see hidden solutions by inverting standard assumptions.",
+    "mechanics": "Internally, your refusal to panic during delays or forced pauses keeps your mind supple and creative in Card 1. Externally, while Card 2 (Challenge) traps others in futile pushing against locked doors, your willingness to pause, release ego control, and view the board upside down unlocks effortless breakthroughs.",
+    "cross_talks": [
+      "Apply this inverted insight directly to Card 3 (Need to Focus On) and Card 7 (Advice) to dissolve stalemates cleanly."
+    ]
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "strengths": "Fearless transformative power, decisive detachment, and the capacity to shed expired identities, toxic dynamics, or dead weight completely so pure renewal can take root.",
+    "mechanics": "Internally, you possess the courage to face endings without denial or sentimentality, keeping your energy clear and unburdened in Card 1. Externally, your willingness to make clean cuts and walk away from what is finished strips Card 2 (Challenge) of its leverage, clearing fertile soil for rapid rebirth.",
+    "cross_talks": [
+      "Pair this decisive release with Card 4 (Your Past / Leaving) and look across to Card 10 (Potential Outcome) for the new life rising out of cleared ground."
+    ]
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "strengths": "Masterful equilibrium, sustainable pacing, diplomatic alchemy, and the ability to blend opposing forces, schedules, or personalities into seamless harmony.",
+    "mechanics": "Internally, your emotional moderation and steady patience protect you from burnout and reactive swings in Card 1. Externally, your gift for mediation, calibration, and finding the exact middle path dissolves the extremes of Card 2 (Challenge), creating smooth, lasting progress.",
+    "cross_talks": [
+      "Anchor your daily execution in this balanced rhythm via Card 3 (Need to Focus On) and Card 7 (Advice)."
+    ]
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "strengths": "Unflinching shadow awareness, raw ambition, street-smart realism, and complete immunity to naive manipulation—allowing you to see human motives clearly and harness intense drive without getting trapped.",
+    "mechanics": "Internally, you refuse to sugarcoat reality or pretend dark impulses don't exist, giving you fierce self-honesty in Card 1. Externally, because you recognize how leverage, desire, and hidden hooks operate, you can slip out of loose chains effortlessly and outmaneuver Card 2 (Challenge) with eyes wide open.",
+    "cross_talks": [
+      "Use this sharp realism alongside Card 3 (Need to Focus On) and Card 9 (Hopes and Fears) to maintain total personal sovereignty."
+    ]
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "strengths": "Radical authenticity, crisis-tested resilience, and fearless truth-telling—giving you the power to survive sudden disruption unscathed because your core identity is not built on fragile illusions.",
+    "mechanics": "Internally, lightning-bolt revelations do not break you; they wake you up and strip away dead weight immediately in Card 1. Externally, your willingness to dismantle false foundations cleanly turns the upheaval of Card 2 (Challenge) into rapid liberation, leaving only unshakeable bedrock standing.",
+    "cross_talks": [
+      "Lean on this crisis mastery as you move into Card 6 (Near Future) and rebuild solidly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "strengths": "Unquenchable hope, serene spiritual clarity, authentic vulnerability, and inspiring vision—acting as a steady guiding light that restores calm and attracts genuine goodwill.",
+    "mechanics": "Internally, your optimism and emotional transparency keep your spirit replenished and clear-headed in Card 1 even after past storms. Externally, your genuine authenticity and calm faith cut straight through cynicism in Card 2 (Challenge), inspiring trust and renewal in everyone around you.",
+    "cross_talks": [
+      "Connect this guiding vision directly to Card 3 (Need to Focus On) and Card 10 (Potential Outcome) for lasting fulfillment."
+    ]
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "strengths": "Deep psychic sensitivity, vivid creative imagination, animal instinct, and effortless navigation of subconscious or ambiguous terrain without needing rigid certainty.",
+    "mechanics": "Internally, you are fluent in the language of dreams, gut instincts, and subtle emotional shifts—allowing you to sense truth in the dark when Card 1 lacks clear data. Externally, your comfort with mystery and acute radar for hidden subtext help you navigate Card 2 (Challenge) safely while others stumble in low visibility.",
+    "cross_talks": [
+      "Balance this intuitive depth with grounded verification in Card 3 (Need to Focus On) until Card 6 (Near Future) brings daylight."
+    ]
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "strengths": "Radiant confidence, joyful vitality, transparent honesty, and undeniable personal magnetism—illuminating every room you enter and turning clarity into effortless success.",
+    "mechanics": "Internally, your warmth, self-belief, and straightforward optimism eliminate self-doubt and energize your execution in Card 1. Externally, bringing everything out into bright daylight burns away hidden friction and dissolves Card 2 (Challenge), attracting allies, recognition, and clear momentum.",
+    "cross_talks": [
+      "Let this natural vitality power Card 3 (Need to Focus On) and shine straight through to Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "strengths": "Decisive self-awareness, redemptive renewal, clear moral discernment, and the courage to answer a higher calling by rising completely above past mistakes or outdated roles.",
+    "mechanics": "Internally, you have integrated your past lessons cleanly without carrying crippling guilt into Card 1; your conscience is awake and clear. Externally, your ability to make definitive watershed choices and step unapologetically into an upgraded identity overrides Card 2 (Challenge) completely.",
+    "cross_talks": [
+      "Align this higher calling with Card 3 (Need to Focus On) and watch it culminate in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "strengths": "Whole-cycle mastery, seasoned integration, global perspective, and grounded self-actualization—bringing the full weight of hard-earned experience and completion into the current moment.",
+    "mechanics": "Internally, you feel whole, capable, and seasoned—knowing you have already walked full circles and succeeded before entering Card 1. Externally, your comprehensive understanding of how every piece fits together gives you effortless command over Card 2 (Challenge), positioning you for seamless closure and next-level expansion.",
+    "cross_talks": [
+      "Leverage this complete mastery across Card 3 (Need to Focus On) and Card 6 (Near Future) to launch your next cycle from peak strength."
+    ]
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "strengths": "Pure, unbridled creative ignition, raw entrepreneurial spark, and fearless initiating power—giving you an immediate surge of vital life force and bold originality to jumpstart Card 1 from zero.",
+    "mechanics": "Internally, your passion is completely unjaded and electric; you possess the instinctive courage to strike the match without waiting for permission or perfect conditions. Externally, while Card 2 (Challenge) tries to bog you down in hesitation, delays, or stale routines, your fresh spark cuts straight through inertia and sparks immediate excitement in everyone around you.",
+    "cross_talks": [
+      "Aim this raw ignition directly at the concrete target in Card 3 (Need to Focus On) so the fire catches solid fuel rather than burning out in mid-air.",
+      "Look across to Card 6 (Near Future) to see how rapidly your initial move triggers outward momentum."
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "strengths": "Far-sighted strategic vision, macro-level planning mastery, and confident command over your personal territory—allowing you to see the entire map clearly and design bold expansion beyond local limits.",
+    "mechanics": "Internally, you are not trapped in reactive tunnel vision; your mind naturally operates at high altitude, weighing long-term leverage and spotting opportunities before others notice them in Card 1. Externally, your ability to plan deliberately, hold the globe in your hands, and prepare structured next steps neutralizes the short-sighted friction of Card 2 (Challenge).",
+    "cross_talks": [
+      "Pair this strategic blueprint with Card 7 (Advice) to step off the balcony cleanly, and track your expansion into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "strengths": "Forward-looking enterprise momentum, proactive expansion, and visionary confidence—positioning you ahead of the curve with groundwork already laid and tangible returns actively sailing toward your harbor.",
+    "mechanics": "Internally, you possess seasoned foresight and calm assurance that your earlier investments are working on your behalf while you navigate Card 1. Externally, your willingness to scale outward, build long-range partnerships, and look past immediate local hurdles overrides Card 2 (Challenge), proving your trajectory is already expanding beyond current constraints.",
+    "cross_talks": [
+      "Check Card 8 (Environment) to spot incoming opportunities or allies docking soon, and align your readiness in Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "strengths": "Structural stability, community alignment, joyful celebration, and a rock-solid foundational base—providing both internal emotional security and an external circle of genuine support.",
+    "mechanics": "Internally, you know how to anchor progress into tangible milestones and savor real wins without burning out in Card 1. Externally, your natural warmth, hospitality, and ability to rally aligned allies around a shared home base dissolve isolation and protect you against the turbulence of Card 2 (Challenge).",
+    "cross_talks": [
+      "Leverage your supportive circle in Card 8 (Environment) and build your next climb directly atop this stable checkpoint via Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "strengths": "Fearless competitive edge, dynamic adaptability under pressure, and constructive sparring power—enabling you to thrive in high-friction environments and sharpen your strategy through direct challenge.",
+    "mechanics": "Internally, conflict does not intimidate or paralyze you; debate and rivalry wake up your sharpest instincts and clarify your convictions in Card 1. Externally, your willingness to step into the arena, hold your own amidst competing agendas, and turn chaotic friction into productive momentum gives you a decisive edge over Card 2 (Challenge).",
+    "cross_talks": [
+      "Channel this competitive fire cleanly through Card 3 (Need to Focus On) and Card 7 (Advice) so you win the strategic prize without wasting energy on petty brawls."
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "strengths": "Proven track record of victory, undeniable public credibility, charismatic leadership, and commanding momentum—allowing you to lead from the front with earned authority and natural acclaim.",
+    "mechanics": "Internally, past triumphs have forged unshakeable self-belief; you walk into Card 1 knowing your methods work under real pressure. Externally, your visible competence, confidence, and ability to inspire collective buy-in dismantle self-doubt and override Card 2 (Challenge), rallying supporters effortlessly behind your banner.",
+    "cross_talks": [
+      "Carry this winning authority into Card 6 (Near Future) and Card 10 (Potential Outcome) while keeping your daily execution grounded in Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "strengths": "Fierce conviction, unshakeable perimeter defense, and tactical high-ground advantage—empowering you to stand your ground against any pushback, critic, or competitor without flinching.",
+    "mechanics": "Internally, your backbone is steel; you possess total clarity on your standards and refuse to compromise your integrity to appease pressure in Card 1. Externally, because you occupy the elevated strategic position, your decisive boundary enforcement neutralizes encroachment from Card 2 (Challenge) and proves you cannot be pushed off your turf.",
+    "cross_talks": [
+      "Hold this high ground alongside Card 3 (Need to Focus On) while checking Card 8 (Environment) to distinguish true rivals from allies."
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "strengths": "High-velocity execution, frictionless communication, rapid adaptability, and razor-sharp timing—enabling you to move swiftly, clear bottlenecks instantly, and strike while momentum is wide open.",
+    "mechanics": "Internally, your mind and reflexes operate at peak agility; you process signals quickly and act without sluggish overthinking in Card 1. Externally, your ability to launch messages, coordinate logistics rapidly, and accelerate throughput cuts straight through the delays or stagnation of Card 2 (Challenge).",
+    "cross_talks": [
+      "Aim this rapid velocity precisely through Card 3 (Need to Focus On) and watch how quickly results land in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "strengths": "Battle-tested resilience, ironclad stamina, heightened situational awareness, and indomitable grit—allowing you to outlast grueling pressure and protect your hard-won gains right through the final stretch.",
+    "mechanics": "Internally, having already survived tough trials means minor setbacks in Card 1 cannot rattle you; you know exactly how much endurance you carry in reserve. Externally, your smart vigilance and refusal to quit near the finish line outlast Card 2 (Challenge), ensuring you cross into completion intact.",
+    "cross_talks": [
+      "Lean on this proven staying power until Card 6 (Near Future) brings relief, and use Card 4 (Your Past / Leaving) to release old battles that are already over."
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "strengths": "Herculean work ethic, massive carrying capacity, relentless dedication, and total accountability—proving you possess the raw strength and commitment required to shoulder heavy responsibility and haul major projects across the finish line.",
+    "mechanics": "Internally, you do not shy away from hard labor or complex logistics when stakes are high in Card 1; your grit is unmatched. Externally, your willingness to take full ownership and push heavy loads forward prevents collapse under Card 2 (Challenge)—provided you channel that strength strategically rather than hoarding every task solo.",
+    "cross_talks": [
+      "Pair your immense carrying capacity with smart delegation in Card 3 (Need to Focus On) and Card 7 (Advice) so your strength builds lasting success in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "strengths": "Infectious enthusiasm, unjaded curiosity, creative agility, and fearless experimentation—allowing you to explore fresh angles, learn rapidly, and inject playful vitality into Card 1.",
+    "mechanics": "Internally, your beginner's excitement keeps your spirit light, open-minded, and immune to rigid cynicism. Externally, your willingness to prototype bold ideas, ask energetic questions, and chase intriguing leads breaks through the heavy stagnation or perfectionism of Card 2 (Challenge).",
+    "cross_talks": [
+      "Ground this creative spark with the disciplined focus of Card 3 (Need to Focus On) and watch new openings emerge in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "strengths": "Daring kinetic courage, magnetic passion, fearless risk-taking, and high-octane pursuit—giving you the bold charging power needed to smash through hesitation and seize opportunities head-on.",
+    "mechanics": "Internally, your conviction is electric; once your passion locks onto a goal in Card 1, fear and doubt vanish immediately. Externally, your decisive speed, charisma, and willingness to leap boldly into action overwhelm the resistance of Card 2 (Challenge) and create immediate forward breakthroughs.",
+    "cross_talks": [
+      "Steer this fiery charge with the strategic aim of Card 3 (Need to Focus On) and Card 7 (Advice) so momentum lands cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "strengths": "Sovereign self-belief, radiant magnetic charisma, fierce independence, and warm executive presence—allowing you to command your domain effortlessly and attract loyal support simply by owning your authentic power.",
+    "mechanics": "Internally, you are completely anchored in your own worth; you do not shrink, beg for validation, or apologize for taking up space in Card 1. Externally, your blend of sunny warmth and uncompromising boundaries disarms hostility and dissolves Card 2 (Challenge), turning potential friction into genuine respect.",
+    "cross_talks": [
+      "Let this sovereign confidence shine across Card 8 (Environment) and anchor your long-term leadership in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "strengths": "Visionary executive mastery, bold entrepreneurial leadership, strategic authority, and inspiring command—empowering you to see the grand design, rally allies, and turn ambitious vision into thriving enterprise.",
+    "mechanics": "Internally, you operate from fearless ownership and big-picture clarity rather than reactive small-mindedness in Card 1. Externally, your decisive leadership, persuasive presence, and ability to direct energy toward transformative goals override Card 2 (Challenge) and establish undeniable command over the entire trajectory.",
+    "cross_talks": [
+      "Align your executive vision with concrete execution in Card 3 (Need to Focus On) and watch it culminate in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "strengths": "Razor-sharp mental clarity, surgical truth-telling, decisive analytical breakthrough, and uncompromising objectivity—giving you the intellectual blade needed to slice straight through fog, confusion, and false narratives in Card 1.",
+    "mechanics": "Internally, your mind is completely awake, unclouded by wishful thinking or emotional manipulation; you see the exact anatomy of the situation with zero distortion. Externally, your ability to articulate unvarnished facts cleanly, cut away ambiguity, and make binary, high-conviction decisions neutralizes Card 2 (Challenge) immediately.",
+    "cross_talks": [
+      "Aim this sharp clarity directly at the tactical priority in Card 3 (Need to Focus On), and watch how rapidly the board reorganizes in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "strengths": "Unshakeable mental equilibrium, strategic neutrality, deliberate self-restraint, and calm emotional poise under pressure—allowing you to hold competing variables in suspension without getting baited into premature reactions.",
+    "mechanics": "Internally, your refusal to panic or let loud external urgency hijack your judgment keeps your nervous system balanced inside Card 1. Externally, your ability to enforce a calm truce, protect your boundaries behind crossed arms, and withhold commitment until every missing fact surfaces neutralizes the pressure or hostility of Card 2 (Challenge).",
+    "cross_talks": [
+      "Pair this steady neutrality with Card 3 (Need to Focus On) while watching Card 6 (Near Future) for the moment the blindfold comes off with full intelligence."
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "strengths": "Radical emotional honesty, total freedom from comforting illusions, and battle-hardened resilience—meaning the hardest truth has already been faced, leaving zero blind spots or naive vulnerabilities in Card 1.",
+    "mechanics": "Internally, because you refused to sugarcoat reality or cling to fake promises, your spirit is unburdened by denial; you know exactly where every blade lies. Externally, your capacity to absorb painful facts without losing your dignity strips Card 2 (Challenge) of any power to shock or manipulate you again.",
+    "cross_talks": [
+      "Anchor this hard-won clarity alongside Card 4 (Your Past / Leaving) and use Card 3 (Need to Focus On) to build forward on unvarnished truth."
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "strengths": "Strategic stillness, cognitive sanctuary, deliberate recuperation, and the rare discipline to step back from noisy battles so your mind resets into crystal-clear focus.",
+    "mechanics": "Internally, you possess the self-awareness to conserve energy rather than burning out in reactive busywork inside Card 1; your quiet reflection processes complex data effortlessly. Externally, your calm detachment and refusal to engage in low-value drama starve Card 2 (Challenge) of oxygen while recharging your strategic advantage.",
+    "cross_talks": [
+      "Use this restored mental bandwidth to execute Card 3 (Need to Focus On) cleanly when momentum resumes in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "strengths": "Cold-eyed tactical realism, zero-naivete street smarts, and complete immunity to performative guilt—allowing you to recognize zero-sum political games immediately and protect your own position without apology.",
+    "mechanics": "Internally, you do not fall for false harmony or sacrifice your core interests just to make hostile players comfortable in Card 1. Externally, your willingness to play sharp defense, spot bad-faith tactics early, and walk away from rigged battles with your essential leverage intact neutralizes Card 2 (Challenge).",
+    "cross_talks": [
+      "Pair this sharp realism with Card 7 (Advice) and Card 8 (Environment) so you outmaneuver toxic dynamics without wasting energy on petty retaliation."
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "strengths": "Calm transitional mastery, objective emotional detachment, forward-looking pragmatism, and the wisdom to ferry yourself cleanly out of turbulent waters toward stable ground.",
+    "mechanics": "Internally, you do not need fireworks, revenge, or dramatic closure to move on from dysfunction; your mind is steady, solemn, and focused squarely on the far shore ahead of Card 1. Externally, your ability to pack up hard-earned lessons while leaving heavy baggage behind cuts straight through the entanglement of Card 2 (Challenge).",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) directly with Card 10 (Potential Outcome) to confirm how smoothly your steady navigation delivers you into calmer waters."
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "strengths": "Asymmetric strategic intelligence, operational discretion, nimble adaptability, and the ability to outthink rigid obstacles through clever, unconventional workarounds rather than exhausting frontal assaults.",
+    "mechanics": "Internally, your mind spots hidden angles, loopholes, and unspoken motives that conventional thinkers completely miss in Card 1. Externally, your skill at keeping confidential plans close to your chest, verifying everyone's agenda quietly, and maneuvering cleanly around bottlenecks outsmarts Card 2 (Challenge) without tipping your hand.",
+    "cross_talks": [
+      "Align this tactical agility with Card 3 (Need to Focus On) and Card 8 (Environment) to maintain total informational security."
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "strengths": "Acute self-awareness of mental traps, analytical diagnostic power, and imminent liberation—meaning you already recognize that the barriers around Card 1 are conceptual illusions rather than permanent walls.",
+    "mechanics": "Internally, your intellect has spotted the exact limiting belief or fear loop trying to keep you frozen; once named, a mental cage loses its hold. Externally, your ability to dissect false constraints and step calmly past perceived restrictions dismantles Card 2 (Challenge) from the inside out.",
+    "cross_talks": [
+      "Apply this realization directly to Card 3 (Need to Focus On) and Card 7 (Advice) to walk straight out of the circle into Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "strengths": "Hyper-alert threat detection, deep psychological honesty, and the capacity to confront worst-case scenarios head-on so nothing hidden in the dark can ambush you in Card 1.",
+    "mechanics": "Internally, your active conscience and analytical rigor force every anxiety, risk, and accountability gap into full view rather than letting problems fester unnoticed. Externally, because you have already stress-tested every possible downside in your head, real-world friction in Card 2 (Challenge) cannot catch you unprepared.",
+    "cross_talks": [
+      "Ground this acute awareness in concrete facts via Card 3 (Need to Focus On) and cross-check Card 9 (Hopes and Fears) to release unnecessary dread."
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "strengths": "Total zero-point liberation, unshakeable survival wisdom, and complete immunity to further loss—meaning the worst-case scenario has already hit and passed, leaving you utterly free to rebuild without fear.",
+    "mechanics": "Internally, having survived rock bottom strips away every fragile attachment and anxious hesitation in Card 1; you possess the fearless clarity of someone with nothing left to lose. Externally, because an expired chapter is permanently finished, Card 2 (Challenge) has zero old leverage left to hold you back from a clean dawn.",
+    "cross_talks": [
+      "Pair this clean slate with Card 4 (Your Past / Leaving) and look across to Card 6 (Near Future) and Card 10 (Potential Outcome) for pure upward trajectory."
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "strengths": "Razor-sharp curiosity, vigilant fact-checking, intellectual agility, and rapid intelligence gathering—allowing you to spot subtle clues, audit fine print, and stay two steps ahead in Card 1.",
+    "mechanics": "Internally, your mind is alert, inquisitive, and unafraid to ask piercing questions when surface narratives don't add up. Externally, your ability to research thoroughly, monitor shifting dynamics closely, and verify facts before committing protects you from blind spots in Card 2 (Challenge).",
+    "cross_talks": [
+      "Channel this investigative sharpness directly into Card 3 (Need to Focus On) and Card 8 (Environment) to turn raw data into strategic advantage."
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "strengths": "Fierce intellectual conviction, rapid decisive execution, fearless advocacy, and high-speed strategic focus—enabling you to slice straight through bureaucratic delays and hesitation in Card 1.",
+    "mechanics": "Internally, once your logic locks onto the truth, self-doubt vanishes; you think fast, speak directly, and act without second-guessing. Externally, your sharp verbal precision and willingness to charge straight at the core obstacle overwhelm Card 2 (Challenge) before opposition can organize.",
+    "cross_talks": [
+      "Aim this high-speed precision through Card 3 (Need to Focus On) and calibrate delivery via Card 7 (Advice) for clean victory in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "strengths": "Sovereign intellectual independence, surgical discernment, uncompromising boundaries, and clear-eyed objectivity—giving you the power to cut through manipulation and stand firmly in your own truth.",
+    "mechanics": "Internally, hard-earned wisdom keeps your judgment completely unclouded by sentimentality, guilt trips, or external approval in Card 1. Externally, your calm, direct communication and strict personal standards enforce immediate accountability and neutralize boundary violations from Card 2 (Challenge).",
+    "cross_talks": [
+      "Anchor your leadership in this clear discernment across Card 3 (Need to Focus On) and Card 8 (Environment)."
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "strengths": "Supreme analytical mastery, impartial executive authority, ethical rigor, and systemic strategic command—empowering you to govern complex situations with logic, fairness, and unassailable precedent.",
+    "mechanics": "Internally, you view the entire chessboard from cool, objective elevation, refusing to let emotional turbulence cloud decisions in Card 1. Externally, your mastery of contracts, rules, logic, and principled governance dismantles chaos in Card 2 (Challenge) and establishes rock-solid structural authority.",
+    "cross_talks": [
+      "Align this executive command with Card 3 (Need to Focus On) and watch it cement lasting order in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "strengths": "Pure emotional renewal, unjaded heart-led receptivity, deep spiritual grace, and an overflowing wellspring of compassion and creative inspiration—giving you an inexhaustible inner reservoir to refresh Card 1.",
+    "mechanics": "Internally, your spirit is open, forgiving, and unburdened by stale bitterness; you possess the rare courage to lead with genuine vulnerability and emotional clarity. Externally, while Card 2 (Challenge) tries to harden your defenses or trigger cynicism, your authentic warmth and emotional generosity dissolve resistance and attract sincere connection.",
+    "cross_talks": [
+      "Channel this fresh emotional flow directly into Card 3 (Need to Focus On) to anchor new beginnings, and watch how quickly allies respond in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "strengths": "Mutual relational synergy, balanced two-way partnership, deep emotional reciprocity, and magnetic one-on-one alignment—meaning you are not carrying Card 1 alone and possess an equal, committed counterpart in your corner.",
+    "mechanics": "Internally, your capacity for genuine empathy, active listening, and fair give-and-take eliminates defensive isolation. Externally, your ability to form trust-based alliances, resolve friction eye-to-eye, and co-create on equal footing neutralizes Card 2 (Challenge) through shared strength.",
+    "cross_talks": [
+      "Lean on this collaborative bond across Card 8 (Environment) and trace how mutual alignment anchors lasting success in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "strengths": "Uplifting community support, joyful camaraderie, collaborative synergy, and emotional buoyancy—providing a loyal inner circle that celebrates your wins and buffers you against external stress in Card 1.",
+    "mechanics": "Internally, your lightheartedness, gratitude, and ability to share joy freely keep your nervous system resilient under pressure. Externally, your network of trusted peers, creative collaborators, and genuine friends gives you collective leverage to overcome Card 2 (Challenge) without feeling isolated.",
+    "cross_talks": [
+      "Tap into your supportive circle in Card 8 (Environment) while keeping personal execution focused via Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "strengths": "Deep contemplative discernment, healthy emotional selectivity, and total immunity to shallow distractions—allowing you to pause, turn inward, and refuse mediocre compromises in Card 1.",
+    "mechanics": "Internally, you do not chase fleeting validation or jump at every noisy offer just to stay busy; your quiet introspection protects your energy from unfulfilling commitments. Externally, your refusal to settle for surface-level options insulates you from the distractions or temptations of Card 2 (Challenge) until something truly aligned arrives.",
+    "cross_talks": [
+      "Pair this selective discernment with Card 3 (Need to Focus On) and Card 7 (Advice) so you recognize the genuine opportunity waiting in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "strengths": "Hard-earned emotional perspective, survival resilience, and clear discernment of what truly endures—meaning past disappointments have stripped away fragile illusions while leaving your core intact assets standing firm in Card 1.",
+    "mechanics": "Internally, because you have already weathered grief and survived loss, minor setbacks cannot shatter your composure; you know exactly what matters most. Externally, your capacity to separate irrecoverable losses from the two upright cups still standing in your corner gives you grounded clarity to move past Card 2 (Challenge).",
+    "cross_talks": [
+      "Honor what is behind you in Card 4 (Your Past / Leaving) and pivot decisively toward your remaining strengths via Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "strengths": "Unjaded emotional warmth, deep foundational roots, disarming kindness, and authentic connection to your core values—allowing you to bring simple, heartfelt sincerity into Card 1.",
+    "mechanics": "Internally, your memory of what genuinely nourishes your spirit keeps you anchored in innocence, joy, and self-trust rather than jaded calculation. Externally, your natural generosity, nostalgic goodwill, and ability to build effortless rapport soften hardened defenses in Card 2 (Challenge) and draw trusted allies back into your orbit.",
+    "cross_talks": [
+      "Apply this authentic warmth across Card 8 (Environment) and carry core creative joy straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "strengths": "Expansive creative imagination, multidimensional visioning, and intuitive pattern recognition—empowering you to see possibilities, symbolic connections, and innovative angles that rigid thinkers miss in Card 1.",
+    "mechanics": "Internally, your rich inner world and refusal to be boxed into a single narrow script allow you to brainstorm breakthrough solutions effortlessly. Externally, your ability to envision multiple pathways and spot hidden desires behind surface appearances helps you outmaneuver the rigid constraints of Card 2 (Challenge).",
+    "cross_talks": [
+      "Ground this rich imaginative range with the practical filtering of Card 3 (Need to Focus On) and Card 7 (Advice) so vision translates into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "strengths": "Courageous self-respect, fierce emotional honesty, and total willingness to walk away from stagnant or hollow situations—giving you complete freedom from sunk-cost traps in Card 1.",
+    "mechanics": "Internally, your soul prioritizes authentic meaning over superficial comfort; you cannot be bribed into staying where your spirit has outgrown the room. Externally, your readiness to pack up your lessons and step cleanly toward higher ground strips Card 2 (Challenge) of any leverage over you.",
+    "cross_talks": [
+      "Align this purposeful detachment with Card 4 (Your Past / Leaving) and follow your upward climb straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "strengths": "Deep personal contentment, self-contained emotional fulfillment, grounded gratitude, and sovereign satisfaction—meaning your own cup is already full as you navigate Card 1.",
+    "mechanics": "Internally, because you are genuinely happy with what you have built and do not operate from desperate emotional scarcity, you make decisions from abundance and poise. Externally, your relaxed self-assurance and visible enjoyment of your own life neutralize envy or pressure in Card 2 (Challenge) and magnetize further success.",
+    "cross_talks": [
+      "Let this grounded self-sufficiency anchor Card 3 (Need to Focus On) and radiate outward into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "strengths": "Lasting emotional wholeness, deep relational harmony, family or community alignment, and a secure sanctuary of unconditional support backing you up in Card 1.",
+    "mechanics": "Internally, knowing you belong to a loving, aligned circle gives you unshakeable emotional peace and moral clarity. Externally, the collective goodwill, loyalty, and shared values of your inner circle shield you from external friction in Card 2 (Challenge) and reinforce sustainable joy.",
+    "cross_talks": [
+      "Draw strength from your supportive environment in Card 8 (Environment) and build lasting legacy toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "strengths": "Playful emotional curiosity, unguarded creative wonder, acute intuitive receptivity, and gentle vulnerability—allowing fresh ideas, heartfelt messages, and subtle hunches to flow freely into Card 1.",
+    "mechanics": "Internally, your willingness to approach complex dynamics with an open, non-defensive heart unlocks unexpected breakthroughs and disarming honesty. Externally, your creative sensitivity and willingness to extend a sincere olive branch dissolve rigid tension in Card 2 (Challenge).",
+    "cross_talks": [
+      "Ground this intuitive spark in practical execution via Card 3 (Need to Focus On) and watch new openings unfold in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "strengths": "Heart-led devotion, romantic and artistic conviction, charismatic grace, and fearless pursuit of meaningful ideals—giving you the poetic courage to follow your passion wholeheartedly in Card 1.",
+    "mechanics": "Internally, your actions are guided by genuine sincerity and emotional alignment rather than cold opportunism; your heart knows exactly what it wants. Externally, your persuasive charm, chivalrous integrity, and willingness to make bold, heartfelt gestures cut straight through cynicism in Card 2 (Challenge).",
+    "cross_talks": [
+      "Pair this passionate pursuit with grounded strategy in Card 3 (Need to Focus On) and Card 7 (Advice) to reach lasting fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "strengths": "Deep psychic intuition, compassionate wisdom, serene emotional intelligence, and nurturing psychological safety—enabling you to read the emotional room accurately and hold calm space in Card 1.",
+    "mechanics": "Internally, you are deeply attuned to your own inner currents and gut instincts, navigating subtle emotional waters with effortless grace. Externally, your empathetic insight and calm, non-judgmental presence soothe volatility in Card 2 (Challenge) and inspire genuine trust from allies.",
+    "cross_talks": [
+      "Trust your intuitive radar across Card 8 (Environment) while protecting your energetic boundaries through Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "strengths": "Supreme emotional mastery, diplomatic poise, calm leadership under pressure, and mature heart-mind equilibrium—allowing you to remain an unshakeable anchor amid turbulent storms in Card 1.",
+    "mechanics": "Internally, you honor deep feelings fully without ever letting reactive anger, fear, or mood swings hijack your judgment. Externally, your steady diplomacy, compassionate authority, and ability to de-escalate high-stakes friction neutralize Card 2 (Challenge) and stabilize everyone around you.",
+    "cross_talks": [
+      "Leverage this calm emotional command across Card 7 (Advice) and Card 8 (Environment) to guide the entire spread into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "strengths": "Concrete material opportunity, fresh startup capital, tangible seed-level viability, and grounded manifestation power—giving you an authentic physical, financial, or career asset already in hand to anchor Card 1 (Current Situation) in undeniable reality rather than wishful theory.",
+    "mechanics": "Internally, your feet are planted firmly on practical ground; you possess clear pragmatic judgment and refuse to chase illusions when a real, verifiable resource is sitting directly in your palm. Externally, while Card 2 (Challenge) tries to stall your momentum through self-doubt, hesitation, or abstract overthinking, this fresh seed of prosperity provides immediate real-world traction—proving you already have the backing, contract, health reset, or initial funding required to launch forward with confidence.",
+    "cross_talks": [
+      "Direct your daily discipline in Card 3 (Need to Focus On) straight into cultivating this physical asset so it takes deep root immediately.",
+      "Look across to Card 6 (Near Future) to see how rapidly this seed sprouts, and Card 10 (Potential Outcome) for the long-term wealth or structural stability it compounds into."
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "strengths": "Masterful resource agility, rhythmic multitasking, financial adaptability, and nimble equilibrium—allowing you to juggle shifting priorities, fluctuating cash flows, and competing deadlines smoothly without dropping a single critical ball inside Card 1.",
+    "mechanics": "Internally, your nervous system stays light, resilient, and unruffled when conditions shift rapidly; instead of freezing under pressure, you treat changing schedules and budgets like a balanced dance. Externally, your ability to reallocate time, money, and operational bandwidth on the fly neutralizes the rigidity, panic, or bottleneck friction of Card 2 (Challenge), keeping every essential commitment afloat simultaneously.",
+    "cross_talks": [
+      "Pair this natural agility with clear structural prioritization in Card 3 (Need to Focus On) so fluid movement translates into steady forward traction rather than endless busywork.",
+      "Check Card 6 (Near Future) and Card 8 (Environment) to track how external fluctuations settle once your steady rhythm stabilizes the room."
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "strengths": "High-caliber craftsmanship, collaborative synergy, recognized professional competence, and structured team alignment—meaning you possess both specialized technical skill and reliable, complementary allies to execute Card 1 to a master standard.",
+    "mechanics": "Internally, your commitment to quality workmanship, continuous learning, and constructive feedback keeps your personal standards impeccable and free from fragile ego defensiveness. Externally, your ability to coordinate clear blueprints, align specialized roles, and earn genuine respect from peers, contractors, or clients cuts straight through the operational friction or isolation of Card 2 (Challenge).",
+    "cross_talks": [
+      "Maximize your collaborative leverage across Card 8 (Environment) by leaning into trusted experts rather than carrying every detail solo.",
+      "Compare Card 3 (Need to Focus On) with Card 10 (Potential Outcome) to see how joint craftsmanship elevates the final build into lasting professional authority."
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "strengths": "Rock-solid financial discipline, protective asset boundaries, strategic conservation, and unshakeable fiscal stability—providing a secure cash reserve, proprietary control, and a fortified perimeter around Card 1.",
+    "mechanics": "Internally, you possess strong self-restraint, delayed gratification, and long-term prudence; impulsive spending, reckless gambles, or emotional generosity cannot easily drain your core reserves. Externally, your tight operational control, clean bookkeeping, and carefully guarded boundaries insulate you completely from external volatility or resource leaks threatened by Card 2 (Challenge).",
+    "cross_talks": [
+      "Maintain this fiscal security as your bedrock while consulting Card 3 (Need to Focus On) and Card 7 (Advice) on where targeted, calculated investment unlocks next-level expansion.",
+      "Check Card 9 (Hopes and Fears) to confirm that your protective grip operates from calm strategy rather than scarcity anxiety."
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "strengths": "Battle-hardened survival grit, extreme resourcefulness under lean conditions, zero-waste efficiency, and hard-won humility—meaning you know how to thrive on minimal overhead, strip away fluff immediately, and spot real lifelines when stakes tighten in Card 1.",
+    "mechanics": "Internally, having already weathered material scarcity, financial crunches, or physical strain means temporary budget tightness or external rejection cannot break your spirit; your self-worth is completely independent of bank balances or status symbols. Externally, your ability to cut non-essentials cleanly, stay grounded under pressure, and mobilize community or institutional support outlasts Card 2 (Challenge) completely.",
+    "cross_talks": [
+      "Honor the resilience forged in Card 4 (Your Past / Leaving) and look across to Card 8 (Environment) to tap into the practical ally, resource, or lit window standing right beside you.",
+      "Track your recovery forward through Card 6 (Near Future) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "strengths": "Fair-value leverage, clean financial reciprocity, generous mentorship or patronage, and balanced ledger dynamics—positioning you either with the surplus resources to invest strategically or with the well-earned backing of equitable allies in Card 1.",
+    "mechanics": "Internally, your clear sense of market worth and ethical fairness prevents you from getting exploited, underpaid, or trapped in scarcity-driven compromises. Externally, transparent agreements, timely funding, and mutually beneficial exchanges dissolve the lopsided power friction or debt anxiety of Card 2 (Challenge), ensuring value flows cleanly in both directions.",
+    "cross_talks": [
+      "Anchor your negotiations and resource allocation in this balanced equity via Card 3 (Need to Focus On) and Card 7 (Advice).",
+      "Watch how fair reciprocity compounds into durable trust and material stability in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "strengths": "Long-term strategic patience, seasoned investment discernment, compound growth already ripening, and realistic agricultural wisdom—giving you the foresight to nurture high-yield assets without panicking over organic timelines in Card 1.",
+    "mechanics": "Internally, you understand that durable wealth, physical recovery, and true mastery grow in seasons rather than overnight flashes; your calm endurance prevents premature quitting when results take time to mature. Externally, the groundwork you previously planted is actively ripening beneath the surface, providing tangible proof of compound progress that overrides the impatience or second-guessing of Card 2 (Challenge).",
+    "cross_talks": [
+      "Pair this steady patience with targeted pruning in Card 3 (Need to Focus On) so energy concentrates strictly on your highest-yielding seeds.",
+      "Check Card 6 (Near Future) and Card 10 (Potential Outcome) to confirm the full harvest ripening ahead."
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "strengths": "Relentless work ethic, technical mastery, meticulous attention to detail, and dedicated craftsmanship—empowering you to out-skill, out-prepare, and out-execute any obstacle or competitor standing in Card 1.",
+    "mechanics": "Internally, you find genuine pride, calm flow, and mental clarity in honing your craft brick by brick; external drama and ego noise cannot pull you off your game. Externally, your undeniable technical competence, polished systems, and consistent daily output dismantle Card 2 (Challenge) through sheer, indisputable quality of execution.",
+    "cross_talks": [
+      "Aim this precision execution directly at the core priority in Card 3 (Need to Focus On) rather than getting lost in minor busywork.",
+      "Watch how mastered skills translate into lasting recognition and material security in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "strengths": "Sovereign self-sufficiency, independent financial security, refined personal standards, and autonomous leverage—meaning you stand completely on your own two feet in Card 1 without needing anyone's permission, validation, or rescue.",
+    "mechanics": "Internally, your poise, self-worth, and disciplined lifestyle reflect years of smart self-investment; you make decisions from calm abundance rather than desperate compromise. Externally, your independent income streams, protected sanctuary, and unshakeable personal boundaries give you total walk-away power over Card 2 (Challenge), allowing you to engage strictly on terms that honor your standards.",
+    "cross_talks": [
+      "Leverage this autonomous strength across Card 7 (Advice) and Card 8 (Environment) to negotiate every next step from a position of complete independence.",
+      "Carry this sovereign prosperity straight through to Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "strengths": "Enduring institutional permanence, generational wealth architecture, rock-solid family or enterprise backing, and long-term structural security—anchoring Card 1 in deep, multi-layered stability that outlasts short-term market swings.",
+    "mechanics": "Internally, you think in terms of lasting legacy, responsible stewardship, and durable foundations rather than fragile quick fixes. Externally, established assets, property security, trusted family or organizational networks, and proven operational systems insulate you completely against the turbulence of Card 2 (Challenge).",
+    "cross_talks": [
+      "Build consciously upon this solid infrastructure through Card 3 (Need to Focus On) while releasing any outdated ancestral baggage noted in Card 4 (Your Past / Leaving).",
+      "Confirm how long-term stewardship cements lasting prosperity in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "strengths": "Humble diligence, methodical study, practical curiosity, and grounded step-by-step preparation—allowing you to master new skills, budget accurately, and build solid foundations from the ground up in Card 1.",
+    "mechanics": "Internally, your willingness to stay teachable, do the unglamorous homework, and respect real-world mechanics eliminates reckless blind spots and premature leaps. Externally, your careful planning, attention to budgets, and steady incremental execution systematically neutralize the confusion or preparation gaps of Card 2 (Challenge).",
+    "cross_talks": [
+      "Translate this thorough preparation into immediate physical action via Card 3 (Need to Focus On) and Card 7 (Advice).",
+      "Look across to Card 6 (Near Future) to see what concrete offer, scholarship, or tangible opportunity unlocks once your groundwork lands."
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "strengths": "Industrial-grade reliability, unstoppable methodical persistence, ironclad routine discipline, and rock-solid follow-through—guaranteeing that once you commit to Card 1, sheer endurance carries you all the way across the finish line.",
+    "mechanics": "Internally, you do not rely on fleeting emotional highs, external hype, or bursts of adrenaline; your steady, unshakeable work ethic functions like a heavy-duty engine that never stalls. Externally, your punctuality, consistency, and refusal to cut corners wear down and outlast Card 2 (Challenge) completely, proving that slow, irreversible momentum beats erratic sprints every time.",
+    "cross_talks": [
+      "Keep this steady engine aimed accurately at Card 3 (Need to Focus On) while staying alert to adaptive shifts in Card 6 (Near Future).",
+      "Track its guaranteed arrival at durable material success in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "strengths": "Resourceful practical stewardship, warm grounded abundance, holistic self-care, and operational mastery—enabling you to nurture both financial prosperity and physical/domestic calm simultaneously inside Card 1.",
+    "mechanics": "Internally, your deep connection to common sense, physical vitality, and nurturing abundance keeps your nervous system grounded under heavy responsibility. Externally, your ability to organize resources efficiently, create welcoming stability, and solve tangible day-to-day problems effortlessly dissolves chaos and scarcity friction in Card 2 (Challenge).",
+    "cross_talks": [
+      "Radiate this grounded stability across Card 8 (Environment) while protecting your personal energy reserves through firm boundaries in Card 3 (Need to Focus On).",
+      "Watch how holistic stewardship matures into lasting abundance in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "strengths": "Seasoned executive business mastery, abundant asset command, risk-aware financial authority, and proven empire-building leadership—empowering you to turn Card 1 into durable, scalable material success.",
+    "mechanics": "Internally, you operate with the calm, unshakeable certainty of a master builder who understands leverage, cash flow, margins, and long-term value creation. Externally, your established credibility, disciplined governance, and steady material command override Card 2 (Challenge) immediately, anchoring the entire operation in proven reliability and wealth-building authority.",
+    "cross_talks": [
+      "Align your executive strategy with Card 3 (Need to Focus On) and Card 7 (Advice) to keep operations agile as they scale.",
+      "Cement enduring wealth, status, and structural permanence in Card 10 (Potential Outcome)."
+    ]
+  }
+]

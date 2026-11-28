@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#111318">
+	<title>3rdEye — Card Reading</title>
+	<style>
+		:root {
+			color-scheme: dark;
+			--bg: #111318;
+			--panel: #191c23;
+			--panel-soft: #20232c;
+			--border: #303440;
+			--text: #f3f0e9;
+			--muted: #a7a5ad;
+			--accent: #c4a4ff;
+			--accent-dark: #211a2d;
+			--gold: #e6c982;
+			--danger: #ff9a9a;
+			font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+		}
+		* { box-sizing: border-box; }
+		body {
+			margin: 0;
+			min-height: 100vh;
+			color: var(--text);
+			background: radial-gradient(ellipse at 50% -20%, #302541 0, transparent 47%), var(--bg);
+		}
+		button, input, textarea { font: inherit; }
+		.shell { width: min(940px, calc(100% - 36px)); margin: 0 auto; padding: 46px 0 64px; }
+		header { text-align: center; margin-bottom: 34px; }
+		.mark { color: var(--gold); font-size: 13px; letter-spacing: .24em; text-transform: uppercase; }
+		h1 { margin: 11px 0 9px; font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(36px, 6vw, 54px); }
+		header p { margin: 0; color: var(--muted); line-height: 1.6; }
+		.layout-switch { display: flex; justify-content: center; gap: 10px; margin: 26px 0 20px; }
+		.layout-button {
+			border: 1px solid var(--border); border-radius: 999px; padding: 10px 19px;
+			color: var(--muted); background: #171920; cursor: pointer; transition: .2s ease;
+		}
+		.layout-button:hover { border-color: #77628f; color: var(--text); }
+		.layout-button.active { color: var(--text); border-color: var(--accent); background: var(--accent-dark); }
+		.panel { border: 1px solid var(--border); border-radius: 18px; background: rgba(25, 28, 35, .94); padding: clamp(18px, 4vw, 30px); box-shadow: 0 18px 60px #0003; }
+		.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 17px; }
+		h2 { margin: 0; font-size: 19px; font-weight: 600; }
+		.hint { margin: 0; color: var(--muted); font-size: 13px; }
+		.question-wrap { margin-bottom: 25px; }
+		label { display: block; color: #ddd9e4; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+		input, textarea {
+			width: 100%; color: var(--text); background: #12141a; border: 1px solid var(--border);
+			border-radius: 10px; padding: 12px 13px; outline: none; transition: border-color .2s;
+		}
+		input:focus, textarea:focus { border-color: var(--accent); }
+		input::placeholder, textarea::placeholder { color: #777782; }
+		.card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+		.card { padding: 16px; border: 1px solid var(--border); border-radius: 13px; background: var(--panel-soft); }
+		.card-top { display: flex; gap: 10px; align-items: baseline; margin-bottom: 12px; }
+		.card-number { color: var(--gold); font-size: 12px; letter-spacing: .12em; white-space: nowrap; }
+		.card-title { color: var(--text); font-size: 14px; font-weight: 600; line-height: 1.4; }
+		.field + .field { margin-top: 11px; }
+		.field label { color: var(--muted); font-size: 12px; }
+		textarea { min-height: 78px; resize: vertical; line-height: 1.5; }
+		.actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 22px; }
+		.privacy { max-width: 470px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+		.primary, .secondary {
+			border-radius: 10px; padding: 12px 18px; font-weight: 650; cursor: pointer; transition: .2s ease;
+		}
+		.primary { color: #18131f; background: var(--accent); border: 1px solid var(--accent); white-space: nowrap; }
+		.primary:hover { background: #d3bbff; }
+		.primary:disabled { opacity: .6; cursor: wait; }
+		.secondary { color: var(--text); background: transparent; border: 1px solid var(--border); }
+		.secondary:hover { border-color: var(--accent); }
+		.result { margin-top: 20px; display: none; }
+		.result.visible { display: block; }
+		.result-body { color: #e2dfe8; line-height: 1.75; white-space: pre-wrap; }
+		.result-meta { margin-top: 15px; padding-top: 13px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; }
+		.error { color: var(--danger); }
+		.footer-note { text-align: center; color: #888691; font-size: 12px; line-height: 1.6; margin: 18px 10px 0; }
+		@media (max-width: 650px) {
+			.shell { width: min(100% - 24px, 560px); padding-top: 32px; }
+			.card-grid { grid-template-columns: 1fr; }
+			.section-heading, .actions { align-items: stretch; flex-direction: column; }
+			.actions .primary { width: 100%; }
+			.hint { line-height: 1.5; }
+		}
+	</style>
+</head>
+<body>
+	<main class="shell">
+		<header>
+			<div class="mark">✦ 3rdEye ✦</div>
+			<h1>Your card reading</h1>
+			<p>Bring your cards and their meanings. Get a thoughtful, connected reading.</p>
+		</header>
+
+		<nav class="layout-switch" aria-label="Choose a spread">
+			<button class="layout-button active" type="button" data-layout="3" aria-pressed="true">3-card spread</button>
+			<button class="layout-button" type="button" data-layout="5" aria-pressed="false">5-card spread</button>
+		</nav>
+
+		<section class="panel" aria-labelledby="spread-heading">
+			<div class="section-heading">
+				<h2 id="spread-heading">Your spread</h2>
+				<p class="hint" id="spread-hint">Enter a question and the card meanings for each position.</p>
+			</div>
+			<div class="question-wrap">
+				<label for="question">What would you like insight on? <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+				<input id="question" type="text" maxlength="300" placeholder="A situation, relationship, decision, or general theme">
+			</div>
+			<div class="card-grid" id="card-grid"></div>
+			<div class="actions">
+				<p class="privacy">Your card details are sent to the configured AI endpoint to create the summary. Avoid entering sensitive personal information.</p>
+				<button class="primary" id="generate" type="button">Generate my reading <span aria-hidden="true">→</span></button>
+			</div>
+		</section>
+
+		<section class="panel result" id="result" aria-live="polite" aria-labelledby="result-heading">
+			<div class="section-heading">
+				<h2 id="result-heading">Your reading</h2>
+				<button class="secondary" id="copy" type="button">Copy reading</button>
+			</div>
+			<div class="result-body" id="result-body"></div>
+			<div class="result-meta">A reflective interpretation of the current energies—not a fixed prediction. Your choices can change the outcome.</div>
+		</section>
+		<p class="footer-note">Readings are for reflection and entertainment, not a substitute for professional advice.</p>
+	</main>
+
+	<script>
+		const positions = {
+			3: [
+				{ title: 'Who or what the reading is about', name: 'focus' },
+				{ title: 'The problem or challenge', name: 'challenge' },
+				{ title: 'Most likely outcome if energies don’t change', name: 'outcome' }
+			],
+			5: [
+				{ title: 'Root of the problem', name: 'root' },
+				{ title: 'Recent past, scene, or environment', name: 'environment' },
+				{ title: 'Things to be aware of', name: 'awareness' },
+				{ title: 'The challenge or current situation', name: 'challenge' },
+				{ title: 'Most likely outcome if energies don’t change', name: 'outcome' }
+			]
+		};
+		let activeLayout = 3;
+		const grid = document.getElementById('card-grid');
+		const result = document.getElementById('result');
+		const resultBody = document.getElementById('result-body');
+		const generateButton = document.getElementById('generate');
+
+		function renderCards() {
+			grid.innerHTML = positions[activeLayout].map((position, index) => `
+				<article class="card">
+					<div class="card-top"><span class="card-number">CARD ${String(index + 1).padStart(2, '0')}</span><span class="card-title">${position.title}</span></div>
+					<div class="field">
+						<label for="card-${position.name}">Card name</label>
+						<input id="card-${position.name}" data-card="${position.name}" type="text" maxlength="100" placeholder="e.g. The Star">
+					</div>
+					<div class="field">
+						<label for="meaning-${position.name}">Your definition or interpretation</label>
+						<textarea id="meaning-${position.name}" data-meaning="${position.name}" maxlength="1500" placeholder="Enter the meaning you want the reading to use..."></textarea>
+					</div>
+				</article>`).join('');
+			result.classList.remove('visible');
+		}
+
+		document.querySelectorAll('.layout-button').forEach(button => {
+			button.addEventListener('click', () => {
+				activeLayout = Number(button.dataset.layout);
+				document.querySelectorAll('.layout-button').forEach(item => {
+					const selected = item === button;
+					item.classList.toggle('active', selected);
+					item.setAttribute('aria-pressed', String(selected));
+				});
+				renderCards();
+			});
+		});
+
+		function makePrompt(payload) {
+			const cardLines = payload.cards.map((card, i) =>
+				`${i + 1}. ${card.position}\n   Card: ${card.name || '(not named)'}\n   User-provided definition: ${card.definition || '(none provided)'}`
+			).join('\n\n');
+			return `Create a warm, clear, grounded card-reading summary using only the supplied card names and definitions. Connect the cards into one coherent interpretation, address the question if provided, and explain the likely outcome as conditional on the current energies continuing—not as certainty. Do not invent card meanings. Keep it around 150–250 words, avoid alarming or absolute claims, and finish with one useful reflection question.\n\nSpread: ${payload.layout}-card\nQuestion: ${payload.question || 'No specific question'}\n\nCards:\n${cardLines}`;
+		}
+
+		generateButton.addEventListener('click', async () => {
+			const cards = positions[activeLayout].map(position => ({
+				position: position.title,
+				name: document.querySelector(`[data-card="${position.name}"]`).value.trim(),
+				definition: document.querySelector(`[data-meaning="${position.name}"]`).value.trim()
+			}));
+			if (cards.some(card => !card.name || !card.definition)) {
+				result.classList.add('visible');
+				resultBody.className = 'result-body error';
+				resultBody.textContent = 'Please enter a card name and definition for every position before generating your reading.';
+				result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+				return;
+			}
+
+			const payload = { layout: activeLayout, question: document.getElementById('question').value.trim(), cards };
+			generateButton.disabled = true;
+			generateButton.textContent = 'Reading the spread…';
+			result.classList.add('visible');
+			resultBody.className = 'result-body';
+			resultBody.textContent = 'Connecting the cards…';
+			try {
+				// Keep AI credentials on your server. Configure POST /api/reading to call GPT and return { "summary": "..." }.
+				const response = await fetch('/api/reading', {
+					method: 'POST',
+					headers: { 'Content-Type': 'application/json' },
+					body: JSON.stringify({ ...payload, prompt: makePrompt(payload) })
+				});
+				if (!response.ok) throw new Error(response.status === 404 ? 'The AI reading service is not connected yet. Set up POST /api/reading on your server to connect GPT.' : `The reading service returned an error (${response.status}). Please try again.`);
+				const data = await response.json();
+				if (typeof data.summary !== 'string' || !data.summary.trim()) throw new Error('The reading service returned no summary. Please try again.');
+				resultBody.textContent = data.summary.trim();
+			} catch (error) {
+				resultBody.className = 'result-body error';
+				resultBody.textContent = error.message || 'Could not connect to the reading service. Check your connection and try again.';
+			} finally {
+				generateButton.disabled = false;
+				generateButton.innerHTML = 'Generate my reading <span aria-hidden="true">→</span>';
+			}
+			result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+		});
+
+		document.getElementById('copy').addEventListener('click', async event => {
+			try {
+				await navigator.clipboard.writeText(resultBody.textContent);
+				event.currentTarget.textContent = 'Copied';
+				setTimeout(() => { event.currentTarget.textContent = 'Copy reading'; }, 1400);
+			} catch {
+				event.currentTarget.textContent = 'Unable to copy';
+			}
+		});
+
+		renderCards();
+	</script>
+</body>
+</html>

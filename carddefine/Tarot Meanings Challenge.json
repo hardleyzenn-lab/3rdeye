@@ -1,0 +1,724 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "challenge": "Recklessness, lack of preparation, naive impulsivity, or refusing to commit to a concrete plan when structure is required.",
+    "how_it_crosses": "You may be leaping before looking, treating a serious obligation too lightly, or scattering your focus across too many ungrounded starts instead of building traction.",
+    "cross_talks": [
+      "Check Card 3 (Need to Focus On) to see where discipline and guardrails must be installed immediately.",
+      "Look to Card 5 (Strengths) to identify the practical anchor keeping this leap from turning into a freefall."
+    ]
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "challenge": "Scattered focus, self-doubt despite having the tools, or manipulation—either someone around you playing mind games or you over-engineering outcomes instead of letting things breathe.",
+    "how_it_crosses": "All the resources are sitting on the table, yet hesitation, imposter syndrome, or fragmented attention is preventing you from channeling your willpower into one clean launch.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) to pick the single tool that unlocks execution, and Card 8 (Environment) to spot anyone operating with hidden motives."
+    ]
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "challenge": "Secrecy, withheld information, passive inaction, or ignoring your own gut instinct in favor of loud external noise.",
+    "how_it_crosses": "Crucial facts are hidden beneath the surface, or you are keeping your cards so close to your chest that communication has stalled into a standoff.",
+    "cross_talks": [
+      "Compare against Card 9 (Hopes and Fears) to separate true intuition from anxiety, and look to Card 6 (Near Future) to see when the hidden truth surfaces."
+    ]
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "challenge": "Over-giving, smothering, material complacency, creative stagnation, or neglecting your own physical and emotional replenishment while pouring into everyone else.",
+    "how_it_crosses": "Generosity has tipped into self-depletion, or comfort has made you hesitant to push past an easy plateau into harder growth.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to see what draining obligation needs to be released, and Card 7 (Advice) on restoring healthy boundaries."
+    ]
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "challenge": "Rigidity, stubbornness, authoritarian control, or clashing head-on with a strict boss, institution, or inflexible rulebook.",
+    "how_it_crosses": "Either you are holding the reins so tightly that you choke off organic adaptability, or an external authority figure is blocking your autonomy.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to pinpoint where the power struggle sits, and Card 7 (Advice) to see whether to enforce boundaries or soften your grip."
+    ]
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "challenge": "Dogma, conformity, outdated rules, peer pressure, or feeling boxed in by traditional expectations and institutional red tape.",
+    "how_it_crosses": "You are following an inherited script that no longer fits your actual goals, or fighting against bureaucratic resistance that punishes unconventional moves.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 3 (Need to Focus On) to decide which rules are worth keeping and which conventions must be broken."
+    ]
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "challenge": "Indecision at a major crossroads, split loyalties, conflicting values, or temptation pulling you away from your core integrity.",
+    "how_it_crosses": "You are trying to keep two incompatible paths open at once, creating internal friction until you make an unambiguous choice.",
+    "cross_talks": [
+      "Look directly to Card 9 (Hopes and Fears) to expose what you are afraid of sacrificing, and Card 10 (Potential Outcome) to weigh the true cost of each option."
+    ]
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "challenge": "Burnout from pushing too hard, reckless speed, lack of direction, or opposing forces pulling your momentum in two different directions at once.",
+    "how_it_crosses": "Willpower alone is turning into brute force—you are driving fast without checking the map or steamrolling nuanced obstacles that require finesse.",
+    "cross_talks": [
+      "Check Card 5 (Strengths) to measure your real stamina, and Card 7 (Advice) to see where you need to steer rather than accelerate."
+    ]
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "challenge": "Self-doubt, suppressed anger, emotional exhaustion, or letting fear and raw impulses hijack your composure under pressure.",
+    "how_it_crosses": "Your inner reserves are stretched thin from holding everything together quietly, or you are avoiding a necessary confrontation just to appear calm.",
+    "cross_talks": [
+      "Look to Card 3 (Need to Focus On) to restore your emotional bandwidth, and Card 5 (Strengths) to reconnect with your real endurance."
+    ]
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "challenge": "Isolation, withdrawal, over-analyzing in a vacuum, or shutting out allies and feedback when collaboration is actually needed.",
+    "how_it_crosses": "Healthy reflection has crossed into hiding out—you are staying in your cave too long to avoid messy external engagement.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to see who is waiting to connect, and Card 6 (Near Future) for the prompt to step back into the light."
+    ]
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "challenge": "Resistance to change, bad timing, unpredictable external shifts, or clinging to fixed plans while the ground is actively rotating beneath you.",
+    "how_it_crosses": "You are trying to force permanence onto a transitional cycle, creating stress whenever external variables refuse to stay put.",
+    "cross_talks": [
+      "Check Card 6 (Near Future) and Card 10 (Potential Outcome) to track where the wheel settles once you stop fighting the spin."
+    ]
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "challenge": "Unfairness, unresolved legal or contractual details, denial of accountability, or harsh self-judgment skewing your perspective.",
+    "how_it_crosses": "Either a past shortcut is coming due on the ledger, or you are refusing to look at the cold, objective facts of an agreement.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 7 (Advice) to identify the exact adjustment needed to balance the scales cleanly."
+    ]
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "challenge": "Stagnation, martyrdom, endless limbo, or refusing to sacrifice an outdated viewpoint even though forward progress is completely stalled.",
+    "how_it_crosses": "You are trapped in waiting mode—either feeling like a helpless victim of delays or stubbornly pushing against a locked door instead of changing your angle.",
+    "cross_talks": [
+      "Look urgently to Card 3 (Need to Focus On) to identify the perspective shift that breaks the stalemate."
+    ]
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "challenge": "Refusal to let go, clinging to a dead situation, fear of endings, or resisting an inevitable transformation that has already run its course.",
+    "how_it_crosses": "You are pouring energy into reviving something that is finished, dragging out pain instead of making a clean cut.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to name what must be buried, and Card 10 (Potential Outcome) to see the rebirth waiting on the other side."
+    ]
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "challenge": "Imbalance, extremes, impatience, poor pacing, or mixing incompatible priorities that clash instead of blending.",
+    "how_it_crosses": "You are swinging between all-or-nothing bursts rather than maintaining a steady, sustainable middle rhythm.",
+    "cross_talks": [
+      "Look to Card 7 (Advice) to pinpoint which excess needs to be dialed back immediately to restore equilibrium."
+    ]
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "challenge": "Toxic attachment, self-sabotage, addiction, codependency, or staying trapped by fear, materialism, or \"golden handcuffs\" when the exit is unlocked.",
+    "how_it_crosses": "An unhealthy habit, obsession, or limiting belief is quietly steering your decisions and draining your personal sovereignty.",
+    "cross_talks": [
+      "Look directly to Card 9 (Hopes and Fears) to unmask the exact hook holding you, and Card 3 (Need to Focus On) for the step that breaks the chain."
+    ]
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "challenge": "Sudden disruption, shock, crisis management, or clinging desperately to crumbling illusions and unstable foundations.",
+    "how_it_crosses": "An unexpected shake-up is tearing down what wasn't built on solid ground, forcing immediate adaptation amid chaos.",
+    "cross_talks": [
+      "Lean immediately on Card 5 (Strengths) for bedrock stability, and check Card 6 (Near Future) to see how quickly the dust clears."
+    ]
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "challenge": "Cynicism, loss of faith, guarded vulnerability, or struggling to trust that healing and renewal are actually possible after a rough chapter.",
+    "how_it_crosses": "Old scars are making you hold back hope or dim your authenticity just when openness is needed most.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome) to verify that the storm is genuinely behind you."
+    ]
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "challenge": "Illusion, deception, anxiety, hidden agendas, or paranoia clouding your judgment so you cannot distinguish real threats from projected fears.",
+    "how_it_crosses": "You are operating in low visibility—either someone isn't telling the full truth, or subconscious fears are distorting how you read the room.",
+    "cross_talks": [
+      "Look to Card 3 (Need to Focus On) and Card 7 (Advice) for concrete reality-testing until Card 6 (Near Future) brings clarity."
+    ]
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "challenge": "Overconfidence, blind optimism, ego glare, overexposure, or overlooking real details because everything looks bright on the surface.",
+    "how_it_crosses": "Success or visibility is creating subtle friction—either external envy from peers or a blind spot where you assume nothing can go wrong.",
+    "cross_talks": [
+      "Check Card 8 (Environment) to see how others are reacting to your spotlight, and Card 3 (Need to Focus On) to keep your footing grounded."
+    ]
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "challenge": "Self-condemnation, lingering guilt, fear of judgment, or ignoring an undeniable wake-up call to step into a higher level of responsibility.",
+    "how_it_crosses": "You are holding yourself back with old labels or hesitating to make the decisive reckoning required to close the past cleanly.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome) to step fully into the transformation calling you forward."
+    ]
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "challenge": "Fear of completion, reluctance to close a familiar chapter, dragging out the final 5% of a project, or anxiety over what comes after reaching the finish line.",
+    "how_it_crosses": "You are stalling right before the curtain call—leaving loose ends untied because finishing means stepping into a brand-new cycle as a beginner.",
+    "cross_talks": [
+      "Look across to Card 6 (Near Future) and Card 10 (Potential Outcome) to embrace the full-circle closure waiting for you."
+    ]
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "challenge": "False starts, scattered sparks, impulsive leaps without a blueprint, or burning out your initial burst of enthusiasm before building real traction.",
+    "how_it_crosses": "You are chasing shiny new impulses instead of finishing what is already in front of you—or feeling blocked and restless because an urgent creative urge hasn't been grounded into a concrete first action yet.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) to anchor one primary target so your fire doesn't scatter.",
+      "Check Card 5 (Strengths) to identify the practical fuel sustaining this launch, and Card 6 (Near Future) to see how fast momentum builds once you commit."
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "challenge": "Analysis paralysis at a strategic crossroads, hesitation to leave your comfort zone, or playing it too safe when global expansion is calling.",
+    "how_it_crosses": "You are standing at the balcony holding the map and planning endlessly rather than stepping out the door—trying to guarantee zero risk before making a bold move beyond familiar territory.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome) to confirm that staying in safe, familiar territory is officially expired and expansion is your true trajectory.",
+      "Look to Card 7 (Advice) for the exact prompt to break the hesitation."
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "challenge": "Impatience while waiting for returns, overextending your reach too thin across too many ventures, or logistical delays slowing down outward expansion.",
+    "how_it_crosses": "Your ships are already out at sea, and anxious micromanagement or frustration over slow turnaround times is creating unnecessary tension while early investments mature.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to spot external shipping, market, or collaborator bottlenecks slowing your momentum.",
+      "Check Card 7 (Advice) on how to stay productive and grounded while your distant efforts ripen."
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "challenge": "Resting on your laurels too early, domestic or community expectations boxing you in, or resisting the transition from a comfortable milestone into the next stage of work.",
+    "how_it_crosses": "What was meant to be a temporary celebration or stable checkpoint has become a comfort trap—keeping you settled inside familiar approval instead of pushing toward larger growth.",
+    "cross_talks": [
+      "Check Card 3 (Need to Focus On) to see what next-level goal requires you to step outside the safety of your current circle.",
+      "Look across to Card 8 (Environment) to see if family or peer comfort is subtly holding you back."
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "challenge": "Petty competition, clashing egos, noisy debates, internal conflict, or scattered priorities pulling your energy in five directions at once.",
+    "how_it_crosses": "Everyone in the room is talking over each other—or your own competing desires are clashing—turning productive drive into exhausting, chaotic friction without clear leadership.",
+    "cross_talks": [
+      "Look urgently to Card 7 (Advice) to decide whether to sharpen your stance and win the debate or step out of a pointless ego brawl.",
+      "Check Card 8 (Environment) to identify who is stirring rivalry versus who is actually aligned with your goals."
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "challenge": "Ego inflation, seeking constant external applause, peer envy, or the heavy pressure of maintaining public expectations after a visible win.",
+    "how_it_crosses": "Pride or worry over how others perceive your status is distorting your judgment—making you play to the crowd and protect your image rather than focusing on authentic substance.",
+    "cross_talks": [
+      "Look across to Card 9 (Hopes and Fears) to separate authentic self-worth from external validation and fear of public failure.",
+      "Check Card 3 (Need to Focus On) to keep your next move grounded in real work rather than victory laps."
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "challenge": "Chronic defensiveness, fighting battles on every front, paranoia, or refusing help because you assume everyone is trying to take your ground.",
+    "how_it_crosses": "You are stuck in permanent bunker mode—burning vital stamina defending your perimeter against minor or imagined threats instead of advancing your actual vision.",
+    "cross_talks": [
+      "Check Card 8 (Environment) to verify who is genuinely an ally versus a rival, and Card 7 (Advice) on where to lower your guard safely.",
+      "Lean on Card 5 (Strengths) to remind yourself that you already hold the strategic high ground."
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "challenge": "Hasty decisions, miscommunication from moving too fast, overwhelm, or chaotic momentum spiraling faster than you can steer.",
+    "how_it_crosses": "Events, messages, and demands are firing off so rapidly with zero resistance that crucial details are getting skipped, leading to avoidable mistakes or burnout.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) to hit the brakes on non-essentials and lock onto one clear target amidst the flurry.",
+      "Check Card 6 (Near Future) to see where this rapid velocity lands once the dust settles."
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "challenge": "Severe battle fatigue, hyper-vigilance, stubborn mistrust, or carrying old scars into a new situation that hasn't actually attacked you.",
+    "how_it_crosses": "Exhaustion and heavy defensive armor are slowing you down right near the finish line—making you anticipate betrayal or sabotage where none actually exists.",
+    "cross_talks": [
+      "Lean on Card 5 (Strengths) to honor your battle-tested grit, and check Card 6 (Near Future) to see how close you are to finally laying down your guard.",
+      "Look to Card 4 (Your Past / Leaving) to release old battles that are already over."
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "challenge": "Extreme overcommitment, burnout, martyrdom, and refusing to delegate or say no even while collapsing under the load.",
+    "how_it_crosses": "You are carrying everyone else's responsibilities alongside your own—blocking your forward vision and suffocating your creativity under sheer operational weight.",
+    "cross_talks": [
+      "Look immediately to Card 4 (Your Past / Leaving) and Card 7 (Advice) to identify which heavy obligations must be dropped or delegated today.",
+      "Check Card 3 (Need to Focus On) to strip your workload down to essentials."
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "challenge": "Inexperience, restlessness, scattered curiosity, or starting projects with big excitement only to abandon them once the routine work begins.",
+    "how_it_crosses": "Playful exploration is crossing into lack of follow-through—you are staying in perpetual beginner mode, chasing novelty instead of committing to disciplined mastery.",
+    "cross_talks": [
+      "Check Card 3 (Need to Focus On) to turn raw curiosity into structured daily execution, and Card 5 (Strengths) to see what real skills back up your enthusiasm."
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "challenge": "Reckless impulsivity, hot-and-cold inconsistency, burning bridges through blunt speed, or chasing adrenaline over sustainable results.",
+    "how_it_crosses": "Fast, fiery action is outrunning strategy—creating sudden flares of progress followed by abrupt crashes, half-finished ventures, or avoidable friction with slower allies.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to see the fallout of impulsive moves, and Card 7 (Advice) on how to steer your fire without crashing."
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "challenge": "Territorial pride, demanding the spotlight, over-functioning independently, or friction with a charismatic, strong-willed figure in your circle.",
+    "how_it_crosses": "Fierce self-reliance and magnetic warmth can tip into stubborn isolation or ego clashes when someone challenges your authority, independence, or creative turf.",
+    "cross_talks": [
+      "Compare Card 5 (Strengths) with Card 8 (Environment) to distinguish healthy sovereign confidence from unnecessary power struggles."
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "challenge": "Domineering control, impatience with slower thinkers, steamrolling practical details, or clashing head-on with an uncompromising leader or boss.",
+    "how_it_crosses": "Big-picture ambition is overriding logistics and empathy—forcing outcomes through sheer executive command rather than genuine alignment or realistic pacing.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) and Card 7 (Advice) to balance visionary leadership with grounded listening and operational follow-through."
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "challenge": "Razor-sharp bluntness, harsh delivery, over-intellectualizing feelings, or resisting an unvarnished truth that cuts straight through your comfort zone.",
+    "how_it_crosses": "A breakthrough or sudden realization is colliding with existing plans—either someone is delivering a cold, surgical verdict you aren't ready to hear, or your own sharp tongue is creating unnecessary collateral damage.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) to see where clean, decisive clarity is required without cruelty.",
+      "Check Card 8 (Environment) to gauge how others are reacting to blunt communication, and Card 6 (Near Future) for the immediate aftermath of the cut."
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "challenge": "Stubborn stalemate, willful blindness, avoidance of an uncomfortable decision, and emotional shutdown used as a defense mechanism.",
+    "how_it_crosses": "You are holding two incompatible options or truths at bay with your arms crossed—refusing to take off the blindfold because making a choice guarantees losing something.",
+    "cross_talks": [
+      "Look across to Card 9 (Hopes and Fears) to unmask the exact consequence freezing your judgment.",
+      "Check Card 7 (Advice) to identify the concrete step that breaks the mental deadlock immediately."
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "challenge": "Unresolved heartbreak, sharp betrayal, painful critique, grief, or clinging to an emotional wound that keeps bleeding into present decisions.",
+    "how_it_crosses": "Past or fresh emotional pain is piercing right through your current focus—making it difficult to trust, move forward, or separate present reality from old hurt.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 5 (Strengths) to honor the painful truth that cleared out illusions while locating your core resilience.",
+      "Look to Card 7 (Advice) on how to process the grief cleanly instead of suppressing it."
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "challenge": "Forced stagnation, burnout, mental exhaustion, or retreating into isolation for so long that passive avoidance replaces necessary action.",
+    "how_it_crosses": "Either an overloaded nervous system is forcing an unexpected slowdown right when you want to push ahead, or you are hiding in \"recovery mode\" to avoid confronting a tough conversation.",
+    "cross_talks": [
+      "Check Card 3 (Need to Focus On) to distinguish genuine recuperation from procrastination, and Card 6 (Near Future) to see when momentum returns."
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "challenge": "Cutthroat ego battles, hollow victories, bitter resentment, sabotage, or toxic office politics where winning means burning every bridge in the room.",
+    "how_it_crosses": "Pride and hostility are poisoning the dynamic—either someone is playing dirty to undermine your position, or you are locked into proving you are right at the expense of your peace.",
+    "cross_talks": [
+      "Look urgently to Card 7 (Advice) and Card 8 (Environment) to spot who is operating in bad faith and decide whether to drop your weapons and walk away."
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "challenge": "Reluctance to leave familiar dysfunction behind, dragging heavy emotional baggage into a new chapter, or feeling stuck mid-transit without solid ground under your feet.",
+    "how_it_crosses": "You know you need to move away from turbulent waters, yet nostalgia, guilt, or unfinished loose ends are weighing down the boat and slowing your crossing.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) directly with Card 10 (Potential Outcome) to confirm that the rougher terrain is behind you and calmer shores await."
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "challenge": "Deception, hidden agendas, cutting corners, intellectual theft, or self-sabotage through sneaky workarounds instead of transparent execution.",
+    "how_it_crosses": "Something or someone in your current landscape isn't operating above board—either a collaborator is withholding critical facts, or you are trying to outsmart a problem through secrecy that risks backfiring.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to verify trustworthiness and tighten security around your plans.",
+      "Check Card 3 (Need to Focus On) to keep your own integrity airtight so no loophole can be used against you."
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "challenge": "Self-imposed mental imprisonment, spiraling anxiety, victim mentality, and paralyzing self-doubt convincing you that every exit is locked.",
+    "how_it_crosses": "Overthinking has woven a tight blindfold around your awareness—making external circumstances look impossible when the actual barriers are loose enough to step right out of.",
+    "cross_talks": [
+      "Look immediately to Card 5 (Strengths) and Card 7 (Advice) to pinpoint the exact false belief keeping you frozen and claim the open door in front of you."
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "challenge": "Severe insomnia, catastrophic thinking, crushing guilt, and late-night anxiety loops exaggerating worst-case scenarios out of proportion.",
+    "how_it_crosses": "Your nervous system is trapped in dread—replaying mistakes or anticipating disaster so intensely that mental torment is exhausting you before anything even happens.",
+    "cross_talks": [
+      "Compare Card 9 (Hopes and Fears) against Card 10 (Potential Outcome) to separate dark 3:00 AM mental projections from actual real-world trajectory."
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "challenge": "Complete burnout, betrayal, sudden collapse of a plan, or clinging to a victim narrative after hitting undeniable rock bottom.",
+    "how_it_crosses": "A painful, irreversible ending is cutting straight across your current path—leaving you feeling pinned down and depleted, even though the worst blow has already landed.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to accept that this cycle is officially dead, and look to Card 6 (Near Future) to spot the first light of dawn breaking on the horizon."
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "challenge": "Petty gossip, defensive hyper-vigilance, scatterbrained over-researching, or jumping to conclusions based on incomplete rumors.",
+    "how_it_crosses": "Nervous curiosity is turning into distraction—either someone is snooping, nitpicking, or stirring drama, or you are spending too much time gathering trivia instead of acting.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) to filter out noise and focus exclusively on verified facts."
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "challenge": "Reckless speed, verbal aggression, impatience, blunt steamrolling, or charging ahead without checking blind spots.",
+    "how_it_crosses": "Impulsive speech or hasty strategic moves are creating avoidable friction—cutting off allies or triggering backlash because logic is moving faster than tact.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to see who is pushed back by the intensity, and Card 7 (Advice) on where to slow down and aim precisely."
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "challenge": "Emotional coldness, harsh criticism, hyper-independence, or clashing with a sharp-tongued, uncompromising gatekeeper who shows zero warmth.",
+    "how_it_crosses": "Strict boundaries and surgical discernment are tipping into isolation or biting cynicism—keeping everyone at arm's length so tightly that genuine support cannot get in.",
+    "cross_talks": [
+      "Compare Card 5 (Strengths) with Card 7 (Advice) to maintain clear standards without shutting down human connection entirely."
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "challenge": "Rigid dogmatism, cold authoritarian judgment, legal or bureaucratic red tape, or an unyielding demand for perfection that leaves zero room for human nuance.",
+    "how_it_crosses": "Strict rules, contracts, or an impartial authority figure are blocking flexible movement—forcing everything through a cold, analytical bottleneck.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to identify the institutional or legal gatekeeper, and Card 3 (Need to Focus On) to make sure your paperwork and logic are spotless."
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "challenge": "Emotional overwhelm, guarded vulnerability, blocked creativity, or refusing to open your heart out of fear of getting hurt again.",
+    "how_it_crosses": "A genuine emotional renewal or creative offering is standing right in front of you, yet lingering cynicism, emotional numbness, or fear of losing control is stopping you from letting it in.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to spot the person or creative opening offering connection, and Card 9 (Hopes and Fears) to unmask what makes vulnerability feel unsafe.",
+      "Check Card 7 (Advice) for how to lower your armor without abandoning healthy boundaries."
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "challenge": "Relational imbalance, codependency, unspoken boundaries, mirroring insecurities, or friction within a close one-on-one partnership.",
+    "how_it_crosses": "A partnership or collaborative alliance is hitting a snag—either unequal give-and-take is breeding quiet resentment, or fear of conflict is preventing honest two-way dialogue.",
+    "cross_talks": [
+      "Compare Card 3 (Need to Focus On) with Card 8 (Environment) to pinpoint where expectations have drifted out of alignment.",
+      "Look to Card 10 (Potential Outcome) to see whether honest recalibration restores mutual harmony."
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "challenge": "Social distraction, gossip, third-party interference, overindulgence, or prioritizing crowd approval over your actual personal commitments.",
+    "how_it_crosses": "Outer social noise, peer pressure, or a third party is muddying your focus—pulling energy away from core priorities or creating subtle triangulation inside a relationship.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) to cut through social scatter, and Card 8 (Environment) to identify who is adding genuine support versus noise."
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "challenge": "Emotional apathy, stubborn withdrawal, ingratitude, tunnel vision, or missing a prime opportunity because you are sulking over past disappointments.",
+    "how_it_crosses": "You are sitting with your arms crossed—bored, disconnected, or fixated on what didn't work—completely blind to a fresh, helpful offer sitting right beside you.",
+    "cross_talks": [
+      "Look urgently to Card 7 (Advice) and Card 8 (Environment) to identify the overlooked opportunity waiting for you to lift your eyes.",
+      "Check Card 4 (Your Past / Leaving) to release the lingering slump holding your focus hostage."
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "challenge": "Wallowing in grief, chronic regret, self-blame, and refusing to turn around and recognize the intact assets still standing behind you.",
+    "how_it_crosses": "Past disappointment or loss is hijacking your present energy—keeping your eyes locked on spilled cups while viable relationships, resources, and next steps go untouched.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 5 (Strengths) to cleanly separate what is permanently lost from the two full cups still standing in your corner."
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "challenge": "Nostalgia trapping you in the past, romanticizing old dynamics, emotional regression, or letting childhood conditioning dictate adult decisions.",
+    "how_it_crosses": "Looking backward through rose-colored glasses is distorting your present judgment—either keeping you attached to an outgrown chapter or expecting current situations to feel like simpler times.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to confirm what belongs strictly in memory, and Card 6 (Near Future) to see what requires mature, present-day footing."
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "challenge": "Wishful thinking, ungrounded illusions, shiny distractions, emotional escapism, and analysis paralysis caused by chasing too many fantasies at once.",
+    "how_it_crosses": "You are lost in a fog of daydreams and hypothetical options—projecting ideal outcomes onto situations while avoiding the grounded accountability required to commit to one real path.",
+    "cross_talks": [
+      "Lean heavily on Card 3 (Need to Focus On) and Card 7 (Advice) to strip away illusions and lock onto the single cup grounded in reality."
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "challenge": "Emotional burnout, escapism disguised as a spiritual quest, guilt over walking away, or abandoning something before doing the hard repair work.",
+    "how_it_crosses": "You are torn between staying in an emotionally draining dynamic out of obligation or walking away prematurely without resolving the underlying lesson you will just carry into the next cycle.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 9 (Hopes and Fears) to verify whether leaving is genuine soul growth or fear of deeper commitment."
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "challenge": "Complacency, self-indulgence, smugness, emotional isolation behind personal comfort, or mistaking surface pleasure for deep fulfillment.",
+    "how_it_crosses": "Being too comfortable on your own bench is creating subtle stagnation—keeping you guarded against deeper vulnerability or unwilling to risk current ease for higher growth.",
+    "cross_talks": [
+      "Look across to Card 3 (Need to Focus On) to identify what deeper purpose requires you to step beyond immediate comfort."
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "challenge": "Performing \"happy family\" perfection, smothering domestic expectations, fear of rocking the boat, or neglecting individual needs to preserve surface harmony.",
+    "how_it_crosses": "Pressure to maintain an ideal image of peace or meet everyone else's emotional expectations is stifling honest truth—turning collective harmony into silent self-censorship.",
+    "cross_talks": [
+      "Check Card 8 (Environment) and Card 9 (Hopes and Fears) to uncover the unspoken tension hiding beneath the polished surface."
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "challenge": "Emotional immaturity, oversensitivity, naive romanticism, moodiness, or avoiding practical responsibility through daydreaming.",
+    "how_it_crosses": "Taking things too personally or reacting with fragile, ungrounded emotion is clouding objective judgment—turning minor feedback into hurt feelings.",
+    "cross_talks": [
+      "Look directly to Card 5 (Strengths) and Card 7 (Advice) to ground intuitive sensitivity with mature, practical follow-through."
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "challenge": "Unrealistic idealism, chasing romantic fantasies, hot-and-cold emotional swings, or falling in love with potential rather than actual behavior.",
+    "how_it_crosses": "Sweeping emotional gestures or dreamy expectations are colliding with practical reality—leading to disappointment when people or projects fail to match an idealized script.",
+    "cross_talks": [
+      "Compare Card 8 (Environment) with Card 10 (Potential Outcome) to ground passionate pursuit in real-world consistency."
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "challenge": "Porous emotional boundaries, absorbing everyone else's stress, martyr-style rescuing, or letting mood dictate logic.",
+    "how_it_crosses": "Deep empathy has crossed into emotional over-functioning—draining your battery because you are carrying other people's feelings as if they were your own responsibility to fix.",
+    "cross_talks": [
+      "Look urgently to Card 3 (Need to Focus On) and Card 7 (Advice) to seal energetic leaks and reclaim your emotional center."
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "challenge": "Emotional repression behind a stoic mask, cold detachment, passive-aggressive control, or bottling up anger until it leaks out sideways.",
+    "how_it_crosses": "Keeping tight diplomatic control over every reaction is blocking authentic intimacy—creating distance because nobody can tell what you truly feel beneath the calm exterior.",
+    "cross_talks": [
+      "Look across to Card 9 (Hopes and Fears) to acknowledge the raw emotion being suppressed, and Card 7 (Advice) on expressing truth cleanly."
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "challenge": "Missed material opportunities, hesitation to invest upfront resources, poor startup execution, or letting a tangible seed sit unplanted due to self-doubt.",
+    "how_it_crosses": "A concrete financial, career, or health opening is standing right in front of you, yet slow follow-through, fear of commitment, or lack of initial capital is blocking you from locking it in.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) to pinpoint the exact first physical step required to claim this opportunity.",
+      "Check Card 5 (Strengths) to locate the practical resources already in your corner to get off the ground."
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "challenge": "Over-juggling competing priorities, disorganized cash flow, chronic over-scheduling, and dropping crucial balls while trying to keep too many plates spinning at once.",
+    "how_it_crosses": "Constant reactive multitasking is eroding your stability—leaving you stretched too thin across budgets, deadlines, or side ventures to gain meaningful traction anywhere.",
+    "cross_talks": [
+      "Look urgently to Card 7 (Advice) to see which responsibility needs to be streamlined or cut immediately.",
+      "Compare Card 4 (Your Past / Leaving) with Card 3 (Need to Focus On) to restore steady rhythm over frantic juggling."
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "challenge": "Poor team coordination, clashing work styles, uneven labor distribution, ego friction over credit, or trying to solo a build that requires outside expertise.",
+    "how_it_crosses": "A collaborative project or workplace dynamic is hitting structural resistance—either collaborators aren't pulling their weight, or miscommunication is degrading the quality of execution.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to evaluate who is actually reliable on your roster, and Card 3 (Need to Focus On) to tighten roles and accountability."
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "challenge": "Scarcity mindset, financial hoarding, rigid control, fear of risk, and clutching resources so tightly that growth and cash flow choke off.",
+    "how_it_crosses": "Defensive self-protection has crossed into stagnation—refusing to spend, invest, delegate, or loosen your grip is locking out the very expansion you want.",
+    "cross_talks": [
+      "Look to Card 9 (Hopes and Fears) to unmask the exact loss or insecurity driving your tight grip, and Card 7 (Advice) on where to release safely."
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "challenge": "Acute financial crunch, physical exhaustion, isolation, scarcity panic, or stubborn pride preventing you from accepting available help.",
+    "how_it_crosses": "Material strain or feeling shut out in the cold is dominating your bandwidth—causing tunnel vision where you focus entirely on what is lacking while ignoring the lit window of support right beside you.",
+    "cross_talks": [
+      "Look immediately to Card 5 (Strengths) and Card 8 (Environment) to identify the practical lifeline, resource, or ally available right now."
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "challenge": "Lopsided power dynamics, strings-attached generosity, underpayment, debt imbalance, or over-giving your time and money without fair reciprocity.",
+    "how_it_crosses": "The ledger between what you give and what you receive is out of balance—either you are subsidizing people who take without returning value, or you feel beholden to someone holding financial leverage over you.",
+    "cross_talks": [
+      "Compare Card 3 (Need to Focus On) with Card 10 (Potential Outcome) to enforce transparent, equitable terms before moving forward."
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "challenge": "Impatience with slow organic growth, second-guessing your strategy mid-harvest, sunk-cost attachment to a low-yield venture, or burnout from endless waiting.",
+    "how_it_crosses": "You are staring anxiously at seeds that haven't bloomed yet—either tempted to uproot a solid long-term investment prematurely, or stubbornly pouring energy into something that refuses to yield.",
+    "cross_talks": [
+      "Check Card 6 (Near Future) and Card 10 (Potential Outcome) to see whether patience rewards your labor or pruning is overdue."
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "challenge": "Perfectionism, repetitive busywork, tunnel vision, workaholism, or burying yourself in minor technical details to avoid big-picture strategic decisions.",
+    "how_it_crosses": "Dedicated craftsmanship has tipped into grinding in a rut—polishing small mechanics endlessly while neglecting overarching vision, rest, or market positioning.",
+    "cross_talks": [
+      "Look across to Card 3 (Need to Focus On) to lift your eyes from the workbench and verify that your daily grind serves the larger goal."
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "challenge": "Hyper-independence tipping into isolation, reluctance to partner or delegate, or guarding your hard-earned comfort so fiercely that you resist collaborative growth.",
+    "how_it_crosses": "Self-reliance has become a walled garden—protecting your autonomy and lifestyle, yet keeping out allies, feedback, or shared ventures that could scale your success further.",
+    "cross_talks": [
+      "Compare Card 5 (Strengths) with Card 8 (Environment) to see where opening the gate strengthens rather than threatens your independence."
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "challenge": "Heavy family expectations, generational baggage, rigid traditional obligations, or complex estate, property, and institutional red tape.",
+    "how_it_crosses": "Long-term structures or family systems are weighing heavily on your choices—pressuring you to conform to established legacy rules even when they clash with your personal path.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to separate inherited obligations from your own authentic foundation, and Card 10 (Potential Outcome) for lasting security."
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "challenge": "Procrastination disguised as endless planning, lack of hands-on experience, penny-pinching hesitation, or feeling underqualified to launch.",
+    "how_it_crosses": "You are stuck in perpetual student mode—researching, budgeting, and taking notes without putting real skin in the game or executing the first tangible step.",
+    "cross_talks": [
+      "Look directly to Card 3 (Need to Focus On) and Card 7 (Advice) to translate study into immediate physical action."
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "challenge": "Stubborn inflexibility, slow-moving bureaucracy, getting trapped in a monotonous rut, or resisting necessary innovation because you cling to familiar routines.",
+    "how_it_crosses": "Methodical consistency has slowed into stubborn inertia—plodding forward on autopilot while faster market shifts or creative solutions pass you by.",
+    "cross_talks": [
+      "Look across to Card 6 (Near Future) to see where deliberate adaptation is required to keep steady progress from stalling out."
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "challenge": "Over-functioning for everyone else, neglecting your own physical health and rest, smothering practicality, or tying your self-worth strictly to productivity and caregiving.",
+    "how_it_crosses": "You are carrying the practical load for everyone around you—managing budgets, schedules, and crises smoothly on the outside while quietly depleting your own physical battery.",
+    "cross_talks": [
+      "Look urgently to Card 3 (Need to Focus On) and Card 7 (Advice) to put your own replenishment back at the top of the budget."
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "challenge": "Materialism, rigid control over money and operations, workaholism, or clashing with a stubborn, status-driven executive or gatekeeper.",
+    "how_it_crosses": "An obsession with tangible security, status, or micromanaging every asset is creating friction—either blocking flexible innovation or prioritizing profit and control over human connection.",
+    "cross_talks": [
+      "Compare Card 8 (Environment) with Card 10 (Potential Outcome) to ensure lasting prosperity doesn't come at the cost of personal vitality."
+    ]
+  }
+]

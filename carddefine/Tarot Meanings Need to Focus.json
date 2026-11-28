@@ -1,0 +1,714 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "need_to_focus": "Cultivating a beginner's mind, stripping away stale assumptions, and directing your energy toward fresh, unscripted possibility rather than over-engineering every step.",
+    "mechanics": "Where Card 2 (Challenge) creates paralysis through heavy expectations or fear of mistakes, focusing on The Fool resets your bandwidth—freeing you to take an unburdened first step without dragging past baggage onto the path.",
+    "cross_talks": [
+      "Compare against Card 4 (Your Past / Leaving) to ensure you truly drop old rules at the door, and check Card 5 (Strengths) to locate the grounded support catching your leap."
+    ]
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "need_to_focus": "Radical personal agency, active execution, and channelled concentration—gathering the specific tools, skills, and words already in your reach and directing them toward a single tangible outcome.",
+    "mechanics": "Instead of waiting for external rescue or scattering energy across half-finished ideas, focusing on The Magician locks your willpower onto concrete manifestation—turning abstract potential in Card 1 into real-world results.",
+    "cross_talks": [
+      "Look across to Card 7 (Advice) for the tactical move that activates this skill set, and Card 8 (Environment) to verify who is receptive to your pitch."
+    ]
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "need_to_focus": "Strategic stillness, deep listening, sacred discretion, and tuning out external noise so you can hear your own unvarnished gut intuition.",
+    "mechanics": "When Card 2 (Challenge) brings surface chaos, conflicting advice, or premature pressure to act, focusing on The High Priestess pulls your energy inward—allowing hidden patterns to surface naturally before you show your hand.",
+    "cross_talks": [
+      "Check Card 9 (Hopes and Fears) to separate genuine intuitive signals from subconscious anxiety, and Card 6 (Near Future) to see when the veil lifts."
+    ]
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "need_to_focus": "Organic cultivation, physical and emotional replenishment, sensory grounding, and nurturing existing seeds rather than forcing rapid, stressful output.",
+    "mechanics": "Where Card 2 (Challenge) creates depletion, rigidity, or harsh self-criticism, focusing on The Empress restores creative fertility and self-care—giving your environment the warmth and patience needed to flourish sustainably.",
+    "cross_talks": [
+      "Look to Card 5 (Strengths) to tap into your natural magnetism, and Card 10 (Potential Outcome) to see how steady nurturing yields lasting abundance."
+    ]
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "need_to_focus": "Structural order, non-negotiable boundaries, executive accountability, and building a clear, disciplined framework around your time, resources, and decisions.",
+    "mechanics": "When Card 2 (Challenge) introduces chaos, boundary violations, or scattered momentum, focusing on The Emperor establishes firm command—replacing emotional reactivity with clear rules and protective governance.",
+    "cross_talks": [
+      "Compare against Card 8 (Environment) to enforce your perimeter with external players, and Card 7 (Advice) to keep structure functional rather than tyrannical."
+    ]
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "need_to_focus": "Core principles, proven systems, structured mentorship, and aligning your daily actions with established best practices or an authentic moral code.",
+    "mechanics": "If Card 2 (Challenge) stems from reinventing the wheel or drifting without standards, focusing on The Hierophant grounds your efforts in reliable doctrine, formal training, or trusted institutional guidance.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to separate outdated dogmas from timeless wisdom, and Card 8 (Environment) to identify mentors or credentialed allies."
+    ]
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "need_to_focus": "Values-driven alignment, conscious commitment, and resolving internal splits by choosing what genuinely honors your integrity rather than settling for convenience.",
+    "mechanics": "When Card 2 (Challenge) traps you in indecision or divided loyalties, focusing on The Lovers forces moral clarity—aligning your heart, ethics, and external choices into a single unified commitment.",
+    "cross_talks": [
+      "Look directly to Card 9 (Hopes and Fears) to confront what you are afraid of relinquishing, and Card 10 (Potential Outcome) to see the harmony unlocked by choosing cleanly."
+    ]
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "need_to_focus": "Laser-focused willpower, disciplined self-mastery, and steering opposing emotions or distractions into forward propulsion toward one clear destination.",
+    "mechanics": "Where Card 2 (Challenge) creates competing pulls, hesitation, or external resistance, focusing on The Chariot locks your hands firmly on the reins—converting friction into unstoppable directional momentum.",
+    "cross_talks": [
+      "Verify your stamina in Card 5 (Strengths), and look across to Card 6 (Near Future) to track how fast decisive steering clears the road ahead."
+    ]
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "need_to_focus": "Quiet emotional composure, radical patience, self-regulation, and mastering raw impulses or external volatility through steady inner grace rather than brute force.",
+    "mechanics": "When Card 2 (Challenge) triggers anger, burnout, or intimidation, focusing on Strength centers your nervous system—allowing you to tame high-stakes friction without losing your integrity or depleting your energy.",
+    "cross_talks": [
+      "Lean on Card 5 (Strengths) to reinforce your endurance, and check Card 7 (Advice) to ensure gentleness never turns into passive self-erasure."
+    ]
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "need_to_focus": "Deliberate solitude, unfiltered self-reflection, and stepping back from external chatter to consult your own internal compass before making your next move.",
+    "mechanics": "When Card 2 (Challenge) floods your bandwidth with peer pressure, noise, or external distraction, focusing on The Hermit creates a quiet sanctuary where genuine wisdom can separate signal from static.",
+    "cross_talks": [
+      "Compare against Card 8 (Environment) to temporarily mute outside demands, and check Card 6 (Near Future) for when to re-engage with clarity."
+    ]
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "need_to_focus": "Radical adaptability, situational awareness, and recognizing turning cycles so you ride incoming momentum rather than fighting inevitable shifts.",
+    "mechanics": "Where Card 2 (Challenge) exposes rigidity or frustration with unpredictable variables, focusing on Wheel of Fortune shifts your posture from micromanagement to strategic responsiveness—positioning you at the center of the wheel rather than under its rim.",
+    "cross_talks": [
+      "Track Card 6 (Near Future) and Card 10 (Potential Outcome) to see where the current spin deposits you once you align with the timing."
+    ]
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "need_to_focus": "Objective truth, uncompromising fairness, legal or contractual precision, and balancing your own ledger through honest cause-and-effect accountability.",
+    "mechanics": "When Card 2 (Challenge) involves bias, unresolved agreements, or emotional distortion, focusing on Justice strips away excuses—demanding clean facts, transparent boundaries, and equitable terms.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) directly with Card 10 (Potential Outcome), as focused accountability right now directly determines the final verdict."
+    ]
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "need_to_focus": "Surrendering forced control, pausing unproductive pushing, and deliberately inverting your perspective to uncover an unconventional solution.",
+    "mechanics": "When Card 2 (Challenge) locks you in frustrating stalemate or martyr-like resistance, focusing on The Hanged Man stops you from banging against a locked door—freeing your mind to see the hidden angle that unlocks the entire situation.",
+    "cross_talks": [
+      "Look across to Card 7 (Advice) to see what outdated assumption must be sacrificed, and Card 6 (Near Future) for when forward motion resumes."
+    ]
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "need_to_focus": "Radical release, clean severance, and consciously clearing out dead weight, expired identities, or finished dynamics without dragging out the goodbye.",
+    "mechanics": "Where Card 2 (Challenge) keeps you draining energy into something that has already ended, focusing on Death forces a decisive closure—creating empty, fertile ground for genuine renewal to take root.",
+    "cross_talks": [
+      "Confirm what is finished in Card 4 (Your Past / Leaving), and look across to Card 10 (Potential Outcome) to see the new life emerging once the slate is wiped clean."
+    ]
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "need_to_focus": "Measured calibration, sustainable pacing, emotional equilibrium, and patiently blending opposing priorities into a harmonious middle path.",
+    "mechanics": "When Card 2 (Challenge) pulls you into extremes, impatience, or all-or-nothing burnout, focusing on Temperance restores steady alchemy—testing the right proportions until friction dissolves into smooth flow.",
+    "cross_talks": [
+      "Check Card 5 (Strengths) to anchor your patience, and Card 7 (Advice) to adjust whichever variable is currently out of balance."
+    ]
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "need_to_focus": "Unflinching shadow work—confronting your real attachments, dependencies, compulsions, and limiting beliefs honestly so you can slip off loose chains.",
+    "mechanics": "Rather than pretending a trap doesn't exist, focusing on The Devil shines a direct spotlight on what holds leverage over your choices—reclaiming personal sovereignty the moment you recognize your own agency.",
+    "cross_talks": [
+      "Look directly to Card 9 (Hopes and Fears) to unmask the fear maintaining the attachment, and Card 7 (Advice) for the concrete cut that frees you."
+    ]
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "need_to_focus": "Dismantling false foundations, welcoming radical truth, and letting unstable structures collapse cleanly instead of wasting energy propping up illusions.",
+    "mechanics": "When Card 2 (Challenge) brings shock or crisis from clinging to what is broken, focusing on The Tower clears the rubble fast—stripping away everything fake so you can rebuild on unshakeable bedrock.",
+    "cross_talks": [
+      "Lean immediately on Card 5 (Strengths) for your real anchor during upheaval, and check Card 6 (Near Future) for rapid post-storm clarity."
+    ]
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "need_to_focus": "Authentic vulnerability, steady hope, nervous-system restoration, and pouring your genuine creative or spiritual essence openly without cynical armor.",
+    "mechanics": "Where Card 2 (Challenge) tempts you into guardedness or post-crisis doubt, focusing on The Star reconnects you to quiet faith and clear purpose—guiding you forward like a fixed compass point in the dark.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome) to see how sustained authenticity transforms survival into lasting renewal."
+    ]
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "need_to_focus": "Subconscious awareness, dream tracking, animal instinct, and navigating low-visibility terrain slowly without panicking over shadows or jumping to unverified conclusions.",
+    "mechanics": "When Card 2 (Challenge) clouds the room with anxiety, illusion, or hidden agendas, focusing on The Moon sharpens your internal radar—helping you sense undercurrents accurately while waiting for daylight before committing.",
+    "cross_talks": [
+      "Cross-check Card 9 (Hopes and Fears) to separate real red flags from projected fear, and watch Card 6 (Near Future) for facts to surface."
+    ]
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "need_to_focus": "Total transparency, joyful visibility, confident self-expression, and bringing hidden issues directly out into bright daylight where nothing can fester in the dark.",
+    "mechanics": "Where Card 2 (Challenge) creates overthinking, gloom, or hidden friction, focusing on The Sun burns away fog—energizing your actions with warmth, clarity, and unapologetic vitality.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to see how your clarity uplifts allies, and Card 10 (Potential Outcome) for lasting, visible success."
+    ]
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "need_to_focus": "Honest self-reckoning, releasing past guilt or outdated labels, and answering a clear higher calling that demands you step into a larger version of yourself.",
+    "mechanics": "When Card 2 (Challenge) keeps you stuck in old regrets or playing small, focusing on Judgement awakens decisive renewal—forgiving what is behind you so you can rise to the moment at hand.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome) to align your immediate focus with your long-term transformation."
+    ]
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "need_to_focus": "Whole-cycle integration, tying up remaining loose ends, honoring hard-earned mastery, and bringing current commitments to a clean, complete finish.",
+    "mechanics": "Where Card 2 (Challenge) causes stalling right before the finish line or scattered distraction, focusing on The World consolidates every lesson into unified completion—preparing you to step onto a brand-new spiral whole and unburdened.",
+    "cross_talks": [
+      "Check Card 6 (Near Future) and Card 10 (Potential Outcome) to confirm the new horizon opening right after full closure."
+    ]
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "need_to_focus": "Immediate kinetic ignition—isolating a single raw creative spark, bold entrepreneurial impulse, or urgent passion and pouring undivided attention into launching it before hesitation cools the heat.",
+    "mechanics": "Where Card 2 (Challenge) creates paralysis through over-planning, low energy, or waiting for \"perfect\" external conditions, focusing on the Ace of Wands shifts your operating system from passive deliberation to raw initiation. Internally, it demands trusting your gut excitement over safety blankets; externally, it requires making one tangible, visible move today that breaks static inertia in Card 1.",
+    "cross_talks": [
+      "Check Card 5 (Strengths) to identify the practical tools or stamina backing up this initial surge so it doesn't fizzle out after day one.",
+      "Look across to Card 6 (Near Future) to see how fast the environment responds once you strike the match, and Card 7 (Advice) on how to protect that fledgling flame from early critics."
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "need_to_focus": "Macro-level strategic architecture—stepping back from daily tactical noise to evaluate long-range horizons, weigh competing expansion paths, and commit deliberately to scaling beyond your familiar territory.",
+    "mechanics": "When Card 2 (Challenge) traps you in reactive firefighting, comfort-zone stagnation, or short-sighted compromises, focusing on the Two of Wands elevates your altitude. Internally, you must reconcile the safety of what you already control with the risk of what you haven't built yet; externally, it requires mapping out concrete logistics, partnerships, or geographic/market expansion before stepping off the balcony.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) directly with Card 10 (Potential Outcome) to verify which local chapter has officially expired and what distant horizon holds your true yield.",
+      "Look to Card 9 (Hopes and Fears) to confront the exact fear of the unknown keeping one foot glued to the floor."
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "need_to_focus": "Forward-facing operational scaling—shifting focus away from micro-managing launches that are already in motion and preparing your infrastructure, bandwidth, and mindset to receive incoming returns.",
+    "mechanics": "Where Card 2 (Challenge) breeds anxious impatience, second-guessing early pitches, or pulling up seeds to check their roots, focusing on the Three of Wands enforces strategic patience paired with active readiness. Internally, you anchor in confidence that your initial groundwork was sound; externally, you expand your network, scout secondary opportunities on the horizon, and clear bottlenecks so arriving ships have room to dock.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to spot external market conditions, collaborators, or timing variables affecting when returns land.",
+      "Check Card 7 (Advice) to ensure you stay productively engaged with next-stage growth rather than pacing anxiously at the harbor."
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "need_to_focus": "Structural consolidation and community anchoring—locking in a stable operational base, honoring tangible milestones already achieved, and aligning your immediate inner circle around shared security.",
+    "mechanics": "When Card 2 (Challenge) introduces relentless hustle burnout, domestic instability, or isolation, focusing on the Four of Wands forces you to pause and build a solid floor beneath your feet. Internally, it requires letting yourself actually register progress instead of constantly moving the goalposts; externally, it means stabilizing your home/work environment and leaning into supportive alliances before attempting the next climb.",
+    "cross_talks": [
+      "Check Card 8 (Environment) to identify who in your circle genuinely reinforces your stability versus who drains it.",
+      "Compare Card 5 (Strengths) with Card 10 (Potential Outcome) to see how a secure home base becomes the launchpad for long-term success."
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "need_to_focus": "Constructive competitive sharpening—stepping deliberately into the arena to stress-test your ideas, clarify competing priorities, and assert your distinct voice amidst noisy friction.",
+    "mechanics": "Instead of retreating from conflict or letting scattered debates derail Card 1, focusing on the Five of Wands turns friction into a whetstone. Internally, you must separate ego defensiveness from strategic clarity—identifying which internal desires are clashing so you stop fighting yourself; externally, you engage in direct, structured sparring that proves your competence and forces vague agendas out into the open.",
+    "cross_talks": [
+      "Look urgently to Card 7 (Advice) to distinguish productive debate from pointless ego brawls that waste stamina.",
+      "Check Card 8 (Environment) to map out who is a worthy sparring partner versus who is merely creating chaotic distraction."
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "need_to_focus": "Visible authority and unapologetic ownership—stepping out front to claim credit for hard-earned wins, projecting public confidence, and leveraging proven momentum to rally allies.",
+    "mechanics": "Where Card 2 (Challenge) triggers imposter syndrome, hiding behind modesty, or letting critics dictate your worth, focusing on the Six of Wands demands owning your track record out loud. Internally, it requires silencing self-doubt with objective proof of what you have already overcome; externally, it means presenting yourself with unmistakable leadership posture so stakeholders, clients, or peers recognize your value immediately.",
+    "cross_talks": [
+      "Look across to Card 9 (Hopes and Fears) to keep confidence rooted in authentic competence rather than fragile need for applause.",
+      "Compare Card 5 (Strengths) with Card 10 (Potential Outcome) to see how visible leadership accelerates external buy-in."
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "need_to_focus": "Unyielding perimeter defense—planting your feet firmly on high ground, enforcing non-negotiable boundaries under pressure, and refusing to surrender hard-earned territory to pushback or rivals.",
+    "mechanics": "When Card 2 (Challenge) brings territorial encroachment, peer pressure to compromise standards, or intimidation, focusing on the Seven of Wands activates fierce self-preservation. Internally, you lock in absolute conviction that your position is worth defending; externally, you hold the line calmly and decisively against critics, recognizing that your elevated vantage point gives you structural leverage as long as you refuse to step down.",
+    "cross_talks": [
+      "Lean heavily on Card 5 (Strengths) to verify your endurance, and check Card 8 (Environment) to pinpoint where genuine resistance is coming from so you don't swing at shadows."
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "need_to_focus": "High-velocity execution and frictionless communication—stripping away bureaucratic delays, responding rapidly to incoming signals, and riding an open window of fast momentum before conditions shift.",
+    "mechanics": "Where Card 2 (Challenge) causes sluggish hesitation, over-complication, or missed timing, focusing on the Eight of Wands shifts your tempo into rapid, decisive throughput. Internally, you clear mental clutter and commit to fast, clean decisions; externally, you send the emails, close the loops, finalize travel or logistics, and strike while there is zero resistance in the air.",
+    "cross_talks": [
+      "Check Card 6 (Near Future) to see where this burst of speed deposits you immediately, and Card 7 (Advice) to ensure rapid execution doesn't skip critical verification."
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "need_to_focus": "Battle-tested resilience and stamina conservation—protecting your remaining reserves, maintaining smart vigilance, and holding the defensive line through one final stretch before the finish line.",
+    "mechanics": "When Card 2 (Challenge) brings deep fatigue, lingering trauma from past setbacks, or temptation to quit right at the 90% mark, focusing on the Nine of Wands shifts you into tactical endurance. Internally, you acknowledge your scars without letting paranoia paralyze you; externally, you pace your energy, reinforce weak spots in your perimeter, and outlast the final obstacle intact.",
+    "cross_talks": [
+      "Look across to Card 6 (Near Future) to see how close relief actually is, and Card 4 (Your Past / Leaving) to stop fighting old battles that are already finished."
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "need_to_focus": "Ruthless load reduction and structural delegation—auditing every obligation stacked on your back, dropping tasks that aren't yours to carry, and clearing your line of sight.",
+    "mechanics": "Where Card 2 (Challenge) crushes your creativity and physical vitality under martyrdom and overcommitment, focusing on the Ten of Wands forces immediate triage. Internally, you dismantle the false belief that everything collapses unless you suffer through doing it solo; externally, you delegate, renegotiate deadlines, say no to new demands, and strip your workload down to the single core priority that actually moves Card 1 forward.",
+    "cross_talks": [
+      "Look immediately to Card 4 (Your Past / Leaving) and Card 7 (Advice) to identify the exact obligations you must put down today."
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "need_to_focus": "Unjaded curiosity and hands-on experimentation—approaching an unfamiliar challenge with a beginner's enthusiasm, testing fresh creative angles, and learning through direct play rather than rigid pressure.",
+    "mechanics": "When Card 2 (Challenge) locks you into stale routines, cynicism, or fear of looking inexperienced, focusing on the Page of Wands restores exploratory agility. Internally, you drop the demand to be an instant expert and give yourself permission to prototype; externally, you chase an intriguing lead, ask bold questions, and inject fresh creative energy into a stalled dynamic.",
+    "cross_talks": [
+      "Check Card 6 (Near Future) to see what unexpected news, spark, or opportunity opens up once you adopt an experimental posture, and Card 5 (Strengths) to ground curiosity with real skill."
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "need_to_focus": "Fearless forward charge and high-octane pursuit—injecting urgent passion, daring risk-taking, and charismatic momentum into an objective that requires bold breakthrough force.",
+    "mechanics": "Where Card 2 (Challenge) creates timid hesitation, lukewarm half-measures, or prolonged stalling, focusing on the Knight of Wands lights an immediate fire under your execution. Internally, you trade cautious over-analysis for total conviction; externally, you make the bold pitch, take the decisive leap, and use sheer kinetic confidence to smash through inertia.",
+    "cross_talks": [
+      "Balance this heat against Card 7 (Advice) so daring speed stays locked onto the target rather than burning out prematurely or alienating slower allies in Card 8 (Environment)."
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "need_to_focus": "Sovereign self-belief and magnetic leadership—centering yourself in unapologetic authenticity, warm charisma, and fierce personal autonomy rather than seeking external permission.",
+    "mechanics": "When Card 2 (Challenge) dims your confidence, triggers comparison, or pulls you into people-pleasing, focusing on the Queen of Wands restores complete self-ownership. Internally, you anchor in the certainty that your creative power and presence are enough; externally, you command your domain with natural warmth and firm boundaries, drawing allies and opportunities toward you effortlessly.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) and Card 10 (Potential Outcome) to see how radiant self-assurance transforms external resistance into genuine support."
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "need_to_focus": "Visionary executive command—stepping up to the helm to set bold long-term direction, delegate operational details, and inspire others to rally behind a transformative mission.",
+    "mechanics": "Where Card 2 (Challenge) bogs you down in petty firefighting, reactive micromanagement, or small-scale thinking, focusing on the King of Wands elevates you into strategic leadership. Internally, you align every decision with your highest long-term vision; externally, you take decisive ownership of the room, communicate with fearless clarity, and build scalable enterprise momentum.",
+    "cross_talks": [
+      "Compare Card 5 (Strengths) with Card 10 (Potential Outcome) to ensure your executive vision is backed by solid infrastructure and sustainable execution."
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "need_to_focus": "Lead with radical emotional openness, unjaded heart-led receptivity, and genuine spiritual grace—lowering defensive armor so fresh affection, forgiveness, or creative inspiration can flow freely into Card 1 (Current Situation) without stale cynicism blocking the channel.",
+    "mechanics": "Internally, your nervous system must release old self-protective numbness and grant yourself full permission to feel deeply, hope again, and receive without preemptively bracing for disappointment. Externally, step into Card 8 (External Environment) with disarming warmth, emotional generosity, and an open palm—welcoming a sincere relationship, creative spark, or healing sanctuary sitting right in front of you so fresh emotional life dissolves the tension of Card 2 (Challenge).",
+    "cross_talks": [
+      "Anchor this overflowing emotional opening in concrete daily structure via Card 3 (Need to Focus On) so initial grace matures rather than evaporating.",
+      "Cross-check Card 9 (Hopes and Fears) to dismantle lingering fear of vulnerability, and trace how leading with the heart unlocks lasting fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "need_to_focus": "Prioritize conscious one-on-one reciprocity, balanced partnership, and eye-to-eye alignment—meeting a key counterpart on equal footing rather than over-functioning solo or guarding yourself behind emotional walls.",
+    "mechanics": "Internally, balance healthy self-respect with authentic empathy; release the urge to keep score or dominate dynamic exchanges out of self-protection. Externally, engage in transparent, heart-centered dialogue with a partner, ally, or collaborator inside Card 8 (External Environment)—repairing any asymmetry in give-and-take and co-creating shared agreements that dissolve the isolation or power friction of Card 2 (Challenge).",
+    "cross_talks": [
+      "Leverage existing relational assets in Card 5 (Strengths) while keeping your individual boundaries clear via Card 3 (Need to Focus On).",
+      "Watch how mutual alignment anchors durable harmony in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "need_to_focus": "Lean openly into your trusted community, share both your milestones and your emotional weight with loyal allies, and cultivate joyful camaraderie rather than grinding through Card 1 in heavy isolation.",
+    "mechanics": "Internally, dismantle the stoic belief that everything worth doing must be endured alone in silence; collective warmth and shared laughter replenish emotional stamina faster than solitary willpower. Externally, gather with close friends, collaborate creatively with supportive peers, and celebrate tangible progress inside Card 8 (External Environment)—allowing genuine tribe energy to buffer you against Card 2 (Challenge).",
+    "cross_talks": [
+      "Distinguish true allies from superficial distractions in Card 8 (Environment) while keeping personal execution anchored in Card 3 (Need to Focus On).",
+      "Carry this collective goodwill forward into shared success in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "need_to_focus": "Pause automatic emotional reactions, turn inward for honest contemplative discernment, and lift your eyes from internal rumination to audit an overlooked opportunity sitting quietly right beside you.",
+    "mechanics": "Internally, separate mature emotional selectivity from stubborn apathy or sulking over past disappointments; quiet introspection should clarify what genuinely resonates rather than numbing you out. Externally, decline shallow distractions inside Card 8 (External Environment) while looking closely at an unassuming offer, ally, or creative opening you previously ignored—breaking the stagnation of Card 2 (Challenge).",
+    "cross_talks": [
+      "Cross-check Card 4 (Your Past / Leaving) to ensure old disappointment isn't blinding your vision, and align your gaze with the practical priority in Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "need_to_focus": "Honor genuine sorrow over what spilled without letting grief lock your gaze backward—complete the mourning cycle consciously, turn around on your heels, and claim the two intact cups still standing upright behind you.",
+    "mechanics": "Internally, validate real loss or disappointment honestly so repressed regret stops poisoning your present mood, then deliberately redirect your emotional focus toward living assets. Externally, stop pouring energy into salvaging broken dynamics inside Card 8 (External Environment)—instead investing your care into the surviving relationships, skills, and lifelines that carry you across the bridge past Card 2 (Challenge).",
+    "cross_talks": [
+      "Confirm what stays permanently behind in Card 4 (Your Past / Leaving) and lean directly on the intact strengths in Card 5 (Strengths) as you move toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "need_to_focus": "Strip away jaded adult cynicism and lead with simple, unguarded warmth—reconnecting with your core inner child, authentic roots, and disarming kindness to soften hardened dynamics around Card 1.",
+    "mechanics": "Internally, remember what originally sparked pure joy, curiosity, and emotional safety before heavy responsibilities bred suspicion; inner simplicity restores creative flow immediately. Externally, approach Card 8 (External Environment) with nostalgic goodwill, sincere generosity, or a heartfelt olive branch—melting defensive hostility in Card 2 (Challenge) and rebuilding effortless trust.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to keep warmth grounded in present maturity rather than passive regression, anchoring daily steps in Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "need_to_focus": "Strip away seductive illusions, wishful thinking, and scattered daydreams—look soberly inside every tempting cup before choosing, and commit wholeheartedly to the single path backed by real-world substance.",
+    "mechanics": "Internally, confront where emotional fantasy or perfectionism is masking fear of accountable commitment; chasing shiny mirages drains vital focus from Card 1. Externally, audit glamour, vague promises, and competing distractions inside Card 8 (External Environment) ruthlessly—selecting one grounded option to dissolve the paralysis of Card 2 (Challenge).",
+    "cross_talks": [
+      "Expose the hidden fear driving indecision in Card 9 (Hopes and Fears) and use the concrete filter in Card 3 (Need to Focus On) to build real results in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "need_to_focus": "Exercise courageous emotional detachment—admit honestly when a situation has run dry of deeper meaning, pack up your hard-earned lessons without drama, and walk away cleanly toward higher personal truth.",
+    "mechanics": "Internally, release guilt, nostalgic obligation, and sunk-cost attachment to dynamics that look fine on paper while hollowing out your spirit; self-respect requires leaving expired chapters behind. Externally, turn your back decisively on stagnant arrangements inside Card 8 (External Environment)—climbing toward deeper authenticity so Card 2 (Challenge) loses all hold over you.",
+    "cross_talks": [
+      "Align this purposeful departure with Card 4 (Your Past / Leaving) and follow your upward climb straight into deeper fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "need_to_focus": "Anchor in deep personal contentment, fill your own cup first without guilt, and operate from grounded emotional self-sufficiency rather than chasing external validation or approval.",
+    "mechanics": "Internally, claim full permission to savor what is already working in your life and cultivate genuine gratitude; abundance mindset eliminates desperate compromises in Card 1. Externally, project relaxed self-assurance and healthy sensory enjoyment inside Card 8 (External Environment)—neutralizing scarcity pressure in Card 2 (Challenge) and magnetizing aligned opportunities naturally.",
+    "cross_talks": [
+      "Draw on your self-made stability in Card 5 (Strengths) while keeping your daily focus sharp in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "need_to_focus": "Align every action with long-term emotional harmony, relational safety, and collective peace—investing genuine presence into your core family or chosen community rather than sacrificing intimacy for superficial wins.",
+    "mechanics": "Internally, prioritize lasting emotional wholeness over ego victories; when your inner circle is aligned and peaceful, external pressure loses its sting. Externally, nurture domestic stability, resolve lingering household or group friction, and build supportive bonds inside Card 8 (External Environment) to override Card 2 (Challenge).",
+    "cross_talks": [
+      "Reinforce your supportive network in Card 5 (Strengths) and carry shared peace straight into lasting legacy in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "need_to_focus": "Approach the situation with gentle vulnerability, playful creative curiosity, and acute intuitive listening—paying close attention to subtle gut hunches and extending sincere, unguarded communication.",
+    "mechanics": "Internally, soften rigid intellectual armor and allow tender feelings, dreams, or unexpected artistic impulses to surface without judging them prematurely. Externally, send the heartfelt message, apologize cleanly if needed, or explore a fresh creative spark inside Card 8 (External Environment)—using disarming sincerity to dissolve the tension of Card 2 (Challenge).",
+    "cross_talks": [
+      "Ground this intuitive sensitivity with practical structure in Card 3 (Need to Focus On) so gentle openings grow steadily into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "need_to_focus": "Put your heart squarely in the driver's seat and pursue your deepest passion, artistic vision, or relational ideal with chivalrous grace, emotional honesty, and unapologetic devotion.",
+    "mechanics": "Internally, align your external actions completely with what genuinely moves your spirit; cold pragmatism without heart leaves Card 1 lifeless. Externally, make the bold heartfelt gesture, pitch the passion project, and lead with poetic sincerity inside Card 8 (External Environment)—cutting straight through cynicism in Card 2 (Challenge).",
+    "cross_talks": [
+      "Balance romantic or artistic idealism with concrete execution in Card 3 (Need to Focus On) and Card 5 (Strengths) so devotion lands solidly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "need_to_focus": "Hold serene emotional space, trust your deep psychic intuition implicitly, and practice compassionate self-regulation—staying deeply empathetic without absorbing other people's stress or losing your center.",
+    "mechanics": "Internally, validate your own emotional currents calmly without drowning in reactivity; your intuitive radar reads unspoken subtext with crystal accuracy. Externally, offer steady, wise, non-judgmental support inside Card 8 (External Environment) while maintaining clear energetic boundaries—soothing volatility in Card 2 (Challenge) without rescuing others from their own responsibilities.",
+    "cross_talks": [
+      "Lean on your intuitive mastery in Card 5 (Strengths) and keep firm practical boundaries in Card 3 (Need to Focus On) all the way into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "need_to_focus": "Govern turbulent waters with mature emotional mastery, diplomatic poise, and unshakeable inner equilibrium—honoring intense feelings fully while refusing to let reactive moods hijack your strategic judgment.",
+    "mechanics": "Internally, act as a calm, steady anchor regardless of emotional storms swirling around Card 1; emotional intelligence means feeling deeply while choosing responses consciously. Externally, mediate tension with compassionate authority and steady diplomacy inside Card 8 (External Environment)—de-escalating high-stakes friction in Card 2 (Challenge) and stabilizing the entire room.",
+    "cross_talks": [
+      "Combine this calm emotional command with your strategic focus in Card 3 (Need to Focus On) and Card 5 (Strengths) to guide the spread cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "need_to_focus": "Surgical mental clarity and decisive truth-telling—isolating the core fact of the situation and cutting straight through confusion, emotional fog, or mixed signals with one clean intellectual breakthrough.",
+    "mechanics": "Where Card 2 (Challenge) keeps you tangled in ambiguity, wishful thinking, or circular debates, focusing on the Ace of Swords sharpens your cognitive blade. Internally, it demands stripping away comforting illusions and admitting the unvarnished reality of Card 1; externally, it requires speaking with concise, unmistakable authority and making a clean binary decision that ends protracted hesitation.",
+    "cross_talks": [
+      "Check Card 7 (Advice) to ensure your blunt clarity lands with precision rather than unnecessary cruelty.",
+      "Look across to Card 6 (Near Future) to see how rapidly the environment reorganizes once you draw a sharp line in the sand."
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "need_to_focus": "Deliberate truce and radical neutrality—pausing reactive arguments, holding competing variables in temporary equilibrium, and creating a calm mental buffer so you can weigh two opposing truths without emotional interference.",
+    "mechanics": "When Card 2 (Challenge) floods your bandwidth with impulsive reactions, external pressure to pick sides prematurely, or hostile escalation, focusing on the Two of Swords installs an intentional ceasefire. Internally, you quiet emotional noise to restore objective balance; externally, you hold firm boundaries against premature demands until you have gathered the missing facts needed to choose cleanly.",
+    "cross_talks": [
+      "Look across to Card 9 (Hopes and Fears) to identify the hidden emotional bias clouding your scales, and Card 6 (Near Future) to see when the blindfold comes off."
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "need_to_focus": "Unflinching emotional honesty and grief processing—confronting a painful truth, heartbreak, or betrayal head-on rather than numbing out, rationalizing away red flags, or bypassing necessary sorrow.",
+    "mechanics": "Where Card 2 (Challenge) traps you in denial, repressed resentment, or repeating a painful relational pattern, focusing on the Three of Swords forces clean emotional release. Internally, it requires letting the storm pierce through old illusions so pent-up grief can finally drain; externally, it demands acknowledging what was broken or lost without sugarcoating the damage, clearing space for genuine healing.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 5 (Strengths) to anchor yourself in your core resilience while releasing what cannot be salvaged."
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "need_to_focus": "Strategic stillness and cognitive recovery—stepping back from active conflict, muting external demands, and giving an exhausted nervous system mandatory sanctuary to consolidate lessons and restore mental bandwidth.",
+    "mechanics": "When Card 2 (Challenge) drives you toward burnout, reactive panic, or sloppy decisions made under chronic fatigue, focusing on the Four of Swords pulls the emergency brake on busywork. Internally, you silence anxious rumination through deep rest and quiet reflection; externally, you enforce a temporary truce, step out of noisy arenas, and refuse to engage until your clarity is fully recharged.",
+    "cross_talks": [
+      "Check Card 8 (Environment) to set clear \"do not disturb\" boundaries with external players, and Card 6 (Near Future) to see when re-engagement begins."
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "need_to_focus": "Tactical disengagement and ego audit—recognizing when a conflict is rigged, unwinnable, or poisoned by bad faith, and redirecting your energy away from hollow ego victories toward preserving your integrity and peace.",
+    "mechanics": "Where Card 2 (Challenge) hooks you into petty power struggles, proving you are right at any cost, or absorbing someone else's hostility, focusing on the Five of Swords breaks the combat loop. Internally, you detach your self-worth from winning an argument; externally, you assess the true cost of engagement, drop weapons that only inflict mutual damage, and walk away from toxic arenas with your dignity intact.",
+    "cross_talks": [
+      "Look urgently to Card 8 (Environment) to spot who is playing zero-sum politics, and Card 7 (Advice) on how to exit cleanly without leaving openings for retaliation."
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "need_to_focus": "Methodical transition and forward detachment—steering steadily away from turbulent, stressful waters toward calmer ground while consciously deciding which lessons to carry forward and which heavy baggage to leave on the shore.",
+    "mechanics": "When Card 2 (Challenge) keeps you circling familiar dysfunction or paralyzed by nostalgia for what used to work, focusing on the Six of Swords commits you to the crossing. Internally, you accept that recovery is a gradual passage rather than an overnight teleport; externally, you pack up essentials, distance yourself from chaotic environments, and keep your eyes fixed steadily on the far bank.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) directly with Card 10 (Potential Outcome) to confirm the distance between the storm you are exiting and the stability ahead."
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "need_to_focus": "Strategic discretion, asymmetric problem-solving, and operational security—keeping your plans close to your chest, verifying everyone's motives, and finding clever, unconventional workarounds rather than charging head-on into a trap.",
+    "mechanics": "Where Card 2 (Challenge) exposes you to naive over-sharing, rigid head-on collisions, or vulnerability to hidden agendas, focusing on the Seven of Swords sharpens your tactical intelligence. Internally, you shift from passive trust to shrewd discernment; externally, you protect confidential details, audit loopholes in agreements, and maneuver quietly around obstacles without tipping your hand prematurely.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to verify who can be trusted with sensitive information, and Card 7 (Advice) to keep your strategy smart without crossing ethical lines."
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "need_to_focus": "Cognitive liberation and reality-testing—dismantling self-imposed mental cages, challenging catastrophic assumptions, and recognizing that the barriers holding you frozen in Card 1 are far looser than anxiety makes them appear.",
+    "mechanics": "When Card 2 (Challenge) paralyzes you with victim narratives, helplessness, or overthinking every possible failure, focusing on the Eight of Swords targets the blindfold itself. Internally, you separate objective physical constraints from fear-based stories; externally, you test one small exit route immediately, proving through direct action that you possess real agency.",
+    "cross_talks": [
+      "Lean directly on Card 5 (Strengths) to identify the exact tool or ally cutting your bindings, and check Card 6 (Near Future) for immediate relief once you step forward."
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "need_to_focus": "Nervous-system grounding and fear compartmentalization—interrupting late-night worry spirals, separating imagined 3:00 AM catastrophes from verifiable facts, and confronting underlying guilt or dread directly.",
+    "mechanics": "Where Card 2 (Challenge) drains your vitality through insomnia, rumination, and anticipatory panic, focusing on the Nine of Swords brings dark mental projections out into daylight. Internally, you refuse to treat anxious thoughts as prophecies; externally, you write down concrete facts, address actionable problems one piece at a time, and release phantom burdens you cannot control.",
+    "cross_talks": [
+      "Cross-check Card 9 (Hopes and Fears) against Card 10 (Potential Outcome) to see how dramatically calmer real-world outcomes are compared to current anxiety."
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "need_to_focus": "Radical acceptance of finality—stopping all attempts to resuscitate a dead plan, relationship, or narrative, and accepting complete rock bottom as a clean, unburdened zero-point for rebirth.",
+    "mechanics": "When Card 2 (Challenge) prolongs agony through denial, clinging to sunk costs, or replaying betrayal, focusing on the Ten of Swords closes the book cleanly. Internally, you surrender resistance to an ending that has already occurred; externally, you clear out dead commitments, acknowledge the full extent of the loss, and turn your eyes toward the dawn breaking on the horizon.",
+    "cross_talks": [
+      "Confirm what is officially buried in Card 4 (Your Past / Leaving), and look across to Card 6 (Near Future) to spot the immediate fresh start emerging from the ashes."
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "need_to_focus": "Rigorous fact-checking, curious inquiry, and vigilant observation—asking probing questions, auditing fine print, and gathering verified intelligence before committing your resources or reputation.",
+    "mechanics": "Where Card 2 (Challenge) exposes you to blind assumptions, rumors, or sloppy oversight, focusing on the Page of Swords turns you into a sharp investigator. Internally, you stay alert, skeptical of surface fluff, and eager to learn; externally, you verify claims, read every clause carefully, and watch patterns closely until the full picture is confirmed.",
+    "cross_talks": [
+      "Look to Card 8 (Environment) to see where hidden details or shifting dynamics require closer inspection, and Card 7 (Advice) to keep curiosity focused rather than scattered."
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "need_to_focus": "Decisive, high-speed execution and assertive advocacy—cutting straight through bureaucratic red tape, voicing your position directly without fluff, and charging boldly toward your strategic objective.",
+    "mechanics": "When Card 2 (Challenge) stalls momentum through timid hesitation, polite stalling, or endless committee delays, focusing on the Knight of Swords injects sharp intellectual urgency. Internally, you lock onto your target with zero self-doubt; externally, you initiate direct conversations, push decisions across the finish line rapidly, and slice through obstacles before opposition can organize.",
+    "cross_talks": [
+      "Balance this speed against Card 7 (Advice) so decisive momentum doesn't create avoidable collateral damage with allies in Card 8 (Environment)."
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "need_to_focus": "Uncompromising boundaries, objective discernment, and sovereign self-respect—filtering out emotional manipulation, setting crystal-clear expectations, and evaluating people by their actions rather than their promises.",
+    "mechanics": "Where Card 2 (Challenge) pulls you into codependent guilt, blurred lines, or second-guessing your judgment to keep others comfortable, focusing on the Queen of Swords restores surgical clarity. Internally, you honor your hard-won wisdom without apology; externally, you enforce firm standards, communicate direct truths calmly, and protect your bandwidth from energy drains.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 5 (Strengths) to anchor in the maturity earned through past trials, and check Card 10 (Potential Outcome) for lasting autonomy."
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "need_to_focus": "Impartial executive governance, systemic logic, and ethical authority—establishing clear rules, formal contracts, and principled standards that govern every decision objectively.",
+    "mechanics": "When Card 2 (Challenge) introduces emotional volatility, inconsistent enforcement, or chaotic improvisation, focusing on the King of Swords installs supreme structural order. Internally, you detach from personal bias to view the entire board like a grandmaster; externally, you rely on documented agreements, legal/institutional frameworks, and fair, consistent accountability to anchor Card 1.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) and Card 10 (Potential Outcome) to confirm how disciplined, principled leadership stabilizes the entire spread long-term."
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "need_to_focus": "Concrete manifestation and physical seeding—isolating one tangible, real-world opportunity and laying down solid financial, contractual, or physical groundwork right now rather than keeping ideas purely theoretical.",
+    "mechanics": "Where Card 2 (Challenge) creates hesitation, self-doubt, or abstract overthinking, focusing on the Ace of Pentacles shifts your energy into immediate material execution. Internally, you commit to pragmatic consistency over overnight miracles; externally, you sign the paperwork, open the dedicated account, purchase the essential tool, or lock in the first physical milestone that anchors Card 1.",
+    "cross_talks": [
+      "Check Card 5 (Strengths) to locate the startup resources or skills supporting this launch, and Card 10 (Potential Outcome) to see the long-term yield of planting this seed today."
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "need_to_focus": "Agile resource balancing and rhythmic prioritization—establishing flexible cash-flow management, time-blocking competing obligations, and maintaining fluid equilibrium without dropping essential commitments.",
+    "mechanics": "When Card 2 (Challenge) triggers overwhelm, rigid perfectionism, or panic over shifting schedules and budgets, focusing on the Two of Pentacles restores nimble coordination. Internally, you release the demand for static predictability; externally, you audit your income versus expenses, streamline dual projects, and adjust your daily rhythm so nothing crashes while juggling active transitions.",
+    "cross_talks": [
+      "Look across to Card 7 (Advice) to pinpoint which plate requires immediate attention, and Card 8 (Environment) to track external schedule or market fluctuations."
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "need_to_focus": "Skilled collaboration, structured teamwork, and master-level craftsmanship—leveraging specialized expertise, clarifying roles, and building alongside reliable peers rather than trying to carry every technical detail solo.",
+    "mechanics": "Where Card 2 (Challenge) isolates you in stubborn self-reliance or breeds miscommunication on a project, focusing on the Three of Pentacles upgrades your operational standard. Internally, you welcome constructive feedback and respect complementary skill sets; externally, you align blueprints, delegate specialized tasks to trusted partners, and focus intensely on quality execution.",
+    "cross_talks": [
+      "Evaluate collaborators in Card 8 (Environment), and compare Card 5 (Strengths) with Card 10 (Potential Outcome) to see how joint craftsmanship elevates the final build."
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "need_to_focus": "Strategic conservation, budget discipline, and protective asset boundaries—plugging financial or energetic leaks, securing reserves, and holding firmly onto core stability before taking new risks.",
+    "mechanics": "When Card 2 (Challenge) exposes impulsive spending, porous personal boundaries, or over-extending your resources to please others, focusing on the Four of Pentacles locks down your perimeter. Internally, you prioritize long-term security over short-term gratification; externally, you tighten your budget, protect proprietary work, and build a non-negotiable financial or energetic buffer around Card 1.",
+    "cross_talks": [
+      "Check Card 9 (Hopes and Fears) to ensure prudence stays grounded in strategy rather than fear, and Card 7 (Advice) on when to loosen the grip later."
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "need_to_focus": "Resource triage, humility, and turning toward available support—confronting material deficits honestly, dropping stubborn pride, and knocking on the lit doors of aid, mentorship, or community right behind you.",
+    "mechanics": "Where Card 2 (Challenge) isolates you in scarcity panic, shame, or martyrdom during a lean season, focusing on the Five of Pentacles breaks tunnel vision. Internally, you separate temporary financial or physical strain from permanent self-worth; externally, you cut non-essential expenses immediately, seek out grants, loans, allies, or practical guidance, and accept help already within reach.",
+    "cross_talks": [
+      "Look urgently to Card 5 (Strengths) and Card 8 (Environment) to identify the exact lifeline, ally, or resource sitting right beside you unnoticed."
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "need_to_focus": "Equitable exchange, transparent ledger balancing, and fair reciprocity—auditing what you give versus what you receive so generosity, compensation, and support flow cleanly in both directions.",
+    "mechanics": "When Card 2 (Challenge) traps you in lopsided contracts, underpayment, debt stress, or draining one-way generosity, focusing on the Six of Pentacles recalibrates the scales. Internally, you claim your fair market worth without guilt; externally, you negotiate clear payment terms, repay or collect outstanding obligations, and invest energy strictly where value is reciprocated.",
+    "cross_talks": [
+      "Compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome) to ensure outdated power imbalances are cleared out permanently."
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "need_to_focus": "Patient return-on-investment auditing and strategic pruning—pausing frantic busywork to evaluate which long-term efforts are actually ripening and cutting away low-yield drains.",
+    "mechanics": "Where Card 2 (Challenge) triggers impatience, prematurely abandoning a solid venture, or stubbornly watering dead crops, focusing on the Seven of Pentacles enforces disciplined assessment. Internally, you honor organic timelines while staying brutally honest about results; externally, you review metrics, nourish high-performing investments, and prune dead weight so energy concentrates on real harvest potential.",
+    "cross_talks": [
+      "Check Card 6 (Near Future) and Card 10 (Potential Outcome) to confirm which seeds yield long-term prosperity if given steady patience."
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "need_to_focus": "Heads-down skill mastery, repetitive refinement, and dedicated craftsmanship—immersing yourself in deliberate daily practice and perfecting the foundational mechanics of your trade.",
+    "mechanics": "When Card 2 (Challenge) tempts you toward sloppy shortcuts, scattered distractions, or frustration over slow recognition, focusing on the Eight of Pentacles locks you onto the workbench. Internally, you find satisfaction in incremental excellence; externally, you put in uninterrupted hours, upgrade technical certifications or systems, and let undeniable competence speak for itself.",
+    "cross_talks": [
+      "Lean on Card 5 (Strengths) to validate your work ethic, and look across to Card 10 (Potential Outcome) to see the mastery this focused grind produces."
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "need_to_focus": "Sovereign self-reliance, autonomous asset building, and enjoying earned refinement—cultivating independent income streams, personal boundaries, and self-sufficient poise without waiting for external rescue.",
+    "mechanics": "Where Card 2 (Challenge) pulls you into financial dependency, people-pleasing compromises, or neglecting your own well-being, focusing on the Nine of Pentacles restores complete autonomy. Internally, you own your capability to sustain yourself at a high standard; externally, you invest in personal upgrades, protect your private sanctuary, and build self-funded leverage.",
+    "cross_talks": [
+      "Compare Card 5 (Strengths) with Card 10 (Potential Outcome) to anchor lasting independence and material freedom."
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "need_to_focus": "Long-term legacy architecture, generational stability, and institutional permanence—building durable systems, property foundations, or family/enterprise structures designed to outlast short-term cycles.",
+    "mechanics": "When Card 2 (Challenge) scatters energy into temporary quick fixes or family/financial instability, focusing on the Ten of Pentacles shifts your horizon to decades rather than days. Internally, you step into the role of responsible steward; externally, you formalize estate/business structures, solidify property or long-term savings, and align daily choices with enduring security.",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to resolve inherited baggage, and Card 10 (Potential Outcome) to confirm lasting structural wealth."
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "need_to_focus": "Grounded study, practical skill acquisition, and meticulous beginner's execution—approaching a new financial, educational, or career path with humble diligence and step-by-step preparation.",
+    "mechanics": "Where Card 2 (Challenge) exposes gaps in preparation, unrealistic leaps, or sloppy budgeting, focusing on the Page of Pentacles puts you back in training mode. Internally, you embrace curiosity and structured learning without ego; externally, you draft the business plan, study the market, track every dollar, and execute small, tangible milestones faithfully.",
+    "cross_talks": [
+      "Look across to Card 6 (Near Future) to see what concrete offer or opportunity unlocks once your foundational homework is complete."
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "need_to_focus": "Unstoppable methodical consistency, routine discipline, and rock-solid follow-through—showing up daily to execute unglamorous tasks steadily until sheer persistence breaks through every obstacle.",
+    "mechanics": "When Card 2 (Challenge) derails progress through erratic bursts, impatience, or abandoned routines, focusing on the Knight of Pentacles installs industrial-grade reliability. Internally, you trade drama for endurance; externally, you stick strictly to schedules, honor every commitment on time, and build slow, irreversible momentum that outlasts flashier competition.",
+    "cross_talks": [
+      "Check Card 5 (Strengths) and Card 10 (Potential Outcome) to see how steady, step-by-step grit guarantees arrival."
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "need_to_focus": "Practical stewardship, holistic resource management, and grounded self-care—balancing financial pragmatism and operational efficiency with genuine physical nourishment and domestic calm.",
+    "mechanics": "Where Card 2 (Challenge) depletes your body through stress, chaotic environments, or over-functioning without replenishment, focusing on the Queen of Pentacles centers you in sustainable abundance. Internally, you treat your physical health and peace as top-tier assets; externally, you organize workspaces, manage budgets warmly and sensibly, and cultivate a thriving, well-tended environment.",
+    "cross_talks": [
+      "Look across to Card 8 (Environment) to see how your grounded care stabilizes others, and Card 7 (Advice) to keep boundaries intact."
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "need_to_focus": "Executive financial mastery, empire stewardship, and strategic wealth building—commanding resources, operations, and long-term investments with seasoned authority and risk-aware discipline.",
+    "mechanics": "When Card 2 (Challenge) exposes reactive money habits, small-scale thinking, or lack of business governance, focusing on the King of Pentacles elevates you into master-builder posture. Internally, you operate with calm, abundant certainty; externally, you tighten profit margins, lead ventures with proven reliability, and turn raw potential in Card 1 into durable, scalable prosperity.",
+    "cross_talks": [
+      "Compare Card 5 (Strengths) with Card 10 (Potential Outcome) to cement lasting executive authority and material security."
+    ]
+  }
+]

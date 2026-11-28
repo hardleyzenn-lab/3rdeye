@@ -1,0 +1,531 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "archetype": "The Divine Innocent / The Hero",
+    "numerological_essence": "Infinite potential, the unformed realm, complete openness.",
+    "why_number": "0 represents infinity, the open circle, and unformed potential before creation begins.",
+    "visual_symbols": {
+      "Precipice & Cliff Edge": "Represents stepping out of safety into the unmapped domain of physical experience.",
+      "The Small Bundle": "Carries only core essence—unburdened by past failures, cynical expectations, or heavy baggage.",
+      "The White Dog": "Symbolizes pure instinct, loyalty, and the protective ego urging caution at the edge.",
+      "White Sun & Mountains": "Pure spiritual energy illuminating the difficult peaks that lay ahead on the quest."
+    }
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "archetype": "The Alchemist / Manifestor",
+    "numerological_essence": "Initiation, unity, pure spark, original intent.",
+    "why_number": "1 is the individual spark, initiation, and conscious focus required to materialize concepts.",
+    "visual_symbols": {
+      "As Above, So Below Gesture": "Right hand pointing to heaven with wand, left pointing to earth—acting as a conduit for divine power.",
+      "Table with Four Suit Symbols": "Represents mastery over all four physical elements (Wands/Fire, Cups/Water, Swords/Air, Pentacles/Earth).",
+      "Lemniscate (Infinity Symbol) & Ouroboros Belt": "Infinite energy and endless mental capacity to manifest ideas into form.",
+      "Red Roses & White Lilies": "Passionate desire (roses) aligned with pure spiritual intent (lilies)."
+    }
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "archetype": "The Divine Feminine / Oracle",
+    "numerological_essence": "Duality, reflection, intuition, partnership, polarity.",
+    "why_number": "2 introduces duality, reflection, the subconscious realm, and polarity.",
+    "visual_symbols": {
+      "Black and White Pillars (B & J)": "Boaz and Jachin—representing duality (light/dark, conscious/subconscious, active/passive). She sits at the balanced center.",
+      "Pomegranate Veil": "Protects the inner mysteries; pomegranates represent fertility, underworld wisdom, and Persephone's journey.",
+      "Crescent Moon & Horned Crown": "Divine feminine intuition, changing tides, and mastery over hidden emotional depths.",
+      "Tora Scroll": "Sacred laws kept half-hidden in her lap—indicating wisdom revealed only to those who look within."
+    }
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "archetype": "Fertile Nature / Organic Growth",
+    "numerological_essence": "Creation, growth, expression, collaboration, synthesis.",
+    "why_number": "3 represents creation, organic growth, and abundance.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Fertile nature, organic growth, abundance."
+    }
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "archetype": "Sovereign Order / Law",
+    "numerological_essence": "Structure, stability, foundation, boundaries, consolidation.",
+    "why_number": "4 represents structure, stability, foundation, boundaries, and consolidation.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Firm throne, order, boundaries, law."
+    }
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "archetype": "Social Rules / Tradition",
+    "numerological_essence": "Instability, friction, challenge, adaptation, conflict.",
+    "why_number": "5 represents instability, friction, challenge, adaptation, and social rules.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Social rules or shadow bonds."
+    }
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "archetype": "Harmonious Choice",
+    "numerological_essence": "Harmony, alignment, recalibration, resolution, nostalgia.",
+    "why_number": "6 represents harmony, alignment, recalibration, and resolution.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Harmonious choice blessed from above."
+    }
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "archetype": "Willpower / Mastery",
+    "numerological_essence": "Mastery, testing, tactics, assessment, defense.",
+    "why_number": "7 represents mastery, testing, tactics, assessment, and defense.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Harnessing opposing forces through willpower."
+    }
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "archetype": "Inner Fortitude",
+    "numerological_essence": "Power, stamina, repetition, movement, refinement.",
+    "why_number": "8 represents power, stamina, repetition, movement, and refinement.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Inner fortitude subduing the wild lion gracefully."
+    }
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "archetype": "Solitary Lantern",
+    "numerological_essence": "Culmination, reflection, abundance, boundary near completion.",
+    "why_number": "9 represents culmination, reflection, and completion.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Solitary lantern lighting the mountain peak."
+    }
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "archetype": "Cosmic Cycles",
+    "numerological_essence": "Completion, maximum capacity, transition to a new cycle.",
+    "why_number": "10 represents completion, maximum capacity, and transition to a new cycle.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Cosmic cycles turning round."
+    }
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "archetype": "Shadow Bonds",
+    "numerological_essence": "Instability, friction, challenge, adaptation, conflict (5).",
+    "why_number": "5/15 represents friction, challenge, and shadow bonds.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Social rules or shadow bonds."
+    }
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "archetype": "Solar Renewal",
+    "numerological_essence": "Completion, maximum capacity, transition to a new cycle (10).",
+    "why_number": "10/19 represents completion and cosmic cycles turning round.",
+    "visual_symbols": {
+      "Major Arcana Manifestation": "Cosmic cycles turning round."
+    }
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Initiation, unity, pure spark, original intent.",
+    "why_number": "Aces: Raw elemental energy offered directly from the sky.",
+    "visual_symbols": {
+      "Cloud & Divine Hand": "Inspiration is a gift from the heavens, arriving unbidden as raw creative potential.",
+      "Sprouting Leaves & Falling Leaves": "Vitality and life force taking root; growth is active and ready to burst.",
+      "Distant Castle on Hill": "The long-term ambition or goal that this initial spark can build toward."
+    }
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Duality, reflection, intuition, partnership, polarity.",
+    "why_number": "Twos: Balancing, choices, pairing, or internal hesitation.",
+    "visual_symbols": {
+      "Globe in Hand & Fixed Wand": "Holding the world of possibilities while tied to one stable position; planning the next expansion.",
+      "Castle Ramparts & Ocean Ships": "Safety of current achievements versus the vast unknown of foreign horizons.",
+      "Roses & Lilies Symbol": "Alchemical union of desire and intent guiding long-term decision making."
+    }
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Creation, growth, expression, collaboration, synthesis.",
+    "why_number": "Threes: Creative output, teamwork, expansion, or heartbreak.",
+    "visual_symbols": {
+      "Figure Looking Out at Sea": "The transition from planning (2) to action; watching ships sail back carrying early results.",
+      "Three Planted Wands": "Solid foundation established; your influence extends into wider territories.",
+      "Golden Sky & Cliff Edge": "Warm promise of success as you overlook your expanding domain."
+    }
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Structure, stability, foundation, boundaries, consolidation.",
+    "why_number": "Fours: Milestones, stability, rest, or protective stinginess.",
+    "visual_symbols": {
+      "Floral Garland Canopy": "Stability, shelter, and structural harmony created by four balanced posts.",
+      "Dancing Women & Wreaths": "Community celebration, joyous milestones, homecoming, and weddings.",
+      "Background Manor": "Anchored peace, permanent security, and a supportive domestic foundation."
+    }
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Instability, friction, challenge, adaptation, conflict.",
+    "why_number": "Fives: Sparring, loss, poverty, or cutthroat conflict.",
+    "visual_symbols": {
+      "Five Sparring Youths": "Conflict, competition, and friction. The wands clash, but no blood is drawn—representing brainstorming or athletic competition.",
+      "Mismatched Clothes & Uneven Ground": "Lack of alignment, chaotic rules, and individual ego battles."
+    }
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Harmony, alignment, recalibration, resolution, nostalgia.",
+    "why_number": "Sixes: Victory parades, quiet transitions, past gifts, charity.",
+    "visual_symbols": {
+      "Laurel Wreath on Wand & Head": "Public acknowledgment, victory, formal honor, and personal pride.",
+      "White Horse & Parade Supporters": "Purity of intent driving a triumphant procession forward amid crowd applause."
+    }
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Mastery, testing, tactics, assessment, defense.",
+    "why_number": "Sevens: Holding ground, stealth, options, long-term review.",
+    "visual_symbols": {
+      "High Hilltop Position": "Holding the high ground against rising competition or criticism.",
+      "Six Thrusting Wands from Below": "Facing odds, challenges, and envy after reaching success (6).",
+      "Mismatched Shoes": "Caught off guard or rushed into defense, yet standing resolute and unyielding."
+    }
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Power, stamina, repetition, movement, refinement.",
+    "why_number": "Eights: Speeding flight, entrapment, craftsmanship, solitude.",
+    "visual_symbols": {
+      "Flying Wands in Open Sky": "Swift movement, rapid communication, momentum, and clear path without obstacles.",
+      "Green Landscape & River": "Energetic flow carrying events quickly toward their target destination."
+    }
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Culmination, reflection, abundance, boundary near completion.",
+    "why_number": "Nines: Wounded defenses, solitary luxury, emotional satisfaction.",
+    "visual_symbols": {
+      "Head Bandage & Guarded Stance": "Battle fatigue, resilience, past trauma, and battle-tested vigilance.",
+      "Wand Fence in Background": "Establishing firm boundaries after enduring multiple tests near the finish line."
+    }
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "archetype": "Fire, Action, Will, Inspiration",
+    "numerological_essence": "Completion, maximum capacity, transition to a new cycle.",
+    "why_number": "Tens: Overburdened effort, legacy, total closure, family bliss.",
+    "visual_symbols": {
+      "Bent Figure Carrying Ten Wands": "Overcommitment, taking on too much weight, and exhaustion at the end of a cycle.",
+      "City in View": "The destination is near; the burden can soon be laid down if you endure the final stretch."
+    }
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Initiation, unity, pure spark, original intent.",
+    "why_number": "Aces: Raw elemental energy offered directly from the sky.",
+    "visual_symbols": {
+      "Upright Sword & Golden Crown": "Absolute truth, mental clarity, intellectual victory, and cutting through deception.",
+      "Palm & Olive Branches": "Victory (palm) and peace (olive) achieved through clear, decisive truth.",
+      "Floating Mountain Peaks": "Overcoming emotional fog to reach objective, elevated clarity."
+    }
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Duality, reflection, intuition, partnership, polarity.",
+    "why_number": "Twos: Balancing, choices, pairing, or internal hesitation.",
+    "visual_symbols": {
+      "Blindfolded Seated Woman": "Refusing to face hard realities; balancing competing thoughts mentally rather than acting.",
+      "Crossed Swords over Heart": "Defensive posture protecting vulnerability; intellectual stalemate.",
+      "Jagged Rocks & Calm Sea": "Hidden hazards beneath a deceptive surface of quiet inaction."
+    }
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Creation, growth, expression, collaboration, synthesis.",
+    "why_number": "Threes: Creative output, teamwork, expansion, or heartbreak.",
+    "visual_symbols": {
+      "Heart Pierced by Three Swords": "Sharp emotional grief, betrayal, painful realizations, and heartbreak.",
+      "Rain Clouds & Gray Sky": "Necessary emotional storm that washes away illusions to allow genuine healing."
+    }
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Structure, stability, foundation, boundaries, consolidation.",
+    "why_number": "Fours: Milestones, stability, rest, or protective stinginess.",
+    "visual_symbols": {
+      "Knight Statue on Tomb": "Rest, sanctuary, strategic retreat, and mental recovery after hardship.",
+      "Three Swords Wall / One Beneath": "Setting aside active battles (3) while keeping one tool ready for eventual return.",
+      "Stained Glass Window": "Seeking spiritual sanctuary and quiet contemplation to heal the mind."
+    }
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Instability, friction, challenge, adaptation, conflict.",
+    "why_number": "Fives: Sparring, loss, poverty, or cutthroat conflict.",
+    "visual_symbols": {
+      "Smiling Man with Stolen Swords": "Pyrrhic victory—winning an argument or conflict at the cost of relationships.",
+      "Weeping Figures Walking Away": "Defeat, humiliation, betrayal, and cutthroat office or personal politics.",
+      "Jagged Storm Clouds": "Residual tension after an aggressive, win-at-all-costs ego battle."
+    }
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Harmony, alignment, recalibration, resolution, nostalgia.",
+    "why_number": "Sixes: Victory parades, quiet transitions, past gifts, charity.",
+    "visual_symbols": {
+      "Rowboat Ferrying Cloaked Figures": "Quiet transition, leaving turmoil behind, moving toward calmer shores.",
+      "Six Upright Swords in Hull": "Carrying mental baggage and hard-learned lessons forward into the new phase.",
+      "Rippled Foreground / Calm Background": "Moving away from past chaos toward emotional and mental balance."
+    }
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Mastery, testing, tactics, assessment, defense.",
+    "why_number": "Sevens: Holding ground, stealth, options, long-term review.",
+    "visual_symbols": {
+      "Sneaking Figure Holding Five Swords": "Tactical stealth, independence, workarounds, or deceptive behavior.",
+      "Two Left Standing": "Leaving part of the problem behind; incomplete strategy or sneaking away unacknowledged."
+    }
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Power, stamina, repetition, movement, refinement.",
+    "why_number": "Eights: Speeding flight, entrapment, craftsmanship, solitude.",
+    "visual_symbols": {
+      "Bound Woman Surrounded by Swords": "Mental imprisonment, victim mentality, self-imposed limiting beliefs.",
+      "Open Path Behind Her": "The cage is an illusion created by fear; the bindings are loose enough to step free."
+    }
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Culmination, reflection, abundance, boundary near completion.",
+    "why_number": "Nines: Wounded defenses, solitary luxury, emotional satisfaction.",
+    "visual_symbols": {
+      "Figure Head in Hands on Bed": "Insomnia, severe anxiety, guilt, nightmare spiraling, and mental strain.",
+      "Nine Wall Swords hanging overhead": "Heavy mental weight hanging over the subconscious during quiet hours."
+    }
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "archetype": "Air, Intellect, Truth, Conflict",
+    "numerological_essence": "Completion, maximum capacity, transition to a new cycle.",
+    "why_number": "Tens: Overburdened effort, legacy, total closure, family bliss.",
+    "visual_symbols": {
+      "Ten Swords in Fallen Figure": "Absolute rock bottom, finality of a painful cycle, total surrender.",
+      "Golden Horizon Sunrise": "The dark night of the mind is over; new beginnings inevitably follow total closure."
+    }
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "archetype": "Water, Emotion, Intuition, Love",
+    "numerological_essence": "Initiation, unity, pure spark, original intent.",
+    "why_number": "Aces: Raw elemental energy offered directly from the sky.",
+    "visual_symbols": {
+      "Overflowing Streams & Lily Pad Pond": "Overflowing streams into a lily pad pond; divine grace pouring into open emotional vessels."
+    }
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "archetype": "Water, Emotion, Intuition, Love",
+    "numerological_essence": "Duality, reflection, intuition, partnership, polarity.",
+    "why_number": "Twos: Balancing, choices, pairing, or internal hesitation.",
+    "visual_symbols": {
+      "Winged Lion Caduceus": "Winged lion caduceus over two cups; equal heart exchange and spiritual partnership."
+    }
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "archetype": "Water, Emotion, Intuition, Love",
+    "numerological_essence": "Creation, growth, expression, collaboration, synthesis.",
+    "why_number": "Threes: Creative output, teamwork, expansion, or heartbreak.",
+    "visual_symbols": {
+      "Harvest Circle": "Three women dancing in a harvest circle; shared joy, friendship, and sisterhood."
+    }
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "archetype": "Water, Emotion, Intuition, Love",
+    "numerological_essence": "Instability, friction, challenge, adaptation, conflict.",
+    "why_number": "Fives: Sparring, loss, poverty, or cutthroat conflict.",
+    "visual_symbols": {
+      "Spilled & Upright Cups": "Dark cloaked figure looking at three spilled cups; grieving loss while missing two upright cups behind."
+    }
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "archetype": "Water, Emotion, Intuition, Love",
+    "numerological_essence": "Power, stamina, repetition, movement, refinement.",
+    "why_number": "Eights: Speeding flight, entrapment, craftsmanship, solitude.",
+    "visual_symbols": {
+      "Eight Stacked Cups & Mountains": "Walking away from eight stacked cups into dark mountains; abandoning stagnation to seek deeper meaning."
+    }
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "archetype": "Water, Emotion, Intuition, Love",
+    "numerological_essence": "Completion, maximum capacity, transition to a new cycle.",
+    "why_number": "Tens: Overburdened effort, legacy, total closure, family bliss.",
+    "visual_symbols": {
+      "Rainbow Arch & Happy Home": "Rainbow arch filled with ten golden cups over a happy home; complete domestic fulfillment and peace."
+    }
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "archetype": "Earth, Work, Money, Physical Realm",
+    "numerological_essence": "Initiation, unity, pure spark, original intent.",
+    "why_number": "Aces: Raw elemental energy offered directly from the sky.",
+    "visual_symbols": {
+      "Golden Coin & Garden Arch": "Hand holding a golden coin over a lush garden arch; physical opportunity taking root."
+    }
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "archetype": "Earth, Work, Money, Physical Realm",
+    "numerological_essence": "Duality, reflection, intuition, partnership, polarity.",
+    "why_number": "Twos: Balancing, choices, pairing, or internal hesitation.",
+    "visual_symbols": {
+      "Lemniscate Loop & Shifting Waves": "Juggling pentacles inside a lemniscate (infinity) loop; balancing daily demands amid shifting waves."
+    }
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "archetype": "Earth, Work, Money, Physical Realm",
+    "numerological_essence": "Creation, growth, expression, collaboration, synthesis.",
+    "why_number": "Threes: Creative output, teamwork, expansion, or heartbreak.",
+    "visual_symbols": {
+      "Cathedral & Architect Scroll": "Mason consulting architect scroll inside a cathedral; collaborative skill and mastery."
+    }
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "archetype": "Earth, Work, Money, Physical Realm",
+    "numerological_essence": "Instability, friction, challenge, adaptation, conflict.",
+    "why_number": "Fives: Sparring, loss, poverty, or cutthroat conflict.",
+    "visual_symbols": {
+      "Snow & Stained Glass": "Impoverished figures walking through snow past stained glass; physical scarcity and missing available help."
+    }
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "archetype": "Earth, Work, Money, Physical Realm",
+    "numerological_essence": "Power, stamina, repetition, movement, refinement.",
+    "why_number": "Eights: Speeding flight, entrapment, craftsmanship, solitude.",
+    "visual_symbols": {
+      "Craftsman & Wooden Coins": "Craftsman at work carving wooden coins; dedicated practice, daily focus, and detail-oriented skill."
+    }
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "archetype": "Earth, Work, Money, Physical Realm",
+    "numerological_essence": "Completion, maximum capacity, transition to a new cycle.",
+    "why_number": "Tens: Overburdened effort, legacy, total closure, family bliss.",
+    "visual_symbols": {
+      "Tree of Life Pattern & Family": "Ten coins arranged in the Tree of Life pattern with multi-generational family; legacy and enduring wealth."
+    }
+  },
+  {
+    "card_number": "Page",
+    "card_name": "Page (All Suits)",
+    "archetype": "Earth of the Suit (The Seed)",
+    "numerological_essence": "Curious apprentice; receiving news; gentle experimentation; fresh study.",
+    "why_number": "Court Rank 1: Seed curiosity.",
+    "visual_symbols": {
+      "Visual Markers": "Standing youth gazing with intense focus at single symbol; lightweight tunics; nature landscape."
+    }
+  },
+  {
+    "card_number": "Knight",
+    "card_name": "Knight (All Suits)",
+    "archetype": "Fire of the Suit (The Action)",
+    "numerological_essence": "Dynamic questor; applying force and focus; high motivation; potential impulsiveness.",
+    "why_number": "Court Rank 2: Dynamic action.",
+    "visual_symbols": {
+      "Visual Markers": "Mounted rider charging or traveling; armor; active horse stance; expressive cloaks."
+    }
+  },
+  {
+    "card_number": "Queen",
+    "card_name": "Queen (All Suits)",
+    "archetype": "Water of the Suit (Internal Mastery)",
+    "numerological_essence": "Deep intuition, self-compassion, emotional maturity, holding space for others.",
+    "why_number": "Court Rank 3: Internal mastery.",
+    "visual_symbols": {
+      "Visual Markers": "Seated sovereign; ornate carved thrones (sunflowers, butterflies, shells); quiet gaze."
+    }
+  },
+  {
+    "card_number": "King",
+    "card_name": "King (All Suits)",
+    "archetype": "Air of the Suit (External Mastery)",
+    "numerological_essence": "Executive authority, business acumen, diplomatic command, systemic leadership.",
+    "why_number": "Court Rank 4: External mastery.",
+    "visual_symbols": {
+      "Visual Markers": "Elevated sovereign holding scepter/sword; lions, bulls, or floating thrones; wide backdrop."
+    }
+  }
+]

@@ -1,0 +1,713 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "external_influences": "The surrounding ecosystem is fluid, unstructured, and wide open—filled with newcomers, experimental ventures, unpredictable pivots, and people who are either unburdened by rigid rules or flying without a safety net around Card 1 (Current Situation).",
+    "mechanics": "Externally, gatekeepers, peers, or market conditions are unusually receptive to fresh starts and unconventional pitches, yet the room lacks established guardrails, written precedents, or predictable routines—meaning outside actors can flip direction on a whim and amplify Card 2 (Challenge) if you assume someone else is steering the ship. Internally, the surrounding spontaneity either energizes your own sense of freedom or triggers low-grade vertigo when you realize nobody around you is following a traditional script.",
+    "cross_talks": [
+      "Contrast this wide-open outer atmosphere with your operational posture in Card 7 (Advice) so you stay nimble without drifting into carelessness.",
+      "Anchor your own footing via Card 3 (Need to Focus On) and Card 5 (Strengths) so external unpredictability becomes an open runway into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "external_influences": "You are surrounded by sharp operators, persuasive communicators, active dealmakers, and fast-moving tools—an outer environment charged with high-skill execution, networking leverage, and rapid manifestation energy around Card 1.",
+    "mechanics": "Externally, key contacts, platforms, and resources are readily accessible in the room, yet you are also dealing with savvy players who know how to frame narratives, pitch aggressively, and wield influence—creating either a powerful collaborative launchpad or a competitive test against Card 2 (Challenge) depending on how clearly you verify substance behind the presentation. Internally, the high-competence energy around you challenges you to step up your own articulation and claim active agency rather than sitting passively on the sidelines.",
+    "cross_talks": [
+      "Match the room's sharp momentum with intentional, focused execution in Card 7 (Advice) and Card 3 (Need to Focus On).",
+      "Cross-check Card 9 (Hopes and Fears) to separate genuine collaborative allies from smooth talkers as you move toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "external_influences": "The outer environment is quiet on the surface yet thick with unspoken subtext, private deliberations, confidential gatekeeping, and hidden agendas operating behind closed doors around Card 1.",
+    "mechanics": "Externally, people in your orbit are holding their cards close to their chests, withholding full disclosures, or waiting silently to observe how you move before revealing their true position—which can intensify the fog or uncertainty of Card 2 (Challenge) if you try to force premature answers. Internally, the room's quiet discretion mirrors back your own need for intuitive listening, reading body language and timing rather than taking surface pleasantries at face value.",
+    "cross_talks": [
+      "Mirror this environmental stillness with strategic silence and informational boundaries in Card 7 (Advice) while relying on your own perceptual discernment in Card 5 (Strengths).",
+      "Watch Card 6 (Near Future) for the exact moment hidden facts surface cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "external_influences": "The surrounding ecosystem is warm, fertile, generous, and creatively supportive—populated by nurturing allies, receptive audiences, abundant resources, and collaborative environments that actively encourage growth around Card 1.",
+    "mechanics": "Externally, doors open through hospitality, organic word-of-mouth, artistic or financial abundance, and people who genuinely want to see your ventures flourish—softening harsh edges around Card 2 (Challenge) and lowering defensive friction across the room. Internally, being surrounded by steady abundance and encouragement invites your nervous system to relax out of scarcity vigilance and receive support without guilt.",
+    "cross_talks": [
+      "Cultivate these supportive relationships consciously through Card 7 (Advice) while maintaining clear personal priorities in Card 3 (Need to Focus On) so generous warmth ripens into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "external_influences": "You are operating inside a highly structured, rule-bound, hierarchical environment—governed by institutional authority, senior executives, strict compliance standards, or a dominant decision-maker enforcing firm order around Card 1.",
+    "mechanics": "Externally, the people and systems around you respect chain of command, documented accountability, reliability, and clear boundaries—meaning sloppy improvisation or emotional appeals will hit an immediate brick wall and sharpen Card 2 (Challenge), whereas disciplined preparation earns rock-solid backing. Internally, the room's rigid authority either provides comforting predictability or triggers resistance if you chafe against external rules.",
+    "cross_talks": [
+      "Meet institutional standards head-on with structured discipline in Card 7 (Advice) and Card 3 (Need to Focus On) while leveraging your own executive assets in Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "external_influences": "The outer environment is steeped in tradition, formal protocols, credentialed institutions, mentors, peer consensus, and established moral or procedural codes shaping Card 1.",
+    "mechanics": "Externally, gatekeepers, advisors, families, or organizations in your sphere evaluate everything through proven best practices, reputation, and adherence to recognized standards—supporting you solidly when you work within the system while pushing back against radical rule-breaking in Card 2 (Challenge). Internally, outside expectations press you to clarify where you genuinely align with traditional structures versus where you are merely seeking external approval.",
+    "cross_talks": [
+      "Navigate official channels smartly via Card 7 (Advice), check Card 4 (Your Past / Leaving) to release outdated dogma, and build durable institutional respect into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "external_influences": "Your external sphere is intensely relational and values-driven—centered around a pivotal partnership, collaborative union, supportive confidante, or community mirror reflecting the exact choices and loyalties surrounding Card 1.",
+    "mechanics": "Externally, key people in the room are seeking authentic alignment, mutual reciprocity, and clear commitment—meaning lukewarm half-measures or divided loyalties will immediately surface friction in Card 2 (Challenge), while honest, wholehearted partnership unlocks powerful synergy. Internally, outer relationships act as a direct mirror of your own internal values, forcing clarity on who and what you truly stand with.",
+    "cross_talks": [
+      "Engage key counterparts with radical honesty in Card 7 (Advice), confront any fear of relational vulnerability in Card 9 (Hopes and Fears), and trace how unified alignment anchors Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "external_influences": "The surrounding environment is fast-paced, competitive, results-obsessed, and relentlessly forward-moving—filled with ambitious drivers, urgent deadlines, travel, and high-stakes momentum pushing hard around Card 1.",
+    "mechanics": "Externally, nobody in the room is waiting around for slow deliberation; peers, markets, and stakeholders reward decisive speed, grit, and visible execution while running right past hesitation in Card 2 (Challenge). Internally, the intense external velocity either ignites your competitive fire or pressures you to rush before your steering is locked onto the right target.",
+    "cross_talks": [
+      "Channel high-speed focus cleanly through Card 7 (Advice) and Card 3 (Need to Focus On) so outer momentum propels you directly into victory in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "external_influences": "The external atmosphere contains strong personalities, raw emotional intensity, or high-pressure demands that respond best to calm poise, patience, and quiet moral authority rather than loud force around Card 1.",
+    "mechanics": "Externally, people around you—or a volatile institutional dynamic—are either testing your composure or looking to you as the steady, unshakeable presence in the room; reactive aggression will escalate Card 2 (Challenge) immediately, whereas compassionate firmness disarms resistance completely. Internally, the outer environment calls forth your deepest emotional self-regulation and endurance.",
+    "cross_talks": [
+      "Anchor your response in quiet self-mastery via Card 7 (Advice) and draw directly on your proven fortitude in Card 5 (Strengths) all the way into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "external_influences": "The outer environment is quiet, solitary, introspective, or hands-off—characterized by minimal external interference, independent workers, seasoned mentors operating behind the scenes, or social distance around Card 1.",
+    "mechanics": "Externally, crowds, noisy cheerleaders, and constant external feedback have pulled back, leaving you plenty of breathing room to think independently—though anyone looking for loud hand-holding or instant social validation will feel the chill of Card 2 (Challenge). Internally, the quiet outer room creates ideal conditions for deep self-audit, research, and autonomous clarity.",
+    "cross_talks": [
+      "Honor this quiet external space with deliberate reflection in Card 7 (Advice) while keeping your practical target sharp in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "external_influences": "The surrounding ecosystem is in rapid, cyclical motion—shaped by broader market shifts, timing windows, unexpected turnovers, and external variables rotating around Card 1 beyond any single person's micro-control.",
+    "mechanics": "Externally, doors open and close swiftly, key players shift roles, and larger macro trends sweep through the room—creating sudden fortunate breaks if you stay adaptable or unexpected disruptions in Card 2 (Challenge) if you cling rigidly to static plans. Internally, external volatility tests your philosophical poise and readiness to pivot on short notice.",
+    "cross_talks": [
+      "Stay agile and align with incoming timing via Card 7 (Advice) and Card 6 (Near Future) while anchoring your core execution in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "external_influences": "You are operating under sharp, impartial external scrutiny—surrounded by legal frameworks, formal audits, contractual reviews, ethical gatekeepers, and objective accountability measuring every move around Card 1.",
+    "mechanics": "Externally, the room operates strictly by documented facts, fairness, and cause-and-effect; excuses, charm, and emotional spin carry zero weight against Card 2 (Challenge), while clean documentation and principled conduct earn full vindication. Internally, outer accountability keeps your conscience crystal clear and demands absolute integrity.",
+    "cross_talks": [
+      "Meet external scrutiny with documented precision in Card 7 (Advice), compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome), and rely on your ethical footing in Card 5 (Strengths)."
+    ]
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "external_influences": "The external environment is suspended in limbo, bottlenecked by delays, or operating from an unconventional, counter-intuitive logic around Card 1 where standard pushing produces zero forward movement.",
+    "mechanics": "Externally, decision-makers are stalling, timelines are frozen, or people around you hold perspectives completely inverted from mainstream expectations—intensifying impatience in Card 2 (Challenge) until you release attachment to immediate control. Internally, outer delays force a radical shift in perspective that reveals hidden leverage you missed while rushing.",
+    "cross_talks": [
+      "Match outer stillness with strategic surrender in Card 7 (Advice), recalibrate Card 3 (Need to Focus On), and watch how suspended energy unlocks cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "external_influences": "The surrounding environment is undergoing deep structural turnover, downsizing, endings, or irreversible transformation—sweeping away old regimes, expired alliances, and familiar fixtures around Card 1.",
+    "mechanics": "Externally, institutions, relationships, or market conditions around you are actively closing out an old era; clinging to dead structures in the room will amplify friction in Card 2 (Challenge), whereas aligning with the clearing opens immediate space for rebirth. Internally, external endings mirror back the exact attachments you are ready to shed.",
+    "cross_talks": [
+      "Make clean cuts alongside outer transitions via Card 7 (Advice), confirm what stays behind in Card 4 (Your Past / Leaving), and step into fresh ground in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "external_influences": "The external environment is balanced, cooperative, healing, and measured—filled with diplomatic mediators, steady pacing, and complementary forces blending smoothly around Card 1.",
+    "mechanics": "Externally, allies and institutions around you favor sustainable, middle-path solutions over extreme ultimatums—helping cool down friction in Card 2 (Challenge) and restoring steady equilibrium across timelines. Internally, a calm, harmonious outer room soothes nervous-system urgency and supports patient integration.",
+    "cross_talks": [
+      "Pace your execution steadily via Card 7 (Advice) and Card 3 (Need to Focus On) while leveraging natural poise in Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "external_influences": "The surrounding ecosystem carries heavy shadow pressure—marked by toxic power dynamics, manipulative contracts, scarcity fear, addictive hype, or controlling gatekeepers trying to hook into Card 1.",
+    "mechanics": "Externally, people or systems in the room may dangle tempting shortcuts, golden handcuffs, or guilt-based obligations designed to compromise your autonomy and tighten Card 2 (Challenge)—requiring cold-eyed realism to spot loose chains immediately. Internally, outer pressure exposes any hidden fear or validation hunger that could tempt you into a bad bargain.",
+    "cross_talks": [
+      "Protect your sovereignty ruthlessly via Card 7 (Advice), expose hidden hooks in Card 9 (Hopes and Fears), and lock onto clean priorities in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "external_influences": "The outer environment is volatile, disruptive, and undergoing sudden upheaval—marked by abrupt organizational shake-ups, blunt revelations, or collapsing illusions rocking the ground around Card 1.",
+    "mechanics": "Externally, people, plans, or institutions around you are hitting sudden breaking points; anything built on weak foundations is cracking wide open, intensifying Card 2 (Challenge) in the short term while clearing away false structures permanently. Internally, outer disruption forces radical honesty and strips away false security blankets.",
+    "cross_talks": [
+      "Stay grounded in your authentic bedrock assets in Card 5 (Strengths), avoid propping up doomed facades in Card 7 (Advice), and rebuild solidly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "external_influences": "The surrounding environment is hopeful, transparent, healing, and inspiring—populated by genuine well-wishers, visionary collaborators, and refreshing goodwill illuminating Card 1.",
+    "mechanics": "Externally, people around you respond warmly to authenticity, generosity, and clear vision—dissolving cynicism in Card 2 (Challenge) and creating an open, restorative atmosphere where trust rebuilds naturally. Internally, outer goodwill replenishes your spirit and validates your core creative or personal direction.",
+    "cross_talks": [
+      "Show up authentically without defensive masks in Card 7 (Advice), anchor clear vision into daily action via Card 3 (Need to Focus On), and carry renewal straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "external_influences": "The outer environment is foggy, ambiguous, emotionally charged, and full of mixed signals—where rumors, unspoken projections, or incomplete information obscure what is really happening around Card 1.",
+    "mechanics": "Externally, people in your sphere may be acting out of unexamined fear, shifting narratives, or withholding crucial context—magnifying uncertainty and illusion in Card 2 (Challenge) until you verify facts independently. Internally, murky outer visibility tests your ability to trust gut warnings without spiraling into paranoia.",
+    "cross_talks": [
+      "Tread carefully and verify subtext quietly via Card 7 (Advice) and Card 3 (Need to Focus On) while keeping Card 9 (Hopes and Fears) grounded until daylight returns in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "external_influences": "The surrounding ecosystem is bright, transparent, celebratory, and visibly supportive—filled with warm allies, clear communication, public recognition, and positive momentum energizing Card 1.",
+    "mechanics": "Externally, doors stand wide open, intentions are clear in full daylight, and people around you genuinely celebrate clarity, vitality, and shared success—burning away hidden friction in Card 2 (Challenge) effortlessly. Internally, warm external validation boosts confidence and invites joyful, unapologetic visibility.",
+    "cross_talks": [
+      "Step boldly into full visibility via Card 7 (Advice), channel bright energy into Card 3 (Need to Focus On), and ride clear momentum straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "external_influences": "The outer environment is undergoing a decisive reckoning, public evaluation, or collective awakening—where past actions are weighed openly and transformative calls reshape the landscape around Card 1.",
+    "mechanics": "Externally, institutions, peers, or life circumstances are delivering watershed verdicts and calling people to step up to higher accountability—making small-scale excuses impossible in Card 2 (Challenge). Internally, outer reckoning mirrors your own inner call to rise above outdated roles and claim true renewal.",
+    "cross_talks": [
+      "Answer your higher standard decisively in Card 7 (Advice), confirm what is permanently closed in Card 4 (Your Past / Leaving), and step into rebirth in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "external_influences": "The surrounding ecosystem is expansive, accomplished, globally connected, and integrative—bringing seasoned allies, completed milestones, and broader horizons around Card 1.",
+    "mechanics": "Externally, people and institutions in your sphere recognize full-cycle competence and open doors to wider markets, travel, or next-level leadership—resolving local friction in Card 2 (Challenge) through comprehensive mastery. Internally, an expansive, accomplished outer environment affirms your readiness to cross into a larger chapter.",
+    "cross_talks": [
+      "Wrap up open loops cleanly via Card 7 (Advice), leverage whole-cycle integration from Card 5 (Strengths) across Card 3 (Need to Focus On), and seal lasting fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "external_influences": "The surrounding ecosystem is electric, freshly energized, and primed for ignition—filled with new launches, bold entrepreneurs, spontaneous opportunities, and people eager to back original ideas around Card 1 (Current Situation).",
+    "mechanics": "Externally, gatekeepers, peers, and market conditions are wide open to fresh sparks and untested concepts rather than demanding lengthy bureaucratic histories—creating an immediate runway that can dissolve Card 2 (Challenge) if you move while the air is charged, though enthusiasm around you can flare up and burn out quickly if left unanchored. Internally, the room's raw creative voltage wakes up your own courage and appetite for bold initiation.",
+    "cross_talks": [
+      "Match the room's fresh spark by striking immediately via Card 7 (Advice) while channeling that fire into concrete structure in Card 3 (Need to Focus On).",
+      "Track how this early environmental ignition scales into lasting achievement by Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "external_influences": "The outer environment is forward-looking, expansion-minded, and focused on macro strategy—populated by planners, international or multi-market operators, and decision-makers weighing long-range territory beyond local boundaries around Card 1.",
+    "mechanics": "Externally, allies and institutions around you are mapping future phases, scouting wider horizons, and expecting big-picture vision rather than short-term tinkering—which either elevates your own ambition or exposes small-scale hesitation in Card 2 (Challenge) if you stay glued to familiar ground. Internally, watching others plan bold expansion presses you to decide whether you are staying safely on the balcony or stepping out into larger territory.",
+    "cross_talks": [
+      "Step into macro strategic command via Card 7 (Advice), verify which local perimeter has expired in Card 4 (Your Past / Leaving), and confront any fear of leaving familiar safety in Card 9 (Hopes and Fears) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "external_influences": "You are surrounded by active growth, expanding pipelines, long-range trade, and outward-scaling enterprises—an outer ecosystem where ships are actively moving across the horizon and collaborators are already building ahead of the curve around Card 1.",
+    "mechanics": "Externally, distant contacts, emerging markets, and forward-thinking partners are opening doors beyond your immediate circle, rewarding proactive preparation while testing whether your infrastructure can handle incoming volume without bottlenecking Card 2 (Challenge). Internally, an expanding outer landscape builds confident anticipation while asking you to trust groundwork already in motion.",
+    "cross_talks": [
+      "Prepare your bandwidth via Card 3 (Need to Focus On) and adopt an enterprise-scaling posture in Card 7 (Advice) so outer expansion lands cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "external_influences": "The surrounding ecosystem is warm, celebratory, cohesive, and anchored in shared milestones—filled with supportive community members, welcoming hosts, stable teams, and people celebrating tangible wins around Card 1.",
+    "mechanics": "Externally, friends, colleagues, or family members in your orbit are rallying around shared values, opening doors through genuine camaraderie, and reinforcing structural stability—dissolving isolation and cooling down friction in Card 2 (Challenge). Internally, a supportive, celebratory outer room invites your nervous system to relax, register real progress, and receive community backing without guilt.",
+    "cross_talks": [
+      "Lean into loyal allies highlighted in Card 5 (Strengths) and honor shared milestones via Card 7 (Advice) before climbing toward your next priority in Card 3 (Need to Focus On) and Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "external_influences": "The outer environment is noisy, hyper-competitive, fragmented, and full of sparring egos—marked by crowded arenas, conflicting agendas, lively debates, and people talking over each other around Card 1.",
+    "mechanics": "Externally, peers, rivals, or team members in the room are competing fiercely for airtime, territory, or leadership, which can scatter focus and inflame Card 2 (Challenge) if you let yourself get dragged into petty, unorganized brawls—yet the same friction exposes weak assumptions and sharpens your competitive edge when navigated cleanly. Internally, external static tests your ability to hold clear convictions without losing your temper.",
+    "cross_talks": [
+      "Engage constructively without ego reactivity in Card 7 (Advice), keep your aim locked onto Card 3 (Need to Focus On), and use your core strategic leverage from Card 5 (Strengths) to rise above the noise by Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "external_influences": "The surrounding ecosystem is upbeat, validating, and momentum-driven—filled with supportive audiences, public recognition, winning teams, and stakeholders eager to rally behind visible competence around Card 1.",
+    "mechanics": "Externally, doors open easily through reputation, word-of-mouth acclaim, and demonstrated track records; people in your sphere want a confident leader to back, dissolving self-doubt and overriding Card 2 (Challenge)—provided you stay grounded rather than coasting on applause. Internally, warm external recognition reinforces self-belief and invites you to stand tall in public visibility.",
+    "cross_talks": [
+      "Own your leadership openly via Card 7 (Advice) while keeping daily execution anchored in Card 3 (Need to Focus On) so public momentum matures into lasting success in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "external_influences": "The outer environment is challenging, territorial, and pressure-heavy—populated by persistent competitors, skeptical critics, or encroaching demands pushing uphill against your position around Card 1.",
+    "mechanics": "Externally, people or market forces around you are testing your boundaries, questioning your authority, or trying to claim space you already earned—intensifying friction in Card 2 (Challenge) if you hesitate, yet confirming that you hold the elevated high ground that others envy. Internally, outer pushback calls forth fierce conviction, backbone, and decisive boundary enforcement.",
+    "cross_talks": [
+      "Plant your feet firmly on high ground in Card 7 (Advice), draw on your core resilience in Card 5 (Strengths), and keep focused on Card 3 (Need to Focus On) to secure lasting dominance in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "external_influences": "The surrounding ecosystem is moving at breakneck speed—charged with rapid-fire communications, urgent travel, sudden green lights, and fast-moving stakeholders executing simultaneously around Card 1.",
+    "mechanics": "Externally, bottlenecks have cleared across the room, messages and approvals are flying rapidly, and people around you expect immediate turnaround—outrunning old delays in Card 2 (Challenge) while penalizing slow, indecisive hesitation. Internally, high outer velocity accelerates your reflexes and demands crisp, focused prioritization so you catch the wave cleanly.",
+    "cross_talks": [
+      "Match the room's speed with decisive execution in Card 7 (Advice) aimed directly at Card 3 (Need to Focus On) so rapid movement lands cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "external_influences": "The outer environment is battle-weary, guarded, and intense—marked by late-stage pressure, cautious stakeholders, heavy endurance demands, and lingering friction testing everyone's stamina around Card 1.",
+    "mechanics": "Externally, people in your sphere are protective of their turf, fatigued from ongoing hurdles, or applying one final round of scrutiny—requiring steady vigilance so Card 2 (Challenge) doesn't breach your perimeter right before the finish line. Internally, a guarded outer atmosphere tests your ability to stay resilient without slipping into cynical paranoia.",
+    "cross_talks": [
+      "Pace your remaining stamina wisely via Card 7 (Advice), lean on proven staying power in Card 5 (Strengths), and release completed battles in Card 4 (Your Past / Leaving) as you cross into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "external_influences": "The surrounding environment is overloaded, demanding, and heavily burdened—filled with overworked colleagues, piling deadlines, structural bottlenecks, and people trying to offload extra responsibilities onto your shoulders around Card 1.",
+    "mechanics": "Externally, the room is running at unsustainable capacity; without clear boundaries, external expectations and systemic inefficiencies will pile straight onto your back and crush momentum in Card 2 (Challenge). Internally, outer pressure exposes any martyr reflex or difficulty saying no when everyone around you is scrambling.",
+    "cross_talks": [
+      "Practice ruthless triage and delegation in Card 7 (Advice), drop non-essential obligations noted in Card 4 (Your Past / Leaving), and protect bandwidth for Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "external_influences": "The outer environment is lively, curious, experimental, and buzzing with fresh ideas—populated by enthusiastic newcomers, creative messengers, scouts, and people eager to test novel angles around Card 1.",
+    "mechanics": "Externally, peers and contacts bring exciting leads, playful brainstorming, and unjaded energy into the room—breaking through heavy stagnation in Card 2 (Challenge), though follow-through around you may be scattered or inexperienced. Internally, fresh external curiosity sparks your own creative agility and willingness to prototype.",
+    "cross_talks": [
+      "Embrace playful exploration in Card 7 (Advice) while providing the steady grounding structure in Card 3 (Need to Focus On) that turns early sparks into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "external_influences": "The surrounding ecosystem is bold, fast, passionate, and high-risk—driven by charismatic mavericks, aggressive movers, urgent travel, and intense bursts of action sweeping through Card 1.",
+    "mechanics": "Externally, people or market forces around you are charging ahead with fierce confidence and urgency—smashing through red tape in Card 2 (Challenge) while creating sudden pivots or impulsive heat if left unchecked. Internally, high-octane external energy ignites your daring side while testing your steering discipline.",
+    "cross_talks": [
+      "Channel bold action cleanly via Card 7 (Advice) and Card 3 (Need to Focus On) while leaning on core stability in Card 5 (Strengths) so fast momentum lands safely in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "external_influences": "The outer environment is vibrant, warm, charismatic, and fiercely independent—shaped by a confident, magnetic leader (or an audience deeply responsive to authentic confidence and creative radiance) around Card 1.",
+    "mechanics": "Externally, people in your sphere respect self-assured presence, warmth paired with firm boundaries, and bold creativity—dissolving petty insecurity in Card 2 (Challenge) and rewarding unapologetic authenticity. Internally, a radiant, self-possessed outer room mirrors back your own sovereign power and invites you to stand tall without shrinking.",
+    "cross_talks": [
+      "Lead with sovereign warmth and clear boundaries via Card 7 (Advice), align with your natural strengths in Card 5 (Strengths), and carry magnetic leadership into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "external_influences": "You are operating in an executive, visionary, high-impact arena—shaped by bold leaders, enterprise builders, influential decision-makers, and ambitious initiatives driving Card 1.",
+    "mechanics": "Externally, stakeholders and gatekeepers think big, move decisively, and expect clear strategic ownership rather than timid excuses—challenging you to step up to peer-level authority so Card 2 (Challenge) doesn't sideline you. Internally, powerful visionary energy around you calls forth your highest leadership command and big-picture courage.",
+    "cross_talks": [
+      "Step boldly to the helm via Card 7 (Advice), anchor vision in daily execution through Card 3 (Need to Focus On), and cement lasting authority in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "external_influences": "The surrounding ecosystem is razor-sharp, candid, unsentimental, and stripped of polite fluff—populated by direct communicators, blunt decision-makers, objective facts, and sudden revelations cutting straight through Card 1 (Current Situation).",
+    "mechanics": "Externally, nobody in the room is tolerating vague excuses, circular storytelling, or emotional stalling; gatekeepers, peers, or market conditions are demanding binary clarity, documented truth, and decisive answers—which slices cleanly through the confusion of Card 2 (Challenge) if you stand on solid facts, yet immediately exposes weak assumptions if you bluff. Internally, the room's uncompromising intellectual voltage snaps your mind awake, challenging you to match external candor with clear, unclouded articulation.",
+    "cross_talks": [
+      "Meet this sharp external climate with surgical, concise truth-telling in Card 7 (Advice) while keeping your daily execution anchored in Card 3 (Need to Focus On).",
+      "Cross-check Card 9 (Hopes and Fears) to dismantle anxiety over blunt feedback, and trace how clear external breakthroughs open the road to Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "external_influences": "The outer environment is locked in a tense, guarded stalemate—marked by crossed arms, withheld information, divided camps, non-committal gatekeepers, and a delicate truce suspending movement around Card 1.",
+    "mechanics": "Externally, key people or institutions in your sphere are refusing to show their hand, delaying final verdicts, or presenting two mutually exclusive demands—which intensifies uncertainty and stagnation in Card 2 (Challenge) if you try to force a premature breakthrough before missing facts surface. Internally, an emotionally guarded, deadlocked room tests your patience and tempts you either to guess blindly or mirror their defensive shutdown.",
+    "cross_talks": [
+      "Hold composed, non-reactive boundaries in Card 7 (Advice) while using Card 3 (Need to Focus On) to verify missing intelligence quietly.",
+      "Check Card 9 (Hopes and Fears) to ensure outer silence doesn't trigger anxious projection before clarity arrives in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "external_influences": "The surrounding ecosystem is emotionally raw, fractured, or stinging from sharp truths—characterized by painful disclosures, public criticism, relational fallout, rejected proposals, or lingering heartbreak permeating Card 1.",
+    "mechanics": "Externally, people in your orbit may be nursing fresh wounds, speaking harshly out of disillusionment, or delivering unwelcome news that pierces comfortable expectations—bringing the exact root of Card 2 (Challenge) into painful daylight so illusions can no longer survive. Internally, a sharp or sorrowful outer environment tests your capacity to absorb hard reality with dignity rather than numbing out or spiraling into bitterness.",
+    "cross_talks": [
+      "Confront painful facts honestly without closing off your heart in Card 7 (Advice), lean on your battle-tested resilience in Card 5 (Strengths), and confirm what closes permanently in Card 4 (Your Past / Leaving) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "external_influences": "The outer environment is quiet, paused, withdrawn, or in active recuperation—marked by delayed responses, quiet offices, social retreat, stalled negotiations, and people stepping back from noisy engagement around Card 1.",
+    "mechanics": "Externally, allies, clients, or institutions around you are conserving bandwidth, resting after heavy friction, or taking a deliberate timeout—which can feel like frustrating silence in Card 2 (Challenge) if you expect immediate action, yet provides a protected buffer free from active attacks. Internally, a quiet, low-stimulation room invites your nervous system to decompress, process lessons, and recalibrate without external pressure.",
+    "cross_talks": [
+      "Honor this external pause with strategic rest and mental consolidation in Card 7 (Advice), digesting lessons from Card 4 (Your Past / Leaving) so you re-enter Card 3 (Need to Focus On) refreshed for Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "external_influences": "You are operating in a cutthroat, zero-sum, politically hostile environment—surrounded by bad-faith competitors, score-keeping peers, manipulative rhetoricians, or sore losers willing to burn goodwill just to claim a hollow win around Card 1.",
+    "mechanics": "Externally, people in the room are playing dirty, twisting words, shifting goalposts, or baiting you into exhausting ego battles that inflame Card 2 (Challenge) and leave everyone depleted regardless of who \"wins\" the argument. Internally, a toxic or combative outer room tests your emotional discipline and tempts your pride to fight on rigged terms.",
+    "cross_talks": [
+      "Disengage tactically from bad-faith brawls via Card 7 (Advice), guard your core leverage using Card 5 (Strengths), and keep your energy locked strictly onto constructive building in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "external_influences": "The surrounding ecosystem is in steady, solemn transition—marked by departing colleagues, restructuring organizations, people moving on from past turbulence, and a collective shift away from chaos toward calmer, pragmatic ground around Card 1.",
+    "mechanics": "Externally, the room has moved past dramatic fireworks into quiet relocation, role turnover, or sober recovery; outside actors are focused on practical forward passage rather than rehashing old fights—helping carry you out of Card 2 (Challenge) if you pack lightly and move with the current. Internally, an orderly, forward-facing environment supports emotional detachment and steady healing.",
+    "cross_talks": [
+      "Keep your gaze fixed forward rather than looking back at Card 4 (Your Past / Leaving), steer calmly via Card 7 (Advice), and track your arrival onto stable footing in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "external_influences": "The outer environment is covert, opaque, and rife with hidden agendas—populated by guarded operators, selective truth-tellers, sneaky competitors, or behind-the-scenes maneuvering around Card 1 where surface smiles do not match private motives.",
+    "mechanics": "Externally, someone in your sphere may be withholding critical details, cutting corners quietly, taking undue credit, or testing your perimeter for loopholes—sharpening Card 2 (Challenge) if you operate with naive over-transparency instead of verifying every claim in writing. Internally, an untrustworthy or cagey room awakens your street-smart radar and demands strict informational security.",
+    "cross_talks": [
+      "Keep your plans close to your chest and audit fine print thoroughly in Card 7 (Advice), anchor verification in Card 3 (Need to Focus On), and rely on your analytical radar in Card 5 (Strengths) to outmaneuver traps into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "external_influences": "The surrounding ecosystem is paralyzed by fear, bureaucratic red tape, victim narratives, rigid groupthink, or anxious people projecting their own helplessness onto Card 1.",
+    "mechanics": "Externally, peers, institutions, or advisors around you are fixated on limitations, citing rules why things \"can't be done,\" or spreading panic—reinforcing Card 2 (Challenge) if you absorb their mental blindfold rather than testing the locks yourself. Internally, being surrounded by anxious, boxed-in thinkers tests your intellectual independence and courage to step outside consensus fear.",
+    "cross_talks": [
+      "Reject contagious helplessness and reality-test every perceived barrier via Card 7 (Advice), confront the specific dread sitting in Card 9 (Hopes and Fears), and use your real-world tools in Card 5 (Strengths) to walk free into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "external_influences": "The outer environment is high-stress, anxiety-ridden, and heavy with dread—filled with panicked stakeholders, urgent midnight alarms, harsh self-criticism, or crisis rumors swirling around Card 1.",
+    "mechanics": "Externally, people in your orbit are catastrophizing worst-case scenarios, losing sleep over deadlines, or projecting intense pressure onto the room—magnifying Card 2 (Challenge) through collective nervous-system contagion unless you separate verified facts from panic. Internally, a fearful outer atmosphere threatens to hook into your own private worries and trigger rumination.",
+    "cross_talks": [
+      "Ground yourself in verifiable daylight facts via Card 7 (Advice), compare Card 9 (Hopes and Fears) against the far calmer reality shown in Card 10 (Potential Outcome), and anchor daily steps in Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "external_influences": "The surrounding ecosystem has hit an undeniable breaking point or total collapse—marked by exhausted regimes, canceled initiatives, public reckonings, or abrupt endings clearing the floor around Card 1.",
+    "mechanics": "Externally, an organization, alliance, or market structure around you is finishing its final collapse; while dramatic and heavy in the moment, the worst has already landed—stripping Card 2 (Challenge) of lingering suspense and leaving a completely cleared board for fresh rebuilding. Internally, witnessing external finality tests your willingness to let dead structures go without clinging to rubble.",
+    "cross_talks": [
+      "Accept complete closure cleanly via Card 7 (Advice), confirm what stays permanently buried in Card 4 (Your Past / Leaving), and orient straight toward clean dawn renewal in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "external_influences": "The outer environment is alert, inquisitive, chatty, and scrutinizing—buzzing with fact-checkers, curious observers, sharp questions, rapid feedback, and close monitoring around Card 1.",
+    "mechanics": "Externally, people in the room are paying close attention to details, asking probing questions, verifying credentials, or circulating fresh news rapidly—exposing any sloppy preparation in Card 2 (Challenge) while rewarding agile, well-researched communication. Internally, an observant, fast-talking environment keeps your mind sharp, vigilant, and ready to back up every claim with evidence.",
+    "cross_talks": [
+      "Match external scrutiny with thorough fact-checking and concise answers in Card 7 (Advice), channel gathered intelligence into Card 3 (Need to Focus On), and leverage analytical agility from Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "external_influences": "The surrounding ecosystem is intense, fast-moving, blunt, and combative—driven by impatient debaters, urgent deadlines, rapid announcements, and people charging straight ahead without looking sideways around Card 1.",
+    "mechanics": "Externally, gatekeepers or competitors are pushing decisions at breakneck speed, speaking bluntly without diplomatic cushioning, and cutting straight through red tape—accelerating Card 2 (Challenge) if you hesitate, while rewarding crisp, decisive logic. Internally, a fast, hard-charging room challenges you to stay cool-headed, articulate your position swiftly, and avoid getting bowled over.",
+    "cross_talks": [
+      "Respond with clear, well-aimed precision via Card 7 (Advice) and Card 3 (Need to Focus On) while anchoring poise in Card 5 (Strengths) so fast breakthroughs land cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "external_influences": "The outer environment is discerning, unsentimental, boundary-conscious, and strictly merit-based—shaped by a sharp, independent decision-maker (or an institutional culture) that values integrity, directness, and competence over flattery around Card 1.",
+    "mechanics": "Externally, key figures in the room see straight through manipulation, excuses, or emotional appeals—enforcing clear boundaries that shut down nonsense in Card 2 (Challenge) while respecting calm, honest, self-possessed professionalism. Internally, a clear-eyed, principled outer presence mirrors your own standard of self-respect and demands unvarnished authenticity.",
+    "cross_talks": [
+      "Stand firmly in sovereign self-respect and direct communication via Card 7 (Advice), draw on your analytical discernment in Card 5 (Strengths), and maintain clean standards across Card 3 (Need to Focus On) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "external_influences": "You are operating inside a formal, analytical, rule-governed arena—dominated by legal/compliance authorities, senior executives, objective evaluators, and institutional standards enforcing strict logic and accountability over Card 1.",
+    "mechanics": "Externally, the powers governing the room rely on contracts, precedent, impartial metrics, and ethical rigor—meaning emotional arguments fail completely against Card 2 (Challenge), whereas clean documentation and reasoned strategy command full institutional backing. Internally, high-level analytical authority around you elevates your own strategic discipline and ethical clarity.",
+    "cross_talks": [
+      "Align your posture with documented rigor and impartial logic via Card 7 (Advice), leverage existing structural strengths in Card 5 (Strengths), and build lasting order into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "external_influences": "The surrounding ecosystem is emotionally open, welcoming, heart-led, and charged with fresh relational or creative goodwill—populated by warm allies, receptive audiences, sincere peacemakers, and genuine emotional generosity flowing toward Card 1 (Current Situation).",
+    "mechanics": "Externally, people in your orbit are dropping defensive armor, extending heartfelt invitations, or offering unguarded support—creating an atmosphere of grace and renewal that softens hardened tension in Card 2 (Challenge) and makes authentic connection effortless if you remain receptive. Internally, being met with genuine warmth and emotional safety invites your own nervous system to lower hyper-vigilant walls and receive support without bracing for disappointment.",
+    "cross_talks": [
+      "Mirror the room's sincerity with open, unjaded receptivity via Card 7 (Advice) while anchoring new relational or creative openings into concrete structure through Card 3 (Need to Focus On).",
+      "Cross-check Card 9 (Hopes and Fears) to release lingering fear of vulnerability, and trace how outer goodwill matures into lasting fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "external_influences": "Your external sphere is centered around mutual partnership, balanced reciprocity, close one-on-one alignment, and cooperative harmony—shaped by a key partner, collaborator, client, or confidante meeting you squarely on equal footing around Card 1.",
+    "mechanics": "Externally, the dynamic in the room favors fair exchange, active listening, and shared commitment rather than power struggles or unilateral heavy lifting—dissolving isolation and resolving friction in Card 2 (Challenge) through genuine mutual respect. Internally, interacting with an equal, trustworthy counterpart stabilizes your emotional footing and reinforces healthy relational boundaries.",
+    "cross_talks": [
+      "Prioritize eye-to-eye reciprocity and clear agreements in Card 7 (Advice) while leveraging existing relational strengths in Card 5 (Strengths).",
+      "Watch how balanced partnership anchors durable harmony and shared success in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "external_influences": "The surrounding ecosystem is celebratory, uplifting, social, and deeply supportive—filled with loyal friends, collaborative peers, creative tribe members, and warm community camaraderie rallying around Card 1.",
+    "mechanics": "Externally, invitations, group milestones, supportive networks, and shared laughter surround you—creating an emotional buffer that eases solitary stress and neutralizes the heaviness of Card 2 (Challenge) through collective encouragement, though lively social momentum requires keeping your eye on priorities. Internally, genuine community belonging replenishes emotional stamina and reminds you that you do not have to carry everything alone.",
+    "cross_talks": [
+      "Lean into trusted community warmth via Card 7 (Advice) while keeping daily execution focused in Card 3 (Need to Focus On) so social synergy reinforces real progress toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "external_influences": "The outer environment is lukewarm, distracted, emotionally withdrawn, or locked in passive apathy—characterized by unenthusiastic peers, lukewarm responses, people taking existing blessings for granted, or subtle dissatisfaction around Card 1.",
+    "mechanics": "Externally, people in your sphere may seem indifferent, self-absorbed, or blind to real value right in front of them—which can feel discouraging or stagnant in Card 2 (Challenge) if you wait for external cheerleaders to validate your next move, even while an unassuming opportunity sits quietly within reach. Internally, a flat, uninspired room tests your inner clarity and challenges you not to mirror back passive sulking.",
+    "cross_talks": [
+      "Lift your gaze above external apathy and audit overlooked openings consciously in Card 7 (Advice), leave stale disappointments behind in Card 4 (Your Past / Leaving), and align focus via Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "external_influences": "The surrounding ecosystem carries heavy emotional residue—marked by disappointed stakeholders, grieving allies, lingering regret over past setbacks, or people fixated on what went wrong around Card 1.",
+    "mechanics": "Externally, individuals or groups in the room are nursing old losses, dwelling on spilled milk, or projecting pessimism—threatening to pull you backward into Card 2 (Challenge) if you absorb their grief rather than noticing the intact allies and resources still standing right behind you. Internally, a sorrowful or regret-heavy room tests your emotional boundaries and discernment between healthy empathy and absorbing someone else's despair.",
+    "cross_talks": [
+      "Honor real feelings without getting stuck in backward regret via Card 7 (Advice), confirm what stays permanently behind in Card 4 (Your Past / Leaving), and lean directly on your intact assets in Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "external_influences": "The outer environment is warm, nostalgic, familiar, and protective—populated by old friends, past collaborators, family ties, comforting traditions, or people approaching Card 1 with disarming simplicity and fond memory.",
+    "mechanics": "Externally, roots and past goodwill resurface in the room; allies from earlier chapters bring sincere kindness and emotional safety that soften harsh friction in Card 2 (Challenge)—though nostalgic dynamics require checking that everyone is engaging as mature adults rather than slipping into outdated roles. Internally, a familiar, affectionate outer atmosphere awakens inner-child warmth and reminds you of your core values.",
+    "cross_talks": [
+      "Lead with sincere warmth while maintaining present-day boundaries via Card 7 (Advice), check Card 4 (Your Past / Leaving) to ensure healthy growth, and carry authentic goodwill into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "external_influences": "The surrounding ecosystem is dazzling, chaotic, seductive, and clouded by illusions—filled with wishful thinkers, vague promises, glittering distractions, mixed emotional signals, and competing agendas swirling around Card 1.",
+    "mechanics": "Externally, people or market pitches in the room are offering glamorous fantasies without solid backing, shifting expectations mid-stream, or projecting ungrounded hopes—amplifying confusion and scatter in Card 2 (Challenge) if you take surface charm at face value. Internally, an intoxicating, ambiguous outer atmosphere tests your sober discernment and temptation to chase shiny mirages.",
+    "cross_talks": [
+      "Strip away illusions ruthlessly in Card 7 (Advice), expose hidden fears of commitment in Card 9 (Hopes and Fears), and apply the concrete filter of Card 3 (Need to Focus On) to build real substance in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "external_influences": "The outer environment is quietly emptying out or emotionally detaching—marked by people walking away from stagnant arrangements, fading enthusiasm in old circles, or a collective sense that an era around Card 1 has run its emotional course.",
+    "mechanics": "Externally, allies, audiences, or institutions around you are moving on toward deeper meaning rather than forcing lifeless routines—which can feel bittersweet or isolating in Card 2 (Challenge) if you cling to expired dynamics, yet clears dead air so authentic alignment can emerge. Internally, watching others detach cleanly validates your own inner knowing when something no longer nourishes your spirit.",
+    "cross_talks": [
+      "Align with purposeful detachment rather than clinging via Card 7 (Advice), confirm what is officially complete in Card 4 (Your Past / Leaving), and climb toward deeper fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "external_influences": "The surrounding ecosystem is abundant, satisfied, celebratory, and self-assured—populated by generous hosts, fulfilled peers, appreciative audiences, and people enjoying tangible comfort and success around Card 1.",
+    "mechanics": "Externally, doors open through goodwill, hospitality, and shared pride in earned wins; people in your sphere are content and receptive—dissolving scarcity tension in Card 2 (Challenge) and reinforcing positive momentum, provided complacency doesn't replace follow-through. Internally, a joyful, abundant outer room affirms your own self-worth and invites relaxed gratitude.",
+    "cross_talks": [
+      "Anchor in grounded gratitude and self-sufficiency via Card 7 (Advice) while keeping daily focus sharp in Card 3 (Need to Focus On) so present contentment compounds into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "external_influences": "The outer environment is harmonious, deeply supportive, cohesive, and anchored in shared joy—shaped by loving family, aligned community, loyal partners, and peaceful collective synergy surrounding Card 1.",
+    "mechanics": "Externally, emotional safety, mutual trust, and genuine care permeate the room; allies and loved ones stand solidly behind you—overriding external friction in Card 2 (Challenge) with enduring relational stability. Internally, being held within a peaceful, aligned ecosystem quiets deep survival vigilance and supports wholehearted presence.",
+    "cross_talks": [
+      "Nurture your core bonds consciously via Card 7 (Advice), leverage your supportive network in Card 5 (Strengths), and carry lasting harmony straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "external_influences": "The surrounding ecosystem is gentle, sensitive, imaginative, and open-hearted—featuring sincere newcomers, creative messengers, thoughtful well-wishers, or emotionally vulnerable people offering olive branches around Card 1.",
+    "mechanics": "Externally, someone in your sphere brings heartfelt curiosity, an apology, artistic inspiration, or tender goodwill into the room—melting rigid defensiveness in Card 2 (Challenge) through disarming sincerity, though outside support may be idealistic rather than battle-hardened. Internally, a gentle, imaginative room softens hard armor and heightens your own intuitive sensitivity.",
+    "cross_talks": [
+      "Receive subtle intuitive signals and sincere gestures openly in Card 7 (Advice) while providing steady practical structure in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "external_influences": "The outer environment is romantic, idealistic, expressive, and emotionally persuasive—driven by passionate advocates, charismatic creatives, devoted partners, or sweeping invitations entering Card 1.",
+    "mechanics": "Externally, people around you are leading with heart, charm, and artistic or relational vision—cutting straight through dry cynicism in Card 2 (Challenge) and energizing shared dreams, while requiring discernment to ensure follow-through matches poetic promises. Internally, an expressive, passionate outer atmosphere awakens your creative devotion and emotional courage.",
+    "cross_talks": [
+      "Engage with authentic passion while verifying practical substance in Card 7 (Advice), anchor execution via Card 3 (Need to Focus On), and carry inspired momentum into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "external_influences": "The surrounding ecosystem is empathetic, intuitive, nurturing, and emotionally perceptive—shaped by a wise, compassionate confidante (or a supportive culture) holding calm space around Card 1.",
+    "mechanics": "Externally, key figures in the room read unspoken feelings accurately, offer steady emotional sanctuary, and respond deeply to authenticity—soothing volatility in Card 2 (Challenge) without harsh judgment, provided healthy energetic boundaries stay intact. Internally, an intuitive, emotionally intelligent outer presence validates your own gut radar and encourages gentle self-compassion.",
+    "cross_talks": [
+      "Trust your psychic discernment while protecting your energetic boundaries via Card 7 (Advice), draw on intuitive strengths in Card 5 (Strengths), and carry calm clarity into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "external_influences": "You are operating in an emotionally mature, diplomatic, steady, and supportive arena—guided by a calm, experienced mentor, fair mediator, or emotionally grounded leader stabilizing Card 1.",
+    "mechanics": "Externally, key authorities or allies in the room navigate high-stakes pressure without panic, de-escalating conflict through wise diplomacy and balanced empathy—neutralizing emotional storms in Card 2 (Challenge) and creating safe, steady leadership. Internally, calm, seasoned emotional authority around you anchors your own poise and reinforces balanced heart-mind judgment.",
+    "cross_talks": [
+      "Govern dynamics with diplomatic equilibrium via Card 7 (Advice), align strategic execution with Card 3 (Need to Focus On) and Card 5 (Strengths), and guide the spread cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "external_influences": "The surrounding ecosystem is fertile, practical, resource-rich, and primed for tangible investment—filled with funded initiatives, concrete job or contract openings, physical resources, and stakeholders ready to put real capital or backing behind viable ventures around Card 1 (Current Situation).",
+    "mechanics": "Externally, gatekeepers, clients, and market conditions in your orbit are operating on concrete, bottom-line realism rather than empty hype—offering genuine material seed money, physical tools, or solid entry points that dissolve the scarcity or theoretical hesitation of Card 2 (Challenge) as soon as you present a verifiable plan. Internally, a grounded, resource-ready environment steadies your nervous system and affirms that practical action yields immediate physical traction.",
+    "cross_talks": [
+      "Seize concrete openings immediately via Card 7 (Advice) while directing daily discipline in Card 3 (Need to Focus On) straight into cultivating the seed.",
+      "Track how outer material backing compounds into lasting wealth and security by Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "external_influences": "The outer environment is fast-shifting, multi-tracked, and resource-juggling—marked by fluctuating budgets, changing schedules, dual projects, busy operators managing multiple priorities simultaneously, and fluid market conditions around Card 1.",
+    "mechanics": "Externally, peers, clients, or organizations in your sphere are reallocating funds on the fly, adjusting timelines, and balancing competing operational demands—which can trigger scheduling collisions or cash-flow whiplash in Card 2 (Challenge) if you expect rigid predictability, yet rewards nimble adaptability. Internally, a constantly shifting outer landscape tests your equilibrium and challenges you to stay light-footed without losing focus.",
+    "cross_talks": [
+      "Practice agile prioritization and real-time budget/time management in Card 7 (Advice) while anchoring your core deliverable in Card 3 (Need to Focus On) so fluid movement matures into stability in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "external_influences": "You are surrounded by skilled craftspeople, collaborative specialists, structured teams, and merit-focused professionals—an outer ecosystem that deeply respects technical competence, clear blueprints, and cooperative execution around Card 1.",
+    "mechanics": "Externally, colleagues, contractors, mentors, or clients in the room are eager to co-build, exchange constructive feedback, and align complementary skills—cutting straight through operational bottlenecks and isolation in Card 2 (Challenge) whenever you show up prepared and open to teamwork. Internally, a competent, collaborative room elevates your standards and validates your specialized craft.",
+    "cross_talks": [
+      "Step out of solo isolation and build collaboratively via Card 7 (Advice), leveraging existing network or credential assets in Card 5 (Strengths) toward lasting structural authority in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "external_influences": "The surrounding ecosystem is fiscally conservative, tightly guarded, risk-averse, and protective of turf—populated by budget-freezing institutions, possessive gatekeepers, tight-fisted negotiators, or people holding tightly onto cash and control around Card 1.",
+    "mechanics": "Externally, money, information, and concessions are moving slowly in the room; outside actors are prioritizing capital preservation and strict boundary enforcement—intensifying Card 2 (Challenge) if you expect easy handouts or rapid expansion, yet offering rock-solid stability once you earn trust. Internally, a guarded, scarcity-conscious outer climate tests your patience and reminds you to protect your own reserves.",
+    "cross_talks": [
+      "Lock down your financial perimeter and avoid overextending via Card 7 (Advice), cross-check Card 9 (Hopes and Fears) to separate smart prudence from scarcity panic, and anchor execution in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "external_influences": "The outer environment is lean, resource-constrained, or visibly struggling—marked by budget cuts, economic chill, under-resourced teams, excluded outsiders, or people feeling locked out in the cold around Card 1.",
+    "mechanics": "Externally, institutions or peers around you may be experiencing financial tightening, layoffs, or material strain—amplifying scarcity pressure in Card 2 (Challenge) if you absorb collective panic, even while practical aid, community support, or quiet lifelines glow right behind the main door. Internally, a lean or austere outer climate tests your survival grit and humility to ask for help without shame.",
+    "cross_talks": [
+      "Execute immediate overhead triage and tap available support via Card 7 (Advice), rely on your battle-tested resilience in Card 5 (Strengths), and leave scarcity trauma behind in Card 4 (Your Past / Leaving) toward recovery in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "external_influences": "The surrounding ecosystem is fair-minded, philanthropic, transactional, and ledger-conscious—populated by equitable patrons, grant-makers, fair employers, grateful recipients, or stakeholders actively weighing give-and-take around Card 1.",
+    "mechanics": "Externally, resources, funding, mentorship, and practical assistance are circulating cleanly through the room based on fair value and transparent accountability—resolving power imbalances or cash-flow friction in Card 2 (Challenge) whenever terms are documented clearly. Internally, an equitable, reciprocal outer environment affirms your legitimate market worth and invites clean generosity.",
+    "cross_talks": [
+      "Enforce transparent, balanced agreements via Card 7 (Advice), anchor negotiations in Card 3 (Need to Focus On), and carry clean reciprocity forward into lasting stability in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "external_influences": "The outer environment is patient, evaluative, long-term oriented, and focused on measurable return on investment—marked by performance reviews, slow-ripening markets, deliberate stakeholders, and agricultural timelines around Card 1.",
+    "mechanics": "Externally, investors, managers, or clients in your sphere are assessing tangible traction rather than flashy promises—refusing to rush organic growth timelines, which can test your patience in Card 2 (Challenge) while rewarding steady, sustainable cultivation. Internally, a deliberate, ROI-focused room encourages sober assessment of where your labor actually compounds.",
+    "cross_talks": [
+      "Conduct an honest ROI audit and prune low-yield drains via Card 7 (Advice), concentrate daily focus on high-performing seeds in Card 3 (Need to Focus On), and trace compound harvest into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "external_influences": "The surrounding ecosystem is industrious, detail-obsessed, disciplined, and craftsmanship-driven—filled with focused specialists, rigorous apprenticeships, quality auditors, and hard-working peers putting in consistent daily hours around Card 1.",
+    "mechanics": "Externally, shortcuts, surface charm, and sloppy work get spotted immediately in this room; stakeholders reward meticulous execution, continuous skill refinement, and reliable daily output—dismantling Card 2 (Challenge) through sheer indisputable competence. Internally, a dedicated, work-focused outer atmosphere pulls you into calm flow and sharpens your technical mastery.",
+    "cross_talks": [
+      "Lock into deliberate daily craftsmanship via Card 7 (Advice) aimed directly at Card 3 (Need to Focus On), back it with proven discipline in Card 5 (Strengths), and build lasting recognition in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "external_influences": "The outer environment is affluent, self-sufficient, refined, and respectful of personal autonomy—populated by independent operators, discerning clients, high-standard professionals, and peaceful sanctuaries surrounding Card 1.",
+    "mechanics": "Externally, people in your orbit value self-reliance, polished quality, and clear personal boundaries—making needy dependency counterproductive in Card 2 (Challenge) while rewarding poised, autonomous professionals who bring complete value to the table. Internally, an independent, high-standard outer room mirrors your own self-worth and invites sovereign confidence.",
+    "cross_talks": [
+      "Stand firmly in self-reliance and negotiate from strength via Card 7 (Advice), draw on your self-made leverage in Card 5 (Strengths), and carry autonomous prosperity straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "external_influences": "You are operating inside an established, legacy-minded, institutional or family-backed ecosystem—shaped by multi-generational enterprises, solid property/asset structures, long-standing networks, and enduring stability around Card 1.",
+    "mechanics": "Externally, institutions, family structures, or senior stakeholders around you prioritize long-term permanence, reputation, succession, and structural security—providing deep backing that overrides short-term turbulence in Card 2 (Challenge) when you align with lasting stewardship. Internally, an established, legacy-oriented outer environment elevates your horizon from quick wins to durable architecture.",
+    "cross_talks": [
+      "Build consciously for long-term permanence via Card 7 (Advice), clear outdated ancestral baggage in Card 4 (Your Past / Leaving), and cement structural wealth into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "external_influences": "The outer environment is studious, practical, entry-level, and detail-oriented—buzzing with trainees, researchers, budget planners, cautious evaluators, and people presenting concrete proposals or learning opportunities around Card 1.",
+    "mechanics": "Externally, contacts or institutions in the room are offering tangible starter opportunities, asking for detailed plans and budgets, or testing basic fundamentals—eliminating vague guesswork in Card 2 (Challenge) through methodical preparation, though progress moves step by step rather than overnight. Internally, a grounded, studious room rewards humility, diligence, and careful homework.",
+    "cross_talks": [
+      "Do the unglamorous homework and execute small tangible milestones faithfully via Card 7 (Advice), channeling focus into Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "external_influences": "The surrounding ecosystem is methodical, routine-driven, reliable, and unhurried—populated by steady workers, conservative institutions, strict schedules, and people who value consistency over flashy speed around Card 1.",
+    "mechanics": "Externally, gatekeepers and partners in your sphere move deliberately, honor commitments to the letter, and resist sudden pivots—which can feel slow or stubborn in Card 2 (Challenge) if you want instant fireworks, yet guarantees rock-solid follow-through once momentum builds. Internally, a steady, disciplined outer room anchors your patience and rewards industrial-grade persistence.",
+    "cross_talks": [
+      "Commit to unstoppable daily consistency via Card 7 (Advice) aimed accurately at Card 3 (Need to Focus On), back it with proven reliability in Card 5 (Strengths), and arrive solidly at Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "external_influences": "The outer environment is practical, nurturing, organized, and resourcefully abundant—shaped by a grounded, capable caretaker, supportive manager, or well-tended operational ecosystem stabilizing Card 1.",
+    "mechanics": "Externally, key figures in the room combine common-sense financial stewardship with genuine care for physical well-being and harmonious workspace flow—dissolving chaos and scarcity stress in Card 2 (Challenge) through reliable, hands-on support. Internally, a warm, capable outer presence soothes nervous-system strain and reminds you to balance productivity with physical nourishment.",
+    "cross_talks": [
+      "Balance pragmatic efficiency with self-care via Card 7 (Advice), radiate practical stability from Card 5 (Strengths), and nurture lasting abundance into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "external_influences": "You are operating in an executive, financially commanding, high-reliability arena—governed by seasoned business builders, wealthy patrons, institutional leaders, and proven empire-makers shaping Card 1.",
+    "mechanics": "Externally, decision-makers in your orbit think in terms of margins, risk-adjusted returns, asset security, and proven track records—demanding disciplined fiscal accountability against Card 2 (Challenge) while offering powerful material backing when you demonstrate executive competence. Internally, high-level material authority around you sharpens your business acumen and grounds your confidence.",
+    "cross_talks": [
+      "Govern resources with risk-aware discipline via Card 7 (Advice), align strategy with Card 3 (Need to Focus On) and Card 5 (Strengths), and cement enduring wealth and authority in Card 10 (Potential Outcome)."
+    ]
+  }
+]

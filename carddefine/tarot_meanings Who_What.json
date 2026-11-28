@@ -1,0 +1,1216 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "who": [
+      "The beginner / novice",
+      "The pioneer / adventurer",
+      "The free spirit / nomad",
+      "The innocent / naive actor",
+      "The optimist / risk-taker",
+      "The traveler standing at the precipice"
+    ],
+    "what": [
+      "A fresh start / clean slate",
+      "A leap of faith",
+      "Raw, unformed potential",
+      "A spontaneous opportunity / uncalculated risk",
+      "An uncharted path / beginning",
+      "Pure instinct / unburdened energy"
+    ]
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "who": [
+      "The alchemist",
+      "manifestor",
+      "skilled practitioner",
+      "pitcher",
+      "active creator",
+      "initiator"
+    ],
+    "what": [
+      "Focused power",
+      "active creation",
+      "a new skill set",
+      "an intentional launch",
+      "practical resourcefulness"
+    ]
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "who": [
+      "The intuitive",
+      "oracle",
+      "keeper of secrets",
+      "introvert",
+      "strategist working behind the scenes"
+    ],
+    "what": [
+      "Intuition",
+      "mystery",
+      "unspoken truth",
+      "sacred silence",
+      "a hidden dynamic"
+    ]
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "who": [
+      "The nurturer",
+      "creator",
+      "mother figure",
+      "producer",
+      "steward of comfort"
+    ],
+    "what": [
+      "Abundance",
+      "organic growth",
+      "creative harvest",
+      "sensory comfort",
+      "physical flourishing"
+    ]
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "who": [
+      "The leader",
+      "authority figure",
+      "executive",
+      "sovereign",
+      "builder of structural order"
+    ],
+    "what": [
+      "Structure",
+      "solid foundation",
+      "clear boundaries",
+      "formal rule",
+      "commanded stability"
+    ]
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "who": [
+      "The mentor",
+      "teacher",
+      "traditionalist",
+      "institutional guide",
+      "spiritual counselor"
+    ],
+    "what": [
+      "Established system",
+      "tradition",
+      "shared value",
+      "formal education",
+      "collective belief"
+    ]
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "who": [
+      "The partner",
+      "soulmate",
+      "collaborator",
+      "person facing a pivotal choice"
+    ],
+    "what": [
+      "A vital choice",
+      "alignment",
+      "partnership",
+      "core values match",
+      "ethical crossroads"
+    ]
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "who": [
+      "The warrior",
+      "driver",
+      "competitor",
+      "focused victor",
+      "ambitious trailblazer"
+    ],
+    "what": [
+      "Rapid momentum",
+      "determination",
+      "overcoming an obstacle",
+      "focused drive",
+      "physical triumph"
+    ]
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "who": [
+      "The patient healer",
+      "resilient actor",
+      "calm diplomat",
+      "compassionate handler"
+    ],
+    "what": [
+      "Inner fortitude",
+      "grace under pressure",
+      "patience",
+      "emotional control",
+      "quiet resilience"
+    ]
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "who": [
+      "The seeker",
+      "hermit",
+      "solo worker",
+      "wise elder",
+      "introspective wanderer"
+    ],
+    "what": [
+      "Introspection",
+      "solitude",
+      "soul-searching",
+      "an internal quest",
+      "withdrawal for wisdom"
+    ]
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "who": [
+      "The agent of fate",
+      "turning-point catalyst",
+      "gambler riding a cycle"
+    ],
+    "what": [
+      "A fated shift",
+      "unexpected change",
+      "a turning cycle",
+      "luck",
+      "an inflection point"
+    ]
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "who": [
+      "The judge",
+      "arbitrator",
+      "fair mediator",
+      "legal entity"
+    ],
+    "what": [
+      "Fairness",
+      "accountability",
+      "a contract or legal matter",
+      "cause and effect",
+      "objective truth"
+    ]
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "who": [
+      "The martyr",
+      "person on pause",
+      "observer seeing things from an inverted angle"
+    ],
+    "what": [
+      "A strategic stall",
+      "surrender",
+      "a completely new perspective",
+      "a voluntary pause"
+    ]
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "who": [
+      "The transformer",
+      "reaper",
+      "catalyst for radical, absolute change"
+    ],
+    "what": [
+      "An absolute end",
+      "a profound transition",
+      "a clean slate",
+      "rebirth",
+      "outgrown baggage"
+    ]
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "who": [
+      "The mediator",
+      "alchemist",
+      "moderator",
+      "blender of opposing forces"
+    ],
+    "what": [
+      "Balance",
+      "synthesis",
+      "a middle path",
+      "patient integration",
+      "emotional moderation"
+    ]
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "who": [
+      "The controller",
+      "addict",
+      "person trapped by shadow habits and attachments"
+    ],
+    "what": [
+      "An unhealthy attachment",
+      "obsession",
+      "a self-imposed trap",
+      "restriction",
+      "temptation"
+    ]
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "who": [
+      "The disruptor",
+      "catalyst for sudden shock",
+      "breaker of false fronts"
+    ],
+    "what": [
+      "Sudden collapse",
+      "a shocking revelation",
+      "shattered illusion",
+      "forced rebuilding"
+    ]
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "who": [
+      "The healer",
+      "beacon of hope",
+      "vulnerable truth-teller"
+    ],
+    "what": [
+      "Quiet restoration",
+      "hope",
+      "renewal",
+      "faith returning",
+      "spiritual healing"
+    ]
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "who": [
+      "The illusionist",
+      "anxious seeker",
+      "person navigating hidden deceptions"
+    ],
+    "what": [
+      "Confusion",
+      "anxiety",
+      "a deceptive dynamic",
+      "subconscious fear",
+      "murky waters"
+    ]
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "who": [
+      "The radiant victor",
+      "joyful creator",
+      "child",
+      "authentic expressionist"
+    ],
+    "what": [
+      "Absolute clarity",
+      "public success",
+      "vibrant joy",
+      "vitality",
+      "total illumination"
+    ]
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "who": [
+      "The awakened person",
+      "judge of one's own past",
+      "caller to higher purpose"
+    ],
+    "what": [
+      "A higher calling",
+      "ultimate evaluation",
+      "forgiveness",
+      "rebirth",
+      "a wake-up call"
+    ]
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "who": [
+      "The master of the cycle",
+      "fully integrated individual",
+      "global achiever"
+    ],
+    "what": [
+      "Complete wholeness",
+      "final achievement",
+      "a grand milestone",
+      "cosmic integration"
+    ]
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "who": [
+      "The pioneer",
+      "the spark-starter",
+      "the eager beginner",
+      "the creator launching a fresh venture"
+    ],
+    "what": [
+      "A burst of creative passion",
+      "pure potential",
+      "a fresh initiative",
+      "an immediate spark of drive"
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "who": [
+      "The strategist",
+      "the planner looking at the horizon",
+      "the decision-maker weighing expansion"
+    ],
+    "what": [
+      "Long-term planning",
+      "a crossroad of vision",
+      "an expansion choice",
+      "strategic preparation"
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "who": [
+      "The exporter",
+      "the traveler watching the horizon",
+      "the person waiting on early results"
+    ],
+    "what": [
+      "Progress",
+      "expanding horizons",
+      "early momentum",
+      "seeing investments travel outward"
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "who": [
+      "The host",
+      "the community celebrant",
+      "people gathered at a milestone homecoming"
+    ],
+    "what": [
+      "A celebration",
+      "community stability",
+      "a milestone event",
+      "a welcoming home base"
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "who": [
+      "The competitor",
+      "the rival",
+      "participants in a heated debate or sparring match"
+    ],
+    "what": [
+      "Creative friction",
+      "competitive tension",
+      "clashing agendas",
+      "messy brainstorming"
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "who": [
+      "The victor",
+      "the public leader",
+      "the award recipient",
+      "the champion riding out front"
+    ],
+    "what": [
+      "Public recognition",
+      "earned triumph",
+      "visible success",
+      "a proud milestone procession"
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "who": [
+      "The defender of turf",
+      "the underdog holding high ground",
+      "the protector of boundaries"
+    ],
+    "what": [
+      "Defended territory",
+      "pushback against pressure",
+      "resilience under fire",
+      "holding one's ground"
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "who": [
+      "The messenger",
+      "the rapid traveler",
+      "the catalyst for sudden developments"
+    ],
+    "what": [
+      "Rapid motion",
+      "fast communication",
+      "incoming news",
+      "unchecked momentum"
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "who": [
+      "The battle-tested survivor",
+      "the wary guard",
+      "the person standing their final watch"
+    ],
+    "what": [
+      "Guarded resilience",
+      "battle fatigue",
+      "the final hurdle",
+      "persistent grit near the finish line"
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "who": [
+      "The overburdened worker",
+      "the overcommitted manager",
+      "the person carrying too much alone"
+    ],
+    "what": [
+      "Heavy burdens",
+      "overextension",
+      "burnout",
+      "excessive responsibility"
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "who": [
+      "The eager explorer",
+      "the apprentice of passion",
+      "the bearer of enthusiastic news"
+    ],
+    "what": [
+      "Curious exploration",
+      "a side hustle start",
+      "playful curiosity",
+      "an incoming spark of interest"
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "who": [
+      "The adventurous pursuer",
+      "the risk-taking charger",
+      "the whirlwind romantic"
+    ],
+    "what": [
+      "Bold action",
+      "an impulsive push",
+      "a fast-moving venture",
+      "high-energy pursuit"
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "who": [
+      "The charismatic leader",
+      "the independent creator",
+      "the warm and confident host"
+    ],
+    "what": [
+      "Social magnetism",
+      "self-belief",
+      "radiant self-acceptance",
+      "creative command"
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "who": [
+      "The visionary founder",
+      "the executive authority",
+      "the high-drive entrepreneur"
+    ],
+    "what": [
+      "Executive leadership",
+      "high drive",
+      "business founding",
+      "inspiring corporate direction"
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "who": [
+      "The strategist",
+      "the truth-teller",
+      "the legal authority",
+      "the sharp communicator"
+    ],
+    "what": [
+      "Mental clarity",
+      "a breakthrough idea",
+      "absolute truth",
+      "cutting through deception"
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "who": [
+      "The undecided person",
+      "someone in a stalemate",
+      "an individual wearing a blindfold"
+    ],
+    "what": [
+      "Indecision",
+      "stalemate",
+      "avoiding a hard truth",
+      "a blocked choice"
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "who": [
+      "The grieving person",
+      "the heartbroken individual",
+      "the recipient of painful news"
+    ],
+    "what": [
+      "Heartbreak",
+      "painful truth",
+      "grief",
+      "emotional release after betrayal"
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "who": [
+      "The retreating person",
+      "someone on sabbatical",
+      "an individual resting in solitude"
+    ],
+    "what": [
+      "Rest",
+      "mental recovery",
+      "retreat",
+      "quiet contemplation"
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "who": [
+      "The cutthroat competitor",
+      "the victor of a bitter argument",
+      "someone walking away from toxicity"
+    ],
+    "what": [
+      "Conflict",
+      "a Pyrrhic victory",
+      "hostile office politics",
+      "a win-at-all-costs attitude"
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "who": [
+      "The traveler transitioning away",
+      "someone leaving turbulence behind",
+      "a guide"
+    ],
+    "what": [
+      "Transition",
+      "leaving trouble behind",
+      "moving toward quieter waters",
+      "carrying lessons forward"
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "who": [
+      "The strategist",
+      "the covert actor",
+      "the stealthy operator",
+      "someone cutting corners"
+    ],
+    "what": [
+      "Strategy",
+      "stealth",
+      "self-reliance",
+      "tactics",
+      "hidden motives"
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "who": [
+      "The trapped individual",
+      "an overthinker",
+      "someone suffering from self-imposed limitations"
+    ],
+    "what": [
+      "Self-imposed entrapment",
+      "feeling stuck",
+      "anxiety",
+      "limiting beliefs"
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "who": [
+      "The insomniac",
+      "an anxious worrier",
+      "someone consumed by mental strain"
+    ],
+    "what": [
+      "Worry",
+      "insomnia",
+      "nightmares",
+      "spiraling thoughts"
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "who": [
+      "The person at rock bottom",
+      "the betrayed party",
+      "someone facing absolute closure"
+    ],
+    "what": [
+      "Rock bottom",
+      "absolute end of a cycle",
+      "painful closure",
+      "betrayal"
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "who": [
+      "The curious student",
+      "the analyst",
+      "an investigator",
+      "a sharp communicator"
+    ],
+    "what": [
+      "Research",
+      "market analysis",
+      "gathering information",
+      "eager mental energy"
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "who": [
+      "The assertive negotiator",
+      "a fast driver",
+      "a high-ambition strategist"
+    ],
+    "what": [
+      "Direct action",
+      "fast speech",
+      "assertive negotiation",
+      "driving forward without delay"
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "who": [
+      "The objective professional",
+      "a direct communicator",
+      "someone enforcing strict boundaries"
+    ],
+    "what": [
+      "Sharp analysis",
+      "objective decision-making",
+      "clear feedback",
+      "intellectual independence"
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "who": [
+      "Legal counsel",
+      "an executive leader",
+      "a master of logic and objective judgment"
+    ],
+    "what": [
+      "Intellectual authority",
+      "logic",
+      "systemic order",
+      "impartial judgment"
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "who": [
+      "The open-hearted romantic",
+      "the intuitive receiver",
+      "the person experiencing a fresh emotional opening"
+    ],
+    "what": [
+      "An emotional awakening",
+      "an open heart",
+      "new love",
+      "spiritual grace overflowing"
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "who": [
+      "The partner",
+      "soulmate",
+      "equal counterpart",
+      "participant in a mutual dynamic"
+    ],
+    "what": [
+      "Mutual attraction",
+      "partnership",
+      "equality",
+      "emotional harmony between two parties"
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "who": [
+      "The friend",
+      "community member",
+      "group celebrant",
+      "participant in a shared circle"
+    ],
+    "what": [
+      "Community celebration",
+      "friendship",
+      "gathering",
+      "collaborative joy"
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "who": [
+      "The apathetic person",
+      "someone in deep contemplation",
+      "a detached observer"
+    ],
+    "what": [
+      "Apathy",
+      "emotional withdrawal",
+      "re-evaluation",
+      "an overlooked offer"
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "who": [
+      "The grieving person",
+      "someone focused on loss",
+      "a regretful individual"
+    ],
+    "what": [
+      "Regret",
+      "grief",
+      "disappointment",
+      "focusing on what went wrong"
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "who": [
+      "The nostalgic individual",
+      "the inner child",
+      "someone reconnecting with past roots"
+    ],
+    "what": [
+      "Nostalgia",
+      "past connections",
+      "innocence",
+      "childhood memories",
+      "simple warmth"
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "who": [
+      "The daydreamer",
+      "someone facing multiple choices",
+      "an ungrounded idealist"
+    ],
+    "what": [
+      "Illusion",
+      "daydreams",
+      "multiple options",
+      "separating fantasy from reality"
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "who": [
+      "The seeker",
+      "someone walking away",
+      "a pilgrim pursuing deeper meaning"
+    ],
+    "what": [
+      "Walking away from stagnation",
+      "leaving behind unfulfilling dynamics",
+      "seeking depth"
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "who": [
+      "The content person",
+      "wish-fulfiller",
+      "someone enjoying personal comfort"
+    ],
+    "what": [
+      "Contentment",
+      "emotional satisfaction",
+      "wish fulfillment",
+      "gratitude",
+      "pleasure"
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "who": [
+      "The family member",
+      "home builder",
+      "participant in lasting community peace"
+    ],
+    "what": [
+      "Family harmony",
+      "emotional wholeness",
+      "long-term bliss",
+      "deep fulfillment"
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "who": [
+      "The poetic messenger",
+      "intuitive youth",
+      "bearer of gentle emotional news"
+    ],
+    "what": [
+      "Intuitive messages",
+      "creative sparks",
+      "gentle curiosity",
+      "unexpected emotional updates"
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "who": [
+      "The romantic pursuer",
+      "charm-bearer",
+      "follower of the heart"
+    ],
+    "what": [
+      "Romance",
+      "poetic proposals",
+      "following the heart's calling",
+      "creative inspiration"
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "who": [
+      "The empath",
+      "intuitive counselor",
+      "emotionally stable caregiver"
+    ],
+    "what": [
+      "Deep empathy",
+      "strong intuition",
+      "emotional stability",
+      "psychic receptivity"
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "who": [
+      "The master diplomat",
+      "calm mentor",
+      "sovereign of emotional balance"
+    ],
+    "what": [
+      "Emotional mastery",
+      "calm wisdom",
+      "balance under pressure",
+      "diplomatic authority"
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "who": [
+      "The investor",
+      "provider",
+      "grounded beginner"
+    ],
+    "what": [
+      "A new financial opportunity",
+      "physical manifestation",
+      "practical start"
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "who": [
+      "The juggler",
+      "multi-tasker",
+      "person balancing priorities"
+    ],
+    "what": [
+      "Juggling priorities",
+      "financial adaptation",
+      "fluctuating cash flow"
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "who": [
+      "The craftsman",
+      "mason",
+      "team collaborator",
+      "builder"
+    ],
+    "what": [
+      "Teamwork",
+      "collaboration",
+      "skilled craft",
+      "a joint project"
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "who": [
+      "The gatekeeper",
+      "accumulator",
+      "protective owner"
+    ],
+    "what": [
+      "Financial security",
+      "conservation",
+      "strict bounds",
+      "holding tight to assets"
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "who": [
+      "The struggling individual",
+      "outsider",
+      "person facing hardship"
+    ],
+    "what": [
+      "Temporary hardship",
+      "financial strain",
+      "feeling left out in the cold"
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "who": [
+      "The donor",
+      "merchant",
+      "benefactor",
+      "recipient"
+    ],
+    "what": [
+      "Generosity",
+      "fair exchange",
+      "sharing resources",
+      "balanced trade"
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "who": [
+      "The gardener",
+      "patient investor",
+      "long-term planner"
+    ],
+    "what": [
+      "Long-term investment",
+      "assessing progress",
+      "patient waiting"
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "who": [
+      "The specialist",
+      "dedicated craftsman",
+      "skilled worker"
+    ],
+    "what": [
+      "Mastery",
+      "detail-oriented work",
+      "dedication",
+      "skill-building"
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "who": [
+      "The independent person",
+      "self-reliant individual",
+      "luxury owner"
+    ],
+    "what": [
+      "Self-reliance",
+      "financial independence",
+      "enjoying the fruits of labor"
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "who": [
+      "The family head",
+      "estate builder",
+      "beneficiary of legacy"
+    ],
+    "what": [
+      "Generational wealth",
+      "family stability",
+      "lasting legacy"
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "who": [
+      "The studious apprentice",
+      "practical student",
+      "learner"
+    ],
+    "what": [
+      "Practical skill-building",
+      "new financial news",
+      "initial study"
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "who": [
+      "The reliable worker",
+      "steady builder",
+      "routine operator"
+    ],
+    "what": [
+      "Methodical work",
+      "reliable execution",
+      "steady duty"
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "who": [
+      "The resourceful steward",
+      "nurturer",
+      "practical manager"
+    ],
+    "what": [
+      "Practical nurture",
+      "resourcefulness",
+      "grounded security"
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "who": [
+      "The business master",
+      "executive",
+      "financial magnate"
+    ],
+    "what": [
+      "Material success",
+      "business acumen",
+      "financial mastery"
+    ]
+  }
+]

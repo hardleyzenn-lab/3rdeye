@@ -1,0 +1,704 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "core_story": "The spark of potential standing at the precipice. The Fool represents pure innocence, unburdened by past failures or cynical expectations, ready to leap into the unknown.",
+    "general": "Embodying fresh starts, freedom, and spontaneous action. It invites you to trust the process even when you can't see where your feet will land.",
+    "love": "Entering romance with a clean slate. It signifies spontaneous connections, wearing your heart on your sleeve, or taking a leap of faith on a new partner.",
+    "business_and_career": "Starting a new venture, taking an unconventional path, or jumping at an opportunity without overthinking the risks.",
+    "spiritual": "Beginning a new spiritual journey with a beginner's mind, shedding old doctrines to experience raw, unfiltered truth."
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "core_story": "The master alchemist who bridges heaven and earth. The Magician sits with all four elements on the table, knowing that thoughts and willpower can actively shape physical reality.",
+    "general": "Focused power, resourcefulness, and intentional creation. It means you already possess every tool necessary to make your vision real.",
+    "love": "Taking active initiative in love, communicating clearly, and consciously co-creating the relationship dynamic you want.",
+    "business_and_career": "Bringing projects from concept to execution, pitching ideas with conviction, and utilizing your full skill set to land key opportunities.",
+    "spiritual": "Recognizing yourself as a co-creator of your reality, aligning your conscious intent with universal energy to manifest your path."
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "core_story": "The guardian of the veil, seated between the pillars of light and dark. She holds the scroll of hidden wisdom, reminding us that not all truth can be seen with the physical eyes.",
+    "general": "Intuition, mystery, and sacred silence. She advises looking beyond surface appearances and listening to what is left unsaid.",
+    "love": "Deep emotional connections that transcend words, subtle attraction, or being urged to trust your gut feelings about someone's true motives.",
+    "business_and_career": "Keeping your strategy close to your chest, gathering intelligence behind the scenes, and trusting your instinct in negotiations.",
+    "spiritual": "Meditation, dreamwork, and tapping into your subconscious mind. It is a call to sit in quiet reflection to uncover inner truth."
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "core_story": "The archetype of the Great Mother, ruling over fertility, nature, and tangible comfort. She represents the lush, creative force that feeds and nurtures life into full bloom.",
+    "general": "Abundance, sensuality, and organic growth. She signals a time when your efforts will flourish into real, comforting rewards.",
+    "love": "Warmth, unconditional care, deep romantic harmony, and establishing a home environment grounded in security and affection.",
+    "business_and_career": "A phase of financial growth, creative work bearing fruit, and cultivating a supportive, generative atmosphere for your team.",
+    "spiritual": "Grounding your spirit in the physical world, honoring the wisdom of your physical body, and connecting with the natural environment."
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "core_story": "The sovereign ruler who builds order out of chaos. The Emperor brings structure, boundaries, and logical systems to ensure that what was built can endure.",
+    "general": "Authority, discipline, and stability. He represents taking command of your life and establishing clear boundaries.",
+    "love": "A grounded, protective relationship built on commitment, clear expectations, and long-term security.",
+    "business_and_career": "Stepping into leadership, structuring operations, establishing policy, and asserting firm control over your professional direction.",
+    "spiritual": "Cultivating routine in your practices, setting healthy boundaries against toxic energy, and mastering self-discipline."
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "core_story": "The bridge to established spiritual traditions and social institutions. He guards lineage, formal education, and collective beliefs passed down through generations.",
+    "general": "Tradition, shared values, and institutional knowledge. It points to working within established systems rather than reinventing the wheel.",
+    "love": "Traditional commitments, formalizing relationships through marriage, or finding common ground through shared cultural or personal belief systems.",
+    "business_and_career": "Operating within corporate hierarchies, pursuing formal certification, or learning under an experienced mentor.",
+    "spiritual": "Studying lineage-based traditions, engaging in collective rituals, or working under the guidance of a spiritual teacher."
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "core_story": "The union of opposites under divine blessing. Beyond romance, this card depicts the moment of critical choice where we align our desires with our core ethics.",
+    "general": "Harmony, alignment, and choices dictated by personal truth. It requires choosing a direction that honors who you really are.",
+    "love": "Soul connections, passionate partnerships, and pivotal moments where mutual values determine the relationship's future path.",
+    "business_and_career": "Business partnerships based on shared vision, ethical decision-making, and harmonizing split priorities.",
+    "spiritual": "Internal integration—bringing your head and heart into harmony and choosing a spiritual path aligned with your moral compass."
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "core_story": "The warrior driving two opposing forces forward through sheer force of will. The Chariot wins by mastering internal conflict and maintaining total control over direction.",
+    "general": "Victory through determination, focus, and drive. It signals rapid momentum achieved by discipline and refusing to yield to distractions.",
+    "love": "Overcoming external obstacles together, actively pursuing someone with confidence, or steering a relationship through a difficult patch.",
+    "business_and_career": "Pushing a major project across the finish line, outperforming competition, and taking decisive control of your career path.",
+    "spiritual": "Harnessing conflicting emotions, keeping your ego disciplined, and driving your spiritual evolution with focus."
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "core_story": "The maiden gently closing the jaw of a lion. She demonstrates that true power comes not from aggression or brute force, but from patience, compassion, and quiet composure.",
+    "general": "Inner fortitude, grace under pressure, and emotional resilience. It asks you to respond to hardship with patience rather than anger.",
+    "love": "De-escalating tensions with gentle understanding, exercising emotional patience, and offering steady, non-judgmental devotion.",
+    "business_and_career": "Staying cool under high stress, diplomatic conflict resolution, and sustaining long-term effort without burning out.",
+    "spiritual": "Subduing raw ego instincts through self-compassion, accepting your own flaws, and building steady spiritual strength."
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "core_story": "The wise elder walking alone on the mountain peak, holding a lantern to illuminate the path for others. He steps away from the crowd to seek fundamental truth.",
+    "general": "Introspection, solitude, and soul-searching. It represents stepping back from outer chatter to find your own internal answers.",
+    "love": "Taking a breather to focus on self-love, evaluating what you truly need from a partner, or stepping away from codependent dynamics.",
+    "business_and_career": "Independent work, taking a sabbatical, or re-evaluating whether your current career aligns with your deeper life purpose.",
+    "spiritual": "Deep meditation, spiritual retreats, inner work, and trusting the lantern of your own inner light over external dogmas."
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "core_story": "The great wheel of life that continually turns, raising some up while lowering others down. It reminds us that change is the only constant in the universe.",
+    "general": "Fate, cycles, and turning points. It marks unexpected shifts in momentum that force you to adapt to new circumstances.",
+    "love": "Fated encounters, shifts in relationship dynamics, and learning to ride out life's natural ups and downs alongside your partner.",
+    "business_and_career": "Market shifts, sudden opportunities, luck, and recognizing when timing is working in your favor.",
+    "spiritual": "Understanding karma, aligning with natural cycles, and releasing the desire to control external events."
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "core_story": "The impartial figure holding the scales and the upright sword. She weighs actions against truth, delivering objective consequences without emotion or bias.",
+    "general": "Fairness, truth, cause and effect, and accountability. It indicates that past actions are returning to create their natural outcome.",
+    "love": "Equal give-and-take in relationships, clear and honest communication, or addressing legal and contractual dynamics between partners.",
+    "business_and_career": "Contracts, legal matters, fair compensation, and reaping the direct results of work you put in previously.",
+    "spiritual": "Karmic balance, clear self-appraisal, and living in complete alignment with universal truth."
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "core_story": "A figure suspended upside down by choice, seeing the world from an inverted perspective. He surrenders control in order to gain enlightened understanding.",
+    "general": "Pausing, surrendering, and letting go of expectations. Progress comes by stopping action and shifting how you view the situation.",
+    "love": "Putting relationship demands on hold, sacrificing ego for harmony, or waiting patiently for emotional clarity to surface.",
+    "business_and_career": "Project stalls that force a strategy redesign, stepping back from an impasse, or seeing a business problem from a unique angle.",
+    "spiritual": "Ego surrender, releasing attachment to outcomes, and reaching enlightenment by letting go of the struggle."
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "core_story": "The reaper sweeping away the old so the new can grow. Death is rarely physical; it is the absolute end of a cycle that has run its natural course.",
+    "general": "Transformation, endings, and inevitable renewal. It asks you to let go of dead weight so you can step into the next phase of life.",
+    "love": "Ending toxic relationships, shedding old romantic baggage, or letting an outdated dynamic transform into something entirely new.",
+    "business_and_career": "Leaving a dead-end job, winding down an obsolete business unit, or undergoing a complete professional career pivot.",
+    "spiritual": "Spiritual rebirth, shedding old self-identities, and undergoing deep personal evolution."
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "core_story": "An angel pouring liquid back and forth between two chalices, finding the exact point of harmony. She represents moderation, chemistry, and peaceful balance.",
+    "general": "Synthesis, balance, and patience. It means blending opposing forces together to find a sustainable, calm middle path.",
+    "love": "Healthy, peaceful relationships built on compromise, quiet understanding, and steady emotional flow.",
+    "business_and_career": "A steady, sustainable pace, balancing work and personal life, and successfully merging different skill sets within a project.",
+    "spiritual": "Inner alchemy, balancing masculine and feminine energies within yourself, and entering a period of tranquil integration."
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "core_story": "Figures chained to a pedestal, unaware that their chains are loose enough to slip off at any moment. The Devil represents self-imposed bondage to physical desires or illusions.",
+    "general": "Attachment, obsession, restriction, and shadow habits. It highlights where you feel trapped, usually by your own fears or dependencies.",
+    "love": "Co-dependency, toxic dynamic patterns, physical attraction that lacks emotional depth, or feeling controlled by a partner.",
+    "business_and_career": "Feeling trapped by money or status (\"golden handcuffs\"), unethical work pressures, or workaholic patterns.",
+    "spiritual": "Facing subconscious addictions, confronting your shadow self, and recognizing that you hold the power to slip out of your own chains."
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "core_story": "Lightning strikes a stone tower built on weak foundations, throwing down its false crowns. It represents the sudden destruction of illusions that can no longer stand.",
+    "general": "Sudden disruption, breakdown of false structures, and shocking revelations. Though frightening, it clears away what was built on lies.",
+    "love": "Shocking truths coming to light, sudden breakups, or the collapse of unsustainable relationship expectations.",
+    "business_and_career": "Company restructuring, sudden job disruption, or the total failure of a flawed plan that forces you to rebuild from the ground up.",
+    "spiritual": "Ego destruction, the shattering of false beliefs, and the raw, unvarnished awakening that follows sudden realization."
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "core_story": "A figure pouring water onto land and sea under a starry night sky, completely naked and unashamed. The Star brings quiet hope and healing after the storm of the Tower has passed.",
+    "general": "Hope, renewal, peace, and spiritual restoration. It is a sign that calm times are returning and your faith is being restored.",
+    "love": "Healing after emotional heartbreak, authentic vulnerability, and opening your heart again with quiet trust.",
+    "business_and_career": "Rebuilding confidence, long-term promise for your career, and creative projects getting recognition.",
+    "spiritual": "Deep spiritual healing, feeling connected to cosmic guidance, and living with unshakeable faith in your purpose."
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "core_story": "A path winding through a dark landscape between two towers, lit only by the shifting light of the moon while creatures emerge from the deep water.",
+    "general": "Illusion, anxiety, confusion, and subconscious fears. It warns that things are not as they appear on the surface and to proceed with care.",
+    "love": "Navigating emotional insecurity, unspoken fears, miscommunications, or romantic projections that distort reality.",
+    "business_and_career": "Lack of clear project information, deceptive deals, or needing to rely on your gut instinct because the numbers don't tell the whole story.",
+    "spiritual": "Navigating dark night of the soul moments, shadow work, dream exploration, and facing deep subconscious fears."
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "core_story": "A child riding free beneath a beaming sun, surrounded by sunflowers. The Sun brings complete illumination, warmth, and unadulterated joy.",
+    "general": "Joy, success, clarity, and vitality. Everything is brought out into the light, leaving no room for confusion or doubt.",
+    "love": "Vibrant happiness, mutual transparency, shared enthusiasm, and celebrating your bond out in the open.",
+    "business_and_career": "Complete project success, high visibility, promotion, and receiving public recognition for your accomplishments.",
+    "spiritual": "Inner enlightenment, living in complete authenticity, and feeling energized by your spiritual connection."
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "core_story": "An angel blowing an awakening horn, calling figures out of their graves to stand up and step into a higher life. It is the moment of ultimate self-appraisal.",
+    "general": "Rebirth, higher calling, evaluation, and forgiveness. It means reflecting on your past choices to step up into a higher level of living.",
+    "love": "Making major decisions about long-term commitment, releasing past relationship grievances, and stepping into deeper maturity together.",
+    "business_and_career": "Evaluating past performance, stepping into your true vocation, or responding to a major career calling.",
+    "spiritual": "Awakening to your life purpose, letting go of past guilt, and answering the call to spiritual evolution."
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "core_story": "A dancer floating inside a laurel wreath, surrounded by the four guardians of the cosmos. The World marks the end of the journey—complete integration and fulfillment before the next cosmic cycle begins.",
+    "general": "Completion, accomplishment, integration, and wholeness. It signifies reaching a major life goal and feeling at home in the universe.",
+    "love": "Total emotional fulfillment, completing a long journey together, or feeling completely content and whole within yourself.",
+    "business_and_career": "Successfully finishing a massive project, achieving global reach, or reaching the pinnacle of a long professional goal.",
+    "spiritual": "Cosmic consciousness, mastering life lessons from a major cycle, and experiencing complete unity with existence."
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "core_story": "A single hand emerging from the clouds holding a leafy wand, representing the initial spark of pure inspiration, passion, and raw potential.",
+    "general": "Pure potential, fresh energy, creative momentum, and a strong urge to initiate action.",
+    "love": "Instant spark of attraction, passionate beginnings, exciting romantic adventures, and spontaneous chemistry.",
+    "business_and_career": "Launching a new venture, pitching an innovative concept, or feeling a surge of motivation to tackle a fresh project.",
+    "spiritual": "Awakening to a new spiritual passion, feeling inspired by a fresh vision, and trusting your inner drive."
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "core_story": "A figure standing on a castle rampart, holding a globe in one hand while looking out over the sea, weighing options for expanding their horizon.",
+    "general": "Long-term planning, decision-making, stepping out of your comfort zone, and preparing to expand your reach.",
+    "love": "Deciding the future direction of a relationship, considering taking a partnership to the next level, or choosing between staying comfortable and exploring new options.",
+    "business_and_career": "Strategic planning, evaluating international or large-scale expansion, and making choices about long-term career growth.",
+    "spiritual": "Choosing which path to follow, preparing to embark on deeper spiritual study, and expanding your worldview."
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "core_story": "A traveler standing on a cliff edge watching ships sail into the ocean, waiting for their initial investments and plans to bear fruit.",
+    "general": "Progress, momentum, foresight, expanding horizons, and seeing early results from past efforts.",
+    "love": "Planning long-distance travel with a partner, expanding your romantic possibilities, and building a shared future vision.",
+    "business_and_career": "Global trade, scaling operations, seeing the initial return on investment, and successfully reaching past initial barriers.",
+    "spiritual": "Expanding your consciousness, watching your spiritual efforts manifest, and looking toward broader horizons."
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "core_story": "Four posts wrapped in floral garlands supporting a canopy, with figures celebrating in the background in front of a welcoming home.",
+    "general": "Celebration, community, homecoming, stability, and marking a key milestone.",
+    "love": "Weddings, moving in together, family harmony, and celebrating mutual milestones.",
+    "business_and_career": "Achieving a key project milestone, team celebration, secure working environment, and company anniversaries or launches.",
+    "spiritual": "Feeling grounded within a supportive community, anchoring spiritual peace into your physical home environment."
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "core_story": "Five figures clashing with wooden wands. Their movement is chaotic, but their weapons are blunted—representing healthy competition and conflicting ideas rather than destruction.",
+    "general": "Competition, tension, brainstorming conflicts, and navigating opposing viewpoints.",
+    "love": "Mild squabbles, competing priorities between partners, or fighting for someone's attention.",
+    "business_and_career": "Marketplace competition, heated team debate, creative differences, and proving your value among peers.",
+    "spiritual": "Internal mental friction, testing your beliefs against opposing views, and refining your truth through debate."
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "core_story": "A victorious rider wearing a laurel wreath, surrounded by a cheering crowd as he leads a procession forward.",
+    "general": "Victory, public recognition, pride, achievement, and well-earned applause.",
+    "love": "Publicly confirming a relationship, mutual pride in a partner's success, and feeling valued and admired.",
+    "business_and_career": "Winning an award, receiving a promotion, hitting targets, and gaining public recognition for your work.",
+    "spiritual": "Overcoming a significant personal test, recognizing your own growth, and inspiring others through your progress."
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "core_story": "A figure standing on high ground defending their position with a wand against six wands coming up from below.",
+    "general": "Defending your ground, holding boundaries, resilience under pressure, and refusing to yield.",
+    "love": "Standing up for your relationship against outside judgment, defending your personal boundaries within a dynamic.",
+    "business_and_career": "Maintaining your market position against competitors, defending a project proposal, and holding firm under scrutiny.",
+    "spiritual": "Standing true to your ethics despite social pressure, protecting your energetic boundaries."
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "core_story": "Eight wands flying swiftly through an open sky toward their destination, moving with speed and alignment.",
+    "general": "Rapid action, fast communication, incoming news, quick momentum, and travel.",
+    "love": "Quick developments in love, flurry of messages, passionate text exchanges, and spontaneous trips together.",
+    "business_and_career": "Rapid project execution, quick email turnarounds, fast contract closures, and sudden momentum.",
+    "spiritual": "Downloads of insight, rapid personal transformation, and synchronized events accelerating your path."
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "core_story": "A wounded warrior standing guard, leaning on a wand with a bandage around his head, wary but determined to stand through the final battle.",
+    "general": "Resilience, persistence, battle fatigue, holding out near the finish line, and setting final guardrails.",
+    "love": "Guarded behavior due to past heartbreak, persisting through a difficult relationship phase, and learning to trust again gradually.",
+    "business_and_career": "Pushing through burnout to finish a long campaign, protecting your assets, and enduring final hurdles.",
+    "spiritual": "Spiritual stamina, standing firm near the end of a long lesson, and protecting your peace."
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "core_story": "A person struggling forward under the heavy weight of ten large wands, carrying them all toward a town in the distance.",
+    "general": "Heavy burdens, overcommitment, burnout, responsibility, and carrying more than your share.",
+    "love": "Feeling overwhelmed by relationship duties, carrying all the emotional labor, and needing to ask for help.",
+    "business_and_career": "Taking on too many projects, micromanagement leading to exhaustion, and needing to delegate tasks.",
+    "spiritual": "Carrying heavy karma or taking responsibility for others' spiritual paths; a reminder to lay down unneeded baggage."
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "core_story": "A youth standing in a desert landscape, holding a wand and staring with curiosity at the leaves sprouting at its top.",
+    "general": "Curious exploration, enthusiastic news, discovering new interests, and playful energy.",
+    "love": "Flirty messages, excitement about someone new, playful dates, and romantic curiosity.",
+    "business_and_career": "Exploring new career paths, entry-level enthusiasm, starting a side hustle, and learning by doing.",
+    "spiritual": "Exploring new spiritual topics with a lighthearted, open mind."
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "core_story": "A knight on a rearing horse charging across the desert, wearing armor over a tunic patterned with salamanders of fire.",
+    "general": "Bold action, adventurous spirit, passion, impulsiveness, and energetic pursuit.",
+    "love": "Whirlwind romance, passionate pursuits, intense attraction, but potential fear of long-term commitment.",
+    "business_and_career": "Rapid execution, fearless pitches, moving fast on business opportunities, and high-energy leadership.",
+    "spiritual": "Passionate quest for truth, diving headfirst into spiritual experiences, and bold leaps."
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "core_story": "A queen seated on a lion throne holding a sunflower and a wand, accompanied by a black cat representing her tamed shadow and intuition.",
+    "general": "Charisma, confidence, warmth, independence, and social magnetism.",
+    "love": "Confident attraction, vibrant partnership, retaining your independent identity in love, and warm devotion.",
+    "business_and_career": "Creative leadership, commanding a room with charisma, networking, and executing projects with self-belief.",
+    "spiritual": "Radiant self-acceptance, trusting your intuition, and shining your light without seeking permission."
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "core_story": "A sovereign holding a flowering wand, seated on a throne decorated with lions and salamanders biting their own tails.",
+    "general": "Visionary leadership, entrepreneurship, high drive, authority, and inspiring others toward a goal.",
+    "love": "A dynamic, protective, and encouraging partner who supports your ambitions while leading with warmth.",
+    "business_and_career": "Founding a business, executive authority, steering large projects, and decisive leadership.",
+    "spiritual": "Mastering your creative energy, leading spiritual initiatives, and embodying your vision with integrity."
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "core_story": "A chalice overflowing with five streams of water into a lily pond, while a dove bearing a host drops into the cup.",
+    "general": "Emotional awakening, open heart, intuition, compassion, and spiritual grace overflowing.",
+    "love": "Falling in love, deep emotional connection, forgiveness, and unconditional affection.",
+    "business_and_career": "Creative fulfillment, heart-centered projects, and finding joy in your daily work.",
+    "spiritual": "Deep spiritual renewal, heart chakra opening, and experiencing divine love."
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "core_story": "Two figures exchanging cups under a winged caduceus topped by a lion's head, pledging mutual respect and affection.",
+    "general": "Mutual attraction, partnership, equality, emotional balance, and harmony between two parties.",
+    "love": "Soulmate connections, mutual love, engagement, or forming a balanced dynamic with an equal partner.",
+    "business_and_career": "Harmonious business partnerships, successful one-on-one collaborations, and mutually beneficial agreements.",
+    "spiritual": "Inner balance between heart and mind, forming a sacred spiritual partnership."
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "core_story": "Three women dancing in a circle holding up their wine chalices, surrounded by flowers and harvested crops.",
+    "general": "Friendship, community celebration, social gatherings, collaboration, and shared joy.",
+    "love": "Celebrating relationship milestones with friends, group dates, or feeling supported by a circle of loved ones.",
+    "business_and_career": "Team success, collaborative wins, networking events, and supportive workplace relationships.",
+    "spiritual": "Sacred circles, group ritual, collective spiritual joy, and community healing."
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "core_story": "A figure sitting under a tree with arms crossed, contemplating three cups on the grass while ignoring a fourth cup offered by a cloud.",
+    "general": "Apathy, contemplation, re-evaluation, emotional withdrawal, and missing offered gifts due to distraction.",
+    "love": "Taking love for granted, feeling uninspired by current options, or needing space to evaluate your feelings.",
+    "business_and_career": "Feeling unmotivated at work, career boredom, missing subtle opportunities, and needing a fresh perspective.",
+    "spiritual": "Meditation retreat, emotional rest, or stepping back to re-evaluate your spiritual path when feeling uninspired."
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "core_story": "A cloaked figure staring down in grief at three spilled cups, failing to notice two full cups standing upright behind them.",
+    "general": "Regret, focus on loss, disappointment, grief, and ignoring remaining possibilities.",
+    "love": "Heartbreak, grieving past relationships, focusing on what went wrong rather than what can be saved.",
+    "business_and_career": "Failed investment or project, loss of a deal, learning from setbacks, and refocusing on remaining assets.",
+    "spiritual": "Releasing grief, understanding that emotional loss clears space for renewed growth."
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "core_story": "An older child handing a cup filled with flowers to a younger child outside an old estate, representing innocence and sweet memories.",
+    "general": "Nostalgia, past connections, innocence, childhood memories, and simple warmth.",
+    "love": "Reuniting with an ex, long-term romantic history, sweet nostalgic gestures, and pure affection.",
+    "business_and_career": "Returning to a former line of work, reconnecting with past colleagues, or building on childhood dreams.",
+    "spiritual": "Reconnecting with child-like wonder, inner child healing, and honoring your ancestral roots."
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "core_story": "A figure looking at seven cups floating in clouds, each containing a different vision—a castle, jewels, a dragon, a wreath, a snake, a head, and a veiled figure.",
+    "general": "Illusion, choices, daydreams, multiple options, and needing to separate fantasy from reality.",
+    "love": "Idealizing partners, having multiple romantic choices, or needing to ground your romantic expectations in real life.",
+    "business_and_career": "Shiny object syndrome, too many options without focus, and needing to evaluate business proposals carefully.",
+    "spiritual": "Distinguishing true spiritual intuition from wishful thinking and ego projection."
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "core_story": "A figure carrying a staff walking away from eight neatly stacked cups into the mountains under a moonlit sky.",
+    "general": "Leaving something behind, walking away from what no longer satisfies, and embarking on a quest for deeper meaning.",
+    "love": "Walking away from a stagnant relationship, leaving emotional superficiality, and seeking deeper fulfillment.",
+    "business_and_career": "Leaving a secure but unfulfilling job, walking away from a dead project to pursue your true calling.",
+    "spiritual": "Sacred pilgrimage, walking away from material attachments to seek spiritual truth."
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "core_story": "A well-dressed figure sitting comfortably with arms crossed in front of a curved table displaying nine full cups.",
+    "general": "Contentment, emotional satisfaction, wish fulfillment, gratitude, and pleasure.",
+    "love": "Feeling completely satisfied in love, emotional security, mutual happiness, and joy in partnership.",
+    "business_and_career": "Achieving business goals, creative satisfaction, solid financial standing, and enjoying the rewards of your labor.",
+    "spiritual": "Deep emotional peace, gratitude for present blessings, and feeling spiritually nourished."
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "core_story": "A happy family standing together under a rainbow adorned with ten golden cups, looking toward their home.",
+    "general": "Family harmony, emotional wholeness, long-term bliss, community peace, and deep fulfillment.",
+    "love": "Long-term domestic happiness, deep commitment, building a home together, and lasting harmony.",
+    "business_and_career": "A harmonious team culture, achieving long-term security, and aligning career success with personal life.",
+    "spiritual": "Total emotional alignment, feeling at peace with your life's journey, and shared harmony."
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "core_story": "A youth dressed in a tunic adorned with water lilies, looking with amusement at a fish popping its head out of a chalice.",
+    "general": "Intuitive messages, creative sparks, gentle curiosity, and unexpected emotional news.",
+    "love": "Sweet romantic overtures, poetic gestures, vulnerability, and gentle flirtation.",
+    "business_and_career": "Creative ideas, entry-level artistic pursuits, and receiving pleasant news about a project.",
+    "spiritual": "Openness to psychic impressions, dream messages, and approaching spiritual practice with gentle playfulness."
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "core_story": "A knight riding a white horse gracefully across a riverbank, holding out a golden chalice like an offering.",
+    "general": "Romance, charm, follow your heart, poetic proposals, and creative inspiration.",
+    "love": "Romantic gestures, wearing your heart on your sleeve, chivalry, and pursuing love with passion.",
+    "business_and_career": "Pitching creative proposals, working on passion projects, and leading with empathy.",
+    "spiritual": "Following your heart's calling, romanticizing the spiritual path, and seeking beauty in life."
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "core_story": "A queen seated on a shell-like throne at the sea's edge, gazing deeply into an intricate, covered chalice.",
+    "general": "Empathy, deep intuition, emotional stability, compassion, and psychic receptivity.",
+    "love": "Deeply supportive partner, emotional understanding, holding space for loved ones, and deep romantic devotion.",
+    "business_and_career": "Compassionate leadership, relying on emotional intelligence, counseling, and creative work.",
+    "spiritual": "Mastery of intuition, mediumship, deep empathy, and holding a tranquil inner space."
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "core_story": "A king seated on a throne floating on stormy seas, calmly holding a cup in one hand and a scepter in the other while a ship sails behind him.",
+    "general": "Emotional mastery, calm wisdom, balance under pressure, and diplomatic authority.",
+    "love": "Emotional stability, calm guidance in relationships, mature devotion, and handling conflict with grace.",
+    "business_and_career": "Executive diplomacy, managing crisis with composure, mentorship, and balanced decision-making.",
+    "spiritual": "Emotional self-mastery, holding calm awareness amid life's storms, and spiritual counseling."
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "core_story": "A hand issuing from a cloud holding an upright sword topped with a palm branch and a crown, cutting through confusion.",
+    "general": "Mental clarity, breakthrough ideas, absolute truth, cutting through deception, and sharp focus.",
+    "love": "Honest communication, cutting through romantic confusion, and having a necessary breakthrough conversation.",
+    "business_and_career": "Brilliant strategy, intellectual breakthrough, clear communication, and winning a debate or case.",
+    "spiritual": "Discerning truth from illusion, cutting away mental noise, and gaining intellectual clarity."
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "core_story": "A blindfolded figure sitting by a sea, holding two crossed swords over her chest, frozen in a stalemate.",
+    "general": "Indecision, stalemate, avoiding a hard truth, blocking emotions, and waiting to make a call.",
+    "love": "Pausing a relationship decision, avoiding difficult romantic conversations, or feeling torn between two options.",
+    "business_and_career": "Standing at a strategic crossroad, deferred business decisions, and balancing competing priorities.",
+    "spiritual": "Removing the blindfold of denial, making hard choices, and aligning your intellect with truth."
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "core_story": "A heart pierced by three swords, hanging under dark rain clouds.",
+    "general": "Heartbreak, painful truth, emotional release, grief, and sharp clarity after betrayal or disappointment.",
+    "love": "Breakups, emotional hurts, honest but painful conversations, and processing romantic grief.",
+    "business_and_career": "Cancelled contracts, difficult feedback, partnership splits, and learning from hard professional setbacks.",
+    "spiritual": "Healing through pain, understanding that truth can hurt before it frees, and emotional release."
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "core_story": "A knight lying atop a tomb in a quiet church, three swords hanging above on the wall while one rests beneath him.",
+    "general": "Rest, mental recovery, retreat, quiet contemplation, and stepping away to recharge.",
+    "love": "Taking a break from dating, stepping back from relationship conflicts to cool off, and healing in solitude.",
+    "business_and_career": "Sabbatical, recovering from workplace burnout, taking time off to think, and strategic retreat.",
+    "spiritual": "Meditation, retreat, quiet reflection, and resting the mind from over-analysis."
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "core_story": "A figure smiling triumphantly while picking up swords dropped by two defeated, weeping figures walking away toward a stormy sea.",
+    "general": "Conflict, Pyrrhic victory, win-at-all-costs attitude, hostility, and knowing when to walk away.",
+    "love": "Fights where winning damages the relationship, petty arguments, self-preservation, and walking away from toxicity.",
+    "business_and_career": "Cutthroat office politics, winning an argument at the expense of team cohesion, and ruthless competition.",
+    "spiritual": "Releasing ego battles, forgiving past conflicts, and recognizing when victory is empty."
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "core_story": "A ferryman rowing a boat carrying a cloaked woman and child across calm waters toward a peaceful shore, with six swords standing in the hull.",
+    "general": "Transition, leaving trouble behind, moving toward quieter waters, and carrying lessons forward.",
+    "love": "Leaving a turbulent relationship phase, moving forward together after a fight, or moving on from an ex.",
+    "business_and_career": "Career transition, leaving a toxic workplace, relocating for work, and steady recovery.",
+    "spiritual": "Moving through dark phases toward peace, releasing mental baggage, and inner quiet."
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "core_story": "A figure sneaking away from a military camp carrying five swords in his hands, looking back over his shoulder at two remaining swords.",
+    "general": "Strategy, stealth, self-reliance, tactics, or hidden motives.",
+    "love": "Keeping secrets, sneaky behavior, or choosing to solve your problems independently rather than confronting a partner.",
+    "business_and_career": "Strategic maneuvers, intellectual property protection, workarounds, and outsmarting competition.",
+    "spiritual": "Working quietly on your growth, keeping your spiritual practices private, and self-examination."
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "core_story": "A woman bound and blindfolded, surrounded by eight swords planted in the mud, unaware that the path behind her is open.",
+    "general": "Self-imposed entrapment, feeling stuck, anxiety, limiting beliefs, and victim mentality.",
+    "love": "Feeling trapped in a relationship dynamic by your own fears, overthinking romantic problems, and self-sabotage.",
+    "business_and_career": "Feeling locked in a job due to fear, paralyzing career anxiety, and forgetting you hold the key to leave.",
+    "spiritual": "Realizing your mental cages are self-created, shedding limiting beliefs, and reclaiming your personal freedom."
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "core_story": "A figure sitting up in bed with hands covering their face, nine swords hanging on the wall behind them above a carved blanket depicting a duel.",
+    "general": "Worry, insomnia, nightmare, mental strain, and spiraling thoughts.",
+    "love": "Romantic anxiety, worrying about the future of a partnership, middle-of-the-night fear, and overthinking.",
+    "business_and_career": "High workplace stress, fear of failure, dreading project outcomes, and mental fatigue.",
+    "spiritual": "Recognizing that most fears live only in the mind, learning to quiet anxiety with reality-testing."
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "core_story": "A figure lying on the shore, pinned under ten swords, while a bright gold sunrise breaks on the horizon over calm water.",
+    "general": "Rock bottom, absolute end of a cycle, betrayal, painful closure, and the sunrise that follows.",
+    "love": "Final breakup, the end of a long painful phase, reaching the bottom so healing can begin.",
+    "business_and_career": "Final end of an unviable project, layoffs, complete failure of a strategy, and a forced clean slate.",
+    "spiritual": "Ego death, total surrender of old mental patterns, and stepping into a fresh cycle."
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "core_story": "A youth standing on a windy hill holding a sword with both hands, scanning the sky with a sharp, vigilant gaze.",
+    "general": "Curiosity, sharp communication, gathering information, vigilance, and eager mental energy.",
+    "love": "Direct communication, spying on an ex's social media, intellectual attraction, and asking probing questions.",
+    "business_and_career": "Research, market analysis, entry-level strategy work, and asking critical questions in meetings.",
+    "spiritual": "Questioning assumptions, seeking intellectual clarity, and studying new ideas."
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "core_story": "A knight in full armor riding a galloping charger into a headwind, wielding his sword high with fierce determination.",
+    "general": "Direct action, ambition, fast speech, driving forward without delay, and sharp focus.",
+    "love": "Direct romantic pursuits, honest discussions, but potential risk of being overly sharp or insensitive with words.",
+    "business_and_career": "Rapid execution of ideas, assertive negotiations, solving complex problems fast, and high ambition.",
+    "spiritual": "Relentless pursuit of truth, cutting through fluff, and driving forward with mental clarity."
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "core_story": "A stern queen seated on a carved throne with butterflies, holding an upright sword in one hand while reaching out with the other.",
+    "general": "Clear boundaries, direct honesty, intellectual independence, objective wisdom, and no-nonsense communication.",
+    "love": "Setting firm relationship boundaries, valuing intellectual rapport, clear communication, and non-dependence.",
+    "business_and_career": "Sharp analysis, clear feedback, objective decision-making, and establishing corporate boundaries.",
+    "spiritual": "Setting energetic boundaries, seeing through illusions, and pursuing truth without sentimentality."
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "core_story": "An authoritative king seated on an elevated throne holding a sword upright, looking directly ahead with impartial judgment.",
+    "general": "Intellectual authority, logic, truth, systemic order, and impartial judgment.",
+    "love": "Honest, clear, and logical relationship conversations; valuing mutual respect and head over heart logic.",
+    "business_and_career": "Legal counsel, executive decision-making, high-level analysis, and objective leadership.",
+    "spiritual": "Mastering the mind, applying discernment to spiritual teachings, and standing firm in truth."
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "core_story": "A hand extending from clouds holding a large golden coin over a lush garden filled with flowers and an archway leading to mountains.",
+    "general": "New financial opportunity, physical manifestation, practical growth, stability, and tangible prosperity.",
+    "love": "Building solid physical foundations in love, grounded commitment, feeling safe and secure with a partner.",
+    "business_and_career": "New job offer, fresh business venture, seed investment, and a profitable opportunity.",
+    "spiritual": "Grounding spiritual insight into daily physical practice, honoring your body as a temple."
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "core_story": "A figure juggling two large pentacles within an infinity loop while ships navigate rolling waves in the background.",
+    "general": "Balance, adaptability, managing multiple priorities, flexibility, and financial juggling.",
+    "love": "Balancing love life with work duties, keeping things flexible, and adapting to life's changing rhythms.",
+    "business_and_career": "Managing work-life balance, handling multiple clients or projects, and financial cash-flow management.",
+    "spiritual": "Maintaining inner harmony while managing daily life's physical demands."
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "core_story": "A young craftsman at work in a cathedral, holding tools while consulting a monk and a stonemason holding plans.",
+    "general": "Teamwork, collaboration, skilled work, master craftsmanship, and building something substantial together.",
+    "love": "Working together as a team to build a life, constructive communication, and mutual effort.",
+    "business_and_career": "Successful cross-functional teamwork, professional skill-building, client satisfaction, and quality work.",
+    "spiritual": "Working with mentors, building spiritual habits through daily practice, and collective effort."
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "core_story": "A figure seated on a stone bench, holding one pentacle tightly to his chest, balancing two under his feet, and wearing one on his crown.",
+    "general": "Financial security, frugality, holding on tightly, setting boundaries, and fear of loss.",
+    "love": "Emotional guardedness, fear of opening up, possessiveness, or prioritizing financial security in romance.",
+    "business_and_career": "Budget conservation, risk aversion, protecting assets, and holding on to current roles.",
+    "spiritual": "Releasing fear of scarcity, learning when to hold boundaries vs. when to open up."
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "core_story": "Two impoverished figures walking through snow past a stained-glass window of a lit church, missing the help nearby.",
+    "general": "Temporary hardship, isolation, financial strain, feeling left in the cold, and missing available help.",
+    "love": "Feeling emotionally isolated, tough financial times impacting a couple, or feeling unwanted.",
+    "business_and_career": "Financial downturn, job loss, project budget cuts, and needing to ask for help.",
+    "spiritual": "Dark night of the soul in the material realm, finding faith during tough physical times."
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "core_story": "A wealthy merchant holding scales in one hand while distributing coins to two kneeling figures with the other.",
+    "general": "Generosity, sharing resources, fair trade, charity, and balanced give-and-take.",
+    "love": "Equal give-and-take in relationships, mutual generosity, supporting your partner emotionally and materially.",
+    "business_and_career": "Fair compensation, receiving funding, mentoring others, and win-win negotiations.",
+    "spiritual": "Sharing your energy and wisdom, karmic balance in giving and receiving."
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "core_story": "A gardener leaning on his hoe, looking down at a lush vine bearing seven golden pentacles, assessing his progress.",
+    "general": "Long-term investment, patience, assessing progress, waiting for results, and hard work paying off over time.",
+    "love": "Assessing long-term relationship growth, exercising patience, and investing effort for long-term rewards.",
+    "business_and_career": "Reviewing business performance, long-term investments, building equity, and waiting for work to mature.",
+    "spiritual": "Pausing to review your personal growth, understanding that true development takes time."
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "core_story": "A craftsman sitting at his bench carving pentacles one by one, hanging finished ones up as he works dedicatedly.",
+    "general": "Mastery, dedication, detail-oriented work, skill building, and commitment to quality.",
+    "love": "Putting in daily effort to strengthen a relationship, mastering communication, and steady devotion.",
+    "business_and_career": "Upskilling, mastering a craft, high productivity, attention to detail, and professional growth.",
+    "spiritual": "Daily spiritual practice, refining habits, and dedicated self-improvement."
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "core_story": "An elegant woman standing in a lush vineyard filled with fruit and golden pentacles, holding a hooded falcon on her gloved hand.",
+    "general": "Self-reliance, luxury, financial independence, enjoying the fruits of your labor, and refined comfort.",
+    "love": "Enjoying your own company, independent security within a relationship, and loving without dependency.",
+    "business_and_career": "Financial independence, career success, enjoying autonomy, and reaping rewards.",
+    "spiritual": "Cultivating inner abundance, self-worth, and feeling whole in your own presence."
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "core_story": "A multi-generational family and their dogs gathered in the archway of an estate, surrounded by ten golden pentacles arranged in the Tree of Life.",
+    "general": "Legacy, generational wealth, family security, long-term stability, and deep-rooted prosperity.",
+    "love": "Building long-term family stability, shared assets, long marriage, and feeling secure.",
+    "business_and_career": "Building a lasting business, family enterprises, long-term financial stability, and retirement planning.",
+    "spiritual": "Honoring ancestral wisdom, creating lasting spiritual roots for future generations."
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "core_story": "A youth standing in a green field holding a single golden pentacle gently in both hands, gazing at it with focus and care.",
+    "general": "Ambition, learning practical skills, new financial news, grounding ideas, and studious focus.",
+    "love": "Solid romantic intentions, practical gestures, building trust slowly, and studious care for a partner.",
+    "business_and_career": "Learning new business tools, starting an apprenticeship, initial financial goals, and study.",
+    "spiritual": "Beginning a grounded spiritual discipline, studying sacred texts, and practical practice."
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "core_story": "A knight seated on a steady plow horse in a plowed field, holding a single pentacle steadily while looking ahead with patience.",
+    "general": "Methodical work, reliability, routine, thorough execution, and steady patience.",
+    "love": "Reliable, steadfast partner; building romance through steady actions rather than dramatic words.",
+    "business_and_career": "Reliable execution, meeting every deadline, steady work ethic, and sticking to proven plans.",
+    "spiritual": "Grounded daily discipline, patience with your spiritual progress, and steady practice."
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "core_story": "A queen seated on a throne decorated with fruit, flora, and animals in a lush garden, holding a pentacle with warm, protective care.",
+    "general": "Practical nurture, resourcefulness, financial security, hospitality, and grounded care.",
+    "love": "Nurturing partner, creating a comfortable home, supporting family, and practical devotion.",
+    "business_and_career": "Managing budgets efficiently, creating a healthy work environment, and turning resources into success.",
+    "spiritual": "Earth-centered spirituality, nurturing yourself and others, and living in harmony with nature."
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "core_story": "A king seated on a bull-adorned throne surrounded by vines, flowers, and castle towers, resting his hand firmly on a golden coin.",
+    "general": "Material success, business acumen, abundance, stability, and financial mastery.",
+    "love": "A stable, reliable partner who provides security, supports your goals, and builds lasting comfort.",
+    "business_and_career": "Executive business mastery, wealth accumulation, managing large assets, and sound leadership.",
+    "spiritual": "Mastering the material world without losing your soul, using wealth to support good works."
+  }
+]

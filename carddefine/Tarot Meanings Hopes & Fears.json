@@ -1,0 +1,710 @@
+[
+  {
+    "card_number": "0",
+    "card_name": "The Fool",
+    "hopes_and_fears": "You secretly hope for total liberation—a clean slate, zero heavy baggage, fresh air, and the breathless freedom to leap onto brand-new terrain without asking permission; simultaneously, you fear looking naive, reckless, unprepared, or stepping off a cliff into chaos with no safety net beneath your feet.",
+    "mechanics": "Internally, your nervous system oscillates between craving unscripted spontaneity and panicking over the loss of predictable control—causing you either to romanticize running away from Card 1 (Current Situation) or to freeze in perfectionist over-planning so you never risk looking like a beginner. Externally, this inner split makes you hyper-aware of unfamiliar openings in Card 8 (External Environment) while secretly worrying that peers or gatekeepers will judge your unconventional pivot as irresponsible, feeding hesitation in Card 2 (Challenge).",
+    "cross_talks": [
+      "Contrast this subconscious tension with Card 7 (Advice) to see whether you are being called to step lightly forward rather than letting fear of looking inexperienced stall your trajectory.",
+      "Ground your leap with the concrete anchor in Card 3 (Need to Focus On) so wild potential lands cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "1",
+    "card_name": "The Magician",
+    "hopes_and_fears": "You deeply hope that you possess every skill, persuasive word, and practical resource required to engineer your own breakthrough on command; simultaneously, you fear being exposed as an imposter, misusing your influence, or discovering that sheer willpower isn't enough to move Card 1 across the finish line.",
+    "mechanics": "Internally, your psyche longs for sovereign creative agency and effortless manifestation yet quietly dreads total personal accountability—because if all the tools are on your workbench, there is nobody left to blame if a launch stalls. Externally, you watch sharp operators in Card 8 (External Environment) and either aspire to match their mastery or worry about being outmaneuvered or manipulated by smooth talkers, sharpening tension in Card 2 (Challenge).",
+    "cross_talks": [
+      "Silence imposter anxiety by inventorying the real, proven tools sitting in Card 5 (Strengths) and focusing on one concrete step in Card 3 (Need to Focus On).",
+      "Align your actions with clean, intentional agency in Card 7 (Advice) so self-mastery culminates in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "2",
+    "card_name": "The High Priestess",
+    "hopes_and_fears": "You quietly hope that deep intuitive knowing, unseen spiritual alignment, and behind-the-scenes wisdom will guide you safely without noisy struggle; simultaneously, you fear hidden secrets, silent rejection, being kept in the dark, or mistaking anxious projection for genuine intuition around Card 1.",
+    "mechanics": "Internally, your mind craves crystal-clear psychic certainty while feeling uneasy with ambiguity and prolonged silence—tempting you either to over-mystify practical problems or distrust your own gut instincts when hard data isn't visible yet. Externally, veiled dynamics or quiet gatekeepers in Card 8 (External Environment) trigger suspicion that crucial facts are being withheld behind closed doors, amplifying Card 2 (Challenge).",
+    "cross_talks": [
+      "Anchor your intuitive radar with objective verification in Card 3 (Need to Focus On) and practice poised, non-reactive discretion via Card 7 (Advice) until hidden truths surface in Card 6 (Near Future)."
+    ]
+  },
+  {
+    "card_number": "3",
+    "card_name": "The Empress",
+    "hopes_and_fears": "You ardently hope for effortless abundance, creative fertility, unconditional nurturing, and lush material/relational blossoming; simultaneously, you fear scarcity, creative barrenness, over-giving until depleted, or becoming overly dependent on comfort around Card 1.",
+    "mechanics": "Internally, your spirit longs to relax into receptive, magnetic growth where efforts bear fruit naturally, yet conditioned survival vigilance whispers that if you stop pushing frantically, everything will wither. Externally, warm, supportive energy in Card 8 (External Environment) invites you to receive generosity, while hidden fear of vulnerability or engulfment keeps defensive walls half-raised in Card 2 (Challenge).",
+    "cross_talks": [
+      "Balance generous warmth with firm personal boundaries in Card 7 (Advice) and Card 3 (Need to Focus On) so genuine fertility ripens securely into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "4",
+    "card_name": "The Emperor",
+    "hopes_and_fears": "You strongly hope for unshakeable structural security, clear rules, respected authority, and ironclad control over every variable; simultaneously, you fear rigidity, authoritarian domination, losing autonomy to institutional rules, or discovering that tight control cannot stop chaos around Card 1.",
+    "mechanics": "Internally, your nervous system equates strict order and predictability with safety, yet deep down you wrestle with both the exhausting burden of holding everything together alone and rebellion against external authority. Externally, structured hierarchies or dominant decision-makers in Card 8 (External Environment) either promise the solid backing you crave or trigger power struggles in Card 2 (Challenge).",
+    "cross_talks": [
+      "Check Card 4 (Your Past / Leaving) to release old authority wounds, apply constructive structure via Card 7 (Advice), and build lasting stability into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "5",
+    "card_name": "The Hierophant",
+    "hopes_and_fears": "You secretly hope for legitimate institutional validation, wise mentorship, moral certainty, and belonging within a respected structure; simultaneously, you fear suffocating conformity, dogmatic judgment, outgrowing traditional boxes, or being rejected by established gatekeepers around Card 1.",
+    "mechanics": "Internally, part of you longs for a proven playbook and external stamp of approval so you know you are \"doing it right,\" while your authentic spirit dreads sacrificing personal truth just to fit conventional expectations. Externally, traditional protocols or advisors in Card 8 (External Environment) highlight this exact tension between earning recognized credibility and staying true to yourself in Card 2 (Challenge).",
+    "cross_talks": [
+      "Honor legitimate standards without surrendering inner autonomy in Card 7 (Advice), and leverage authentic credentials from Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "6",
+    "card_name": "The Lovers",
+    "hopes_and_fears": "You deeply hope for soul-deep union, mutual reciprocity, wholehearted alignment, and making the single right choice that honors your truest values; simultaneously, you fear choosing wrong, sacrificing freedom for commitment, betrayal, or facing irreconcilable division around Card 1.",
+    "mechanics": "Internally, your heart yearns for total coherence—where desire, ethics, and partnership align seamlessly—yet high-stakes crossroads trigger acute anxiety that committing to Door A permanently closes Door B. Externally, relational mirrors in Card 8 (External Environment) amplify longing for authentic partnership while exposing any lingering ambivalence in Card 2 (Challenge).",
+    "cross_talks": [
+      "Commit wholeheartedly to your core values via Card 7 (Advice), verify what outdated compromises stay behind in Card 4 (Your Past / Leaving), and trace how aligned choice unlocks Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "7",
+    "card_name": "The Chariot",
+    "hopes_and_fears": "You fiercely hope for unstoppable forward momentum, decisive victory, conquering every obstacle through sheer grit, and crossing the finish line in command; simultaneously, you fear losing control at high speed, burning out mid-race, or realizing you drove furiously in the wrong direction around Card 1.",
+    "mechanics": "Internally, your willpower craves triumphant breakthrough and hates feeling stalled, yet suppressing conflicting emotions just to keep pushing creates secret dread that the reins could snap under pressure. Externally, fast-paced competition in Card 8 (External Environment) fuels your drive to win while heightening fear of public defeat in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lock your steering onto the concrete priority in Card 3 (Need to Focus On) and regulate your speed intentionally via Card 7 (Advice) so forceful momentum lands cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "8",
+    "card_name": "Strength",
+    "hopes_and_fears": "You quietly hope to master intense pressure with effortless grace, emotional poise, and compassionate resilience without losing your temper or breaking down; simultaneously, you fear emotional overwhelm, losing self-control under provocation, or exhausting yourself while staying endlessly patient around Card 1.",
+    "mechanics": "Internally, you aspire to unshakeable inner fortitude, yet worry that holding fierce emotions in check requires superhuman endurance you might run out of when tested. Externally, strong personalities or high-heat demands in Card 8 (External Environment) challenge your composure and test boundaries in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lean on proven survival grit in Card 5 (Strengths) and pair gentle poise with non-negotiable boundaries via Card 7 (Advice) all the way into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "9",
+    "card_name": "The Hermit",
+    "hopes_and_fears": "You secretly hope for peaceful solitude, crystal-clear inner wisdom, and freedom from noisy external expectations so you can hear your own truth; simultaneously, you fear permanent isolation, loneliness, being forgotten, or getting lost inside over-analysis around Card 1.",
+    "mechanics": "Internally, stepping back from crowd noise feels deeply restorative, yet an underlying ache worries that pulling away to find yourself might leave you disconnected from support when you need it. Externally, quiet distance in Card 8 (External Environment) gives you space to think while triggering subtle fear of invisibility in Card 2 (Challenge).",
+    "cross_talks": [
+      "Use deliberate reflection purposefully via Card 7 (Advice) while keeping practical engagement anchored in Card 3 (Need to Focus On) so inner wisdom illuminates Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "10",
+    "card_name": "Wheel of Fortune",
+    "hopes_and_fears": "You ardently hope for a sudden lucky break, fated upswing, and effortless timing that lifts you out of struggle; simultaneously, you fear being powerless at the mercy of random fate, sudden reversals, or watching good fortune spin away just as quickly around Card 1.",
+    "mechanics": "Internally, part of you longs for destiny to intervene and turn the tide in your favor, while your need for control dreads volatility you cannot predict or steer. Externally, rapid shifts in Card 8 (External Environment) heighten both excitement over emerging openings and anxiety over instability in Card 2 (Challenge).",
+    "cross_talks": [
+      "Stay nimble and step onto moving opportunities via Card 7 (Advice) and Card 6 (Near Future) while anchoring tangible execution in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "11",
+    "card_name": "Justice",
+    "hopes_and_fears": "You deeply hope for absolute fairness, objective vindication, balanced karmic scales, and truth triumphing cleanly over spin; simultaneously, you fear harsh judgment, unintended consequences catching up with you, or unfair rulings around Card 1.",
+    "mechanics": "Internally, your conscience longs for clean resolution where integrity is rewarded, yet rigorous self-scrutiny triggers fear that any past misstep or overlooked detail will be weighed strictly against you. Externally, formal scrutiny or accountability in Card 8 (External Environment) sharpens focus on contracts and truth in Card 2 (Challenge).",
+    "cross_talks": [
+      "Operate with documented precision and clean accountability via Card 7 (Advice), compare Card 4 (Your Past / Leaving) with Card 10 (Potential Outcome), and rely on ethical footing in Card 5 (Strengths)."
+    ]
+  },
+  {
+    "card_number": "12",
+    "card_name": "The Hanged Man",
+    "hopes_and_fears": "You secretly hope that surrendering futile effort and shifting perspective will unlock a profound breakthrough without exhausting struggle; simultaneously, you fear endless limbo, wasted time, helplessness, or making a sacrifice that yields nothing around Card 1.",
+    "mechanics": "Internally, your deeper wisdom knows forcing outcomes is counterproductive, yet your ego panics whenever forward motion pauses and equates stillness with stagnation. Externally, delays or counter-intuitive dynamics in Card 8 (External Environment) test your patience and aggravate frustration in Card 2 (Challenge).",
+    "cross_talks": [
+      "Embrace intentional strategic surrender in Card 7 (Advice), recalibrate priorities via Card 3 (Need to Focus On), and watch suspended energy release into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "13",
+    "card_name": "Death",
+    "hopes_and_fears": "You deeply hope for total, irreversible liberation from an exhausted chapter—shedding dead weight cleanly so genuine rebirth can begin; simultaneously, you fear grief, loss of familiar identity, painful endings, or stepping into the void before the new form appears around Card 1.",
+    "mechanics": "Internally, your soul knows an old skin must die for growth to continue, yet survival attachment clings to familiar structures even after they have stopped nourishing you. Externally, structural endings in Card 8 (External Environment) accelerate transition while triggering resistance in Card 2 (Challenge).",
+    "cross_talks": [
+      "Make clean cuts consciously via Card 7 (Advice), confirm what closes permanently in Card 4 (Your Past / Leaving), and welcome renewal rising in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "14",
+    "card_name": "Temperance",
+    "hopes_and_fears": "You ardently hope for deep inner peace, harmonious healing, balanced pacing, and seamless integration of competing priorities; simultaneously, you fear moving too slowly, lukewarm compromise, or losing passionate edge in the name of moderation around Card 1.",
+    "mechanics": "Internally, your nervous system craves steady equilibrium after extremes, yet impatient drive worries that measured calibration takes too long when you want immediate results. Externally, diplomatic dynamics in Card 8 (External Environment) invite steady middle-path progress while testing patience in Card 2 (Challenge).",
+    "cross_talks": [
+      "Pace your rhythm deliberately via Card 7 (Advice) and Card 3 (Need to Focus On) while leaning on natural poise in Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "15",
+    "card_name": "The Devil",
+    "hopes_and_fears": "You secretly hope for raw material power, intoxicating success, or breaking free completely from unhealthy hooks; simultaneously, you fear entrapment, addiction, toxic bargains, scarcity panic, or being controlled by shadow impulses or manipulative people around Card 1.",
+    "mechanics": "Internally, your psyche wrestles with intense ambition or attachment versus dread of losing autonomy—often staying chained to draining habits out of fear of scarcity even when the collar is loose. Externally, tempting shortcuts or controlling gatekeepers in Card 8 (External Environment) hook straight into this tension in Card 2 (Challenge).",
+    "cross_talks": [
+      "Reclaim unshakeable sovereignty via Card 7 (Advice), anchor clean boundaries in Card 3 (Need to Focus On), and verify liberation by Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "16",
+    "card_name": "The Tower",
+    "hopes_and_fears": "You quietly hope for a lightning-bolt breakthrough that blows apart suffocating facades and frees you overnight; simultaneously, you fear sudden catastrophe, public collapse, shocking betrayal, or losing everything you built around Card 1.",
+    "mechanics": "Internally, part of you longs for total honesty to shatter unsustainable tension, while primal survival dread braces against sudden upheaval and loss of control. Externally, volatile shake-ups in Card 8 (External Environment) amplify anxiety in Card 2 (Challenge) until you realize only weak structures fall.",
+    "cross_talks": [
+      "Rely on your authentic bedrock assets in Card 5 (Strengths), drop false facades proactively via Card 7 (Advice), and rebuild solidly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "17",
+    "card_name": "The Star",
+    "hopes_and_fears": "You deeply hope for pure healing, renewed faith, open-hearted authenticity, and clear guiding alignment after past storms; simultaneously, you fear naive optimism, getting your hopes up only to be disappointed again, or exposing your unguarded vulnerability around Card 1.",
+    "mechanics": "Internally, your spirit longs to trust the future unconditionally, yet scar tissue from earlier letdowns whispers that unguarded hope invites pain. Externally, supportive goodwill in Card 8 (External Environment) encourages openness while testing lingering guardedness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Anchor hopeful vision into concrete daily steps via Card 3 (Need to Focus On) and transparent authenticity in Card 7 (Advice) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "18",
+    "card_name": "The Moon",
+    "hopes_and_fears": "You secretly hope that deep intuition, creative imagination, and hidden mysteries will reveal magical answers; simultaneously, you fear deception, confusion, losing your footing in the dark, or being betrayed by unseen threats around Card 1.",
+    "mechanics": "Internally, heightened sensitivity and vivid subconscious imagery stir both creative inspiration and primal dread of the unknown, making it hard to separate gut truth from anxiety. Externally, foggy signals in Card 8 (External Environment) feed worst-case imagination in Card 2 (Challenge).",
+    "cross_talks": [
+      "Ground yourself in verifiable facts via Card 3 (Need to Focus On) and calm, unhurried discernment in Card 7 (Advice) until daylight returns in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "19",
+    "card_name": "The Sun",
+    "hopes_and_fears": "You ardently hope for radiant triumph, joyful clarity, warm public recognition, and effortless vitality in full daylight; simultaneously, you fear extreme visibility, exposure without shadows to hide behind, over-exposure, or falling short once everyone is watching around Card 1.",
+    "mechanics": "Internally, your heart craves unapologetic joy and vindication, yet conditioned modesty or imposter anxiety flinches slightly when the spotlight turns fully onto you. Externally, bright recognition in Card 8 (External Environment) invites you forward while testing comfort with visibility in Card 2 (Challenge).",
+    "cross_talks": [
+      "Step boldly into daylight via Card 7 (Advice), channel bright momentum into Card 3 (Need to Focus On), and claim joyful fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "20",
+    "card_name": "Judgement",
+    "hopes_and_fears": "You deeply hope for definitive absolution, true resurrection, answering your highest calling, and stepping permanently into an upgraded life; simultaneously, you fear final reckoning, harsh evaluation of past choices, or failing to rise when the trumpet sounds around Card 1.",
+    "mechanics": "Internally, your soul yearns to shed old smallness and be reborn clean, yet lingering self-judgment dreads accountability for past chapters. Externally, watershed evaluations in Card 8 (External Environment) press you toward decisive transformation in Card 2 (Challenge).",
+    "cross_talks": [
+      "Forgive and close the past cleanly in Card 4 (Your Past / Leaving), answer your upgraded standard via Card 7 (Advice), and step into rebirth in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "21",
+    "card_name": "The World",
+    "hopes_and_fears": "You ardently hope for triumphant completion, earned mastery, harmonious closure, and stepping across into global/expansive fulfillment; simultaneously, you fear finishing a major chapter without knowing what comes next, anti-climax, or leaving loose ends unintegrated around Card 1.",
+    "mechanics": "Internally, you long to see every hard-earned lesson lock together into wholeness, yet standing at the threshold of graduation triggers subtle vertigo over outgrowing familiar identity. Externally, expansive horizons in Card 8 (External Environment) affirm your readiness while challenging you to close open loops in Card 2 (Challenge).",
+    "cross_talks": [
+      "Complete remaining obligations cleanly via Card 7 (Advice), leverage whole-cycle mastery from Card 5 (Strengths) across Card 3 (Need to Focus On), and seal lasting fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Wands",
+    "card_name": "Ace of Wands",
+    "hopes_and_fears": "You deeply hope for a lightning-strike creative breakthrough—an electrifying fresh start, bold inspiration, and the raw vitality to launch something original from zero; simultaneously, you fear false starts, burning out after an initial burst of excitement, or lacking the stamina and backing to sustain the spark once ignited around Card 1 (Current Situation).",
+    "mechanics": "Internally, your nervous system craves the rush of raw ignition and creative freedom while privately dreading the vulnerability of putting an untested idea into the world without guarantees. Externally, fresh openings in Card 8 (External Environment) excite your ambition yet trigger hesitation in Card 2 (Challenge) if you worry that jumping in too fast will leave you exposed without a finished blueprint.",
+    "cross_talks": [
+      "Strike the match decisively via Card 7 (Advice) while anchoring raw fire into concrete daily structure through Card 3 (Need to Focus On) so initial passion scales cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Wands",
+    "card_name": "Two of Wands",
+    "hopes_and_fears": "You secretly hope to step off the familiar balcony onto a much larger stage—expanding your reach, executing a bold macro-level blueprint, and claiming wider territory; simultaneously, you fear leaving the safety of what you already control, miscalculating long-range risks, or getting stranded in unfamiliar terrain around Card 1.",
+    "mechanics": "Internally, your visionary spirit outgrows local boundaries and hungers for scale, yet survival caution clings to the globe already in your hand because familiar limits feel safe even when they feel small. Externally, expansion opportunities in Card 8 (External Environment) press you toward a pivotal choice, magnifying indecision in Card 2 (Challenge) until you commit to stepping across the threshold.",
+    "cross_talks": [
+      "Adopt a macro strategic posture in Card 7 (Advice), verify which local perimeter has expired in Card 4 (Your Past / Leaving), and rely on proven assets in Card 5 (Strengths) as your expansion builds toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Wands",
+    "card_name": "Three of Wands",
+    "hopes_and_fears": "You ardently hope that the ships you already launched will return laden with tangible success—validating your foresight, expanding your enterprise, and proving your groundwork paid off; simultaneously, you fear waiting endlessly on an empty horizon, misjudging distant partners, or having incoming demand overwhelm your current bandwidth around Card 1.",
+    "mechanics": "Internally, your psyche oscillates between confident anticipation and restless impatience during the gap between planting effort and receiving visible returns. Externally, scaling pipelines in Card 8 (External Environment) test whether you can hold steady without micromanaging or panicking over delays in Card 2 (Challenge).",
+    "cross_talks": [
+      "Prepare operational bandwidth via Card 3 (Need to Focus On) and adopt an enterprise-ready posture in Card 7 (Advice) so incoming momentum docks smoothly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Wands",
+    "card_name": "Four of Wands",
+    "hopes_and_fears": "You deeply hope to lock in a rock-solid foundation, reach a joyful milestone, and celebrate shared stability with loyal allies who genuinely have your back; simultaneously, you fear letting your guard down too early, domestic or team instability, or discovering that hard-won peace is only temporary around Card 1.",
+    "mechanics": "Internally, your spirit longs to exhale, feel safe in your base, and savor real progress, yet hyper-vigilant conditioning whispers that celebrating before the entire war is won invites sudden disruption. Externally, cohesive community dynamics in Card 8 (External Environment) invite warmth and belonging while testing hidden guardedness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Anchor your base and honor milestones via Card 7 (Advice), lean on trusted allies in Card 5 (Strengths), and use this secure checkpoint to launch Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Wands",
+    "card_name": "Five of Wands",
+    "hopes_and_fears": "You quietly hope to prove your mettle in a competitive arena—sharpening your ideas through spirited debate and emerging clearly ahead of crowded rivals; simultaneously, you fear chaotic conflict, being drowned out by louder egos, endless friction without resolution, or losing your cool in petty fights around Card 1.",
+    "mechanics": "Internally, your competitive fire wants to test itself and claim rightful space, yet your nervous system dreads disorganized static that wastes energy without moving the needle. Externally, sparring agendas in Card 8 (External Environment) hook directly into this tension, aggravating scatter or defensiveness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Engage constructively without ego reactivity in Card 7 (Advice), lock your focus strictly onto Card 3 (Need to Focus On), and use your core strategic leverage from Card 5 (Strengths) to rise above noise by Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Wands",
+    "card_name": "Six of Wands",
+    "hopes_and_fears": "You fiercely hope for undeniable public victory, visible acclaim, respected leadership, and open validation after uphill battles; simultaneously, you fear public embarrassment, imposter syndrome in the spotlight, envy from peers, or falling off the pedestal once eyes are on you around Card 1.",
+    "mechanics": "Internally, your ambition craves recognition and vindication, yet conditioned modesty or fear of tall-poppy backlash triggers subtle anxiety the moment visibility rises. Externally, validating audiences in Card 8 (External Environment) offer momentum while testing whether you own your authority or shrink in Card 2 (Challenge).",
+    "cross_talks": [
+      "Step unapologetically into visible leadership via Card 7 (Advice) while keeping daily execution grounded in Card 3 (Need to Focus On) so public recognition matures into lasting authority in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Wands",
+    "card_name": "Seven of Wands",
+    "hopes_and_fears": "You strongly hope to hold the high ground, defend your hard-won territory, and prove your resilience under pressure without surrendering an inch; simultaneously, you fear being outnumbered, constantly having to fight off critics, exhausting your stamina on defense, or losing ground you worked relentlessly to claim around Card 1.",
+    "mechanics": "Internally, fierce pride and conviction keep your backbone straight, yet chronic defensive vigilance creates secret fatigue and suspicion that everyone climbing the hill is a threat. Externally, territorial pushback in Card 8 (External Environment) amplifies pressure in Card 2 (Challenge) unless you distinguish genuine threats from minor noise.",
+    "cross_talks": [
+      "Hold firm boundaries with calm conviction via Card 7 (Advice), rely on proven stamina in Card 5 (Strengths), and keep focus aimed at Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Wands",
+    "card_name": "Eight of Wands",
+    "hopes_and_fears": "You ardently hope for rapid-fire breakthroughs—cleared bottlenecks, instant green lights, swift travel, and effortless velocity carrying everything across the finish line at once; simultaneously, you fear things moving too fast to steer, missing critical details in the rush, or sudden last-minute delays derailing momentum around Card 1.",
+    "mechanics": "Internally, your drive hates sluggish waiting and craves immediate traction, yet high-speed acceleration triggers underlying anxiety about losing control over the landing. Externally, fast-moving communications in Card 8 (External Environment) heighten excitement while penalizing hesitation in Card 2 (Challenge).",
+    "cross_talks": [
+      "Match rapid openings with decisive, aimed execution in Card 7 (Advice) and Card 3 (Need to Focus On) so high-velocity momentum lands cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Wands",
+    "card_name": "Nine of Wands",
+    "hopes_and_fears": "You deeply hope that your battle-tested grit will carry you safely across the final threshold—proving that every scar and late night was worth the endurance; simultaneously, you fear running completely out of gas at the 90% mark, getting blindsided one more time, or remaining trapped in permanent hyper-vigilance around Card 1.",
+    "mechanics": "Internally, deep stubborn resilience refuses to quit, yet accumulated battle fatigue breeds guarded paranoia that braces for impact even when danger is passing. Externally, late-stage scrutiny in Card 8 (External Environment) tests whether you pace wisely or burn out in Card 2 (Challenge).",
+    "cross_talks": [
+      "Release completed battles in Card 4 (Your Past / Leaving), pace remaining stamina consciously via Card 7 (Advice), and draw on core staying power in Card 5 (Strengths) all the way into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Wands",
+    "card_name": "Ten of Wands",
+    "hopes_and_fears": "You secretly hope to carry every responsibility across the finish line intact—proving your unmatched reliability, work ethic, and capacity to handle massive volume; simultaneously, you fear collapsing under crushing overload, losing sight of your true vision beneath endless chores, or realizing nobody will step in to share the weight around Card 1.",
+    "mechanics": "Internally, pride in being the indispensable workhorse collides with deep exhaustion and resentment over carrying burdens that aren't yours. Externally, piling demands in Card 8 (External Environment) exploit difficulty saying no, inflating overwhelm in Card 2 (Challenge).",
+    "cross_talks": [
+      "Practice ruthless triage and delegation via Card 7 (Advice), drop expired obligations noted in Card 4 (Your Past / Leaving), and protect bandwidth for Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Wands",
+    "card_name": "Page of Wands",
+    "hopes_and_fears": "You quietly hope for fresh creative freedom, playful experimentation, inspiring news, and permission to explore exciting new ideas without heavy expectations; simultaneously, you fear not being taken seriously, looking amateurish, scattering energy across unfinished sparks, or lacking disciplined follow-through around Card 1.",
+    "mechanics": "Internally, your inner creative explorer longs to play and discover, while harsh inner perfectionism worries that unpolished enthusiasm looks naive. Externally, lively leads in Card 8 (External Environment) spark excitement while testing grounding in Card 2 (Challenge).",
+    "cross_talks": [
+      "Embrace curious experimentation in Card 7 (Advice) while anchoring early sparks with steady structure in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Wands",
+    "card_name": "Knight of Wands",
+    "hopes_and_fears": "You fiercely hope to charge ahead with fearless passion, charismatic boldness, and unstoppable kinetic momentum—smashing through stagnation in one daring leap; simultaneously, you fear impulsive recklessness, burning bridges through impatience, or flaming out before building lasting stability around Card 1.",
+    "mechanics": "Internally, your spirit craves dramatic breakthrough and hates lukewarm caution, yet a quieter voice worries that charging at full throttle leaves blind spots unguarded. Externally, bold fast-movers in Card 8 (External Environment) mirror your urgency while testing steering control in Card 2 (Challenge).",
+    "cross_talks": [
+      "Channel daring energy accurately via Card 7 (Advice) and Card 3 (Need to Focus On) while leaning on core stability in Card 5 (Strengths) so rapid momentum lands solidly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Wands",
+    "card_name": "Queen of Wands",
+    "hopes_and_fears": "You ardently hope to embody radiant self-assurance, magnetic authority, creative warmth, and unapologetic independence in full command of your domain; simultaneously, you fear triggering jealousy or intimidation in others, being labeled \"too much,\" or having to dim your light to preserve peace around Card 1.",
+    "mechanics": "Internally, sovereign self-belief wants to shine effortlessly without apology, yet old relational conditioning whispers that standing in full charisma invites backlash or isolation. Externally, vibrant dynamics in Card 8 (External Environment) call forth your presence while testing boundary poise in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lead with sovereign warmth and clear self-respect via Card 7 (Advice), draw on authentic strengths in Card 5 (Strengths), and carry magnetic authority into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Wands",
+    "card_name": "King of Wands",
+    "hopes_and_fears": "You deeply hope to step into commanding visionary leadership—shaping bold enterprise strategy, inspiring loyalty, and executing transformative impact at scale; simultaneously, you fear overreaching, bearing ultimate accountability when stakes are high, or becoming domineering and impatient when others move too slowly around Card 1.",
+    "mechanics": "Internally, your highest ambition aspires to executive mastery and fearless authorship, while quiet self-scrutiny weighs the pressure of owning every outcome at the helm. Externally, high-impact arenas in Card 8 (External Environment) demand decisive leadership while challenging reactive impatience in Card 2 (Challenge).",
+    "cross_talks": [
+      "Step boldly to the helm with strategic discipline via Card 7 (Advice), anchor vision in daily execution through Card 3 (Need to Focus On), and cement lasting authority in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Swords",
+    "card_name": "Ace of Swords",
+    "hopes_and_fears": "You deeply hope for a razor-sharp intellectual breakthrough—a clean, undeniable realization or decisive conversation that slices straight through fog, confusion, and ambiguity around Card 1 (Current Situation); simultaneously, you fear the sharp, irreversible fallout of unvarnished truth—worrying that cutting away illusions will sever attachments, trigger blunt conflict, or expose a reality you cannot unsee.",
+    "mechanics": "Internally, your intellect craves absolute clarity and hates living inside polite double-speak, yet your nervous system braces against the clean severing that true clarity demands. Externally, blunt candor or binary ultimatums in Card 8 (External Environment) mirror this exact tension, sharpening hesitation in Card 2 (Challenge) until you decide whether you value clean truth over comfortable fog.",
+    "cross_talks": [
+      "Match this mental sharpness with concise, surgical honesty via Card 7 (Advice) while anchoring execution in Card 3 (Need to Focus On) so clear truth opens solid ground in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Swords",
+    "card_name": "Two of Swords",
+    "hopes_and_fears": "You quietly hope to maintain a calm, protected stalemate—preserving inner peace, avoiding messy confrontation, and delaying an irreversible choice until missing facts magically appear; simultaneously, you fear choosing the wrong door once the blindfold comes off, betraying one loyalty to honor another, or staying trapped in deadlocked paralysis around Card 1.",
+    "mechanics": "Internally, crossing your arms over your heart feels like safe emotional neutrality, yet prolonged suppression of intuition turns a temporary tactical truce into exhausting indecision. Externally, guarded stalemates or non-committal gatekeepers in Card 8 (External Environment) reinforce your reluctance to commit, inflating gridlock in Card 2 (Challenge).",
+    "cross_talks": [
+      "Hold composed boundaries without permanent avoidance via Card 7 (Advice), gather missing data safely through Card 3 (Need to Focus On), and trace how balanced discernment resolves the deadlock by Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Swords",
+    "card_name": "Three of Swords",
+    "hopes_and_fears": "You secretly hope to finally release pent-up sorrow—clearing the air through honest grieving so an old wound stops festering beneath Card 1; simultaneously, you fear acute heartbreak, betrayal, painful rejection, or having your worst suspicions confirmed out loud in front of everyone.",
+    "mechanics": "Internally, part of your psyche knows that piercing an illusion drains toxic pressure immediately, while primal emotional self-protection dreads the sharp sting of disappointment or separation. Externally, raw disclosures or critical feedback in Card 8 (External Environment) hook directly into scar tissue, intensifying defensiveness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Confront painful reality honestly without closing your heart in Card 7 (Advice), lean on proven survival resilience in Card 5 (Strengths), and confirm what stays permanently closed in Card 4 (Your Past / Leaving) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Swords",
+    "card_name": "Four of Swords",
+    "hopes_and_fears": "You ardently hope for deep, uninterrupted cognitive sanctuary—laying down your weapons, silencing urgent alarms, and giving an exhausted mind genuine stillness to recover around Card 1; simultaneously, you fear falling behind while resting, losing competitive momentum during a timeout, or discovering that quiet stillness forces you to face uncomfortable thoughts you stayed busy to outrun.",
+    "mechanics": "Internally, battle fatigue begs for horizontal rest and nervous-system reset, yet hyper-vigilant conditioning equates slowing down with vulnerability or laziness. Externally, paused negotiations or quiet social distance in Card 8 (External Environment) test whether you receive sanctuary gratefully or fret anxiously in Card 2 (Challenge).",
+    "cross_talks": [
+      "Honor mandatory mental recovery without guilt via Card 7 (Advice), consolidate lessons from Card 4 (Your Past / Leaving), and re-enter Card 3 (Need to Focus On) refreshed for Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Swords",
+    "card_name": "Five of Swords",
+    "hopes_and_fears": "You fiercely hope to outmaneuver hostile players—claiming decisive strategic advantage and proving nobody can bully or outsmart you around Card 1; simultaneously, you fear being dragged into dirty, bad-faith ego battles, suffering public humiliation, or winning a hollow victory that leaves behind scorched earth and broken trust.",
+    "mechanics": "Internally, protective pride refuses to look weak or naive when challenged, yet a deeper strategic instinct warns that fighting rigged battles drains your best energy for zero real return. Externally, cutthroat politics or manipulative rhetoric in Card 8 (External Environment) provoke reactive defensiveness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Disengage tactically from zero-sum brawls via Card 7 (Advice), protect core leverage using Card 5 (Strengths), and focus strictly on constructive building in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Swords",
+    "card_name": "Six of Swords",
+    "hopes_and_fears": "You deeply hope for calm, steady passage out of turbulent waters—leaving exhausting drama, mental static, and conflict safely behind on the far shore of Card 1; simultaneously, you fear the grief of departure, stepping into unfamiliar, unexciting territory, or realizing you are still carrying heavy emotional baggage inside the boat.",
+    "mechanics": "Internally, your nervous system yearns for peaceful, rational ground after prolonged strain, yet leaving familiar turmoil triggers quiet sorrow over unfinished business. Externally, organizational transitions or departing allies in Card 8 (External Environment) accelerate relocation while testing attachment in Card 2 (Challenge).",
+    "cross_talks": [
+      "Keep your gaze fixed forward rather than looking back at Card 4 (Your Past / Leaving), steer calmly via Card 7 (Advice), and track your arrival onto stable footing in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Swords",
+    "card_name": "Seven of Swords",
+    "hopes_and_fears": "You secretly hope to outsmart rigid obstacles quietly—using clever strategy, discretion, and asymmetric leverage to slip past traps around Card 1 without exhausting frontal battles; simultaneously, you fear being deceived, stabbed in the back, having confidential plans leaked, or feeling forced to operate guardedly because nobody in the room can be trusted fully.",
+    "mechanics": "Internally, sharp tactical intelligence enjoys solving puzzles cleanly behind the scenes, yet chronic suspicion creates isolating hyper-vigilance where you constantly scan for hidden knives. Externally, opaque agendas or selective disclosures in Card 8 (External Environment) amplify distrust in Card 2 (Challenge).",
+    "cross_talks": [
+      "Practice smart operational security and audit fine print via Card 7 (Advice), anchor verification in Card 3 (Need to Focus On), and rely on analytical discernment in Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Swords",
+    "card_name": "Eight of Swords",
+    "hopes_and_fears": "You quietly hope to find a clear escape route out of suffocating rules, overthinking loops, or limiting circumstances around Card 1; simultaneously, you fear being trapped with zero viable options, making a move that triggers harsh consequences, or discovering that the walls keeping you boxed in are self-imposed.",
+    "mechanics": "Internally, anxiety weaves elaborate worst-case scenarios that tighten a mental blindfold, paralyzing action even when solid ground sits two steps ahead. Externally, bureaucratic red tape or pessimistic consensus in Card 8 (External Environment) reinforces feelings of helplessness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Pull off the blindfold and reality-test every perceived barrier via Card 7 (Advice), lean on real-world tools in Card 5 (Strengths), and direct your first free steps into Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Swords",
+    "card_name": "Nine of Swords",
+    "hopes_and_fears": "You ardently hope to wake up from chronic dread—silencing racing 3:00 AM worry loops, resolving lingering guilt, and finding solid reassurance around Card 1; simultaneously, you fear catastrophic failure, public exposure of mistakes, sleepless ruin, or having your darkest subconscious anxieties materialize in waking life.",
+    "mechanics": "Internally, an overactive analytical mind treats imagined nightmares as statistical certainties, flooding your nervous system with stress hormones while you sit alone in the dark. Externally, high-pressure deadlines or anxious stakeholders in Card 8 (External Environment) feed worst-case projection in Card 2 (Challenge).",
+    "cross_talks": [
+      "Drag phantom fears into bright daylight via Card 7 (Advice), compare this anxious mirror directly against the far calmer reality shown in Card 10 (Potential Outcome), and anchor daily action in Card 3 (Need to Focus On)."
+    ]
+  },
+  {
+    "card_number": "Ten of Swords",
+    "card_name": "Ten of Swords",
+    "hopes_and_fears": "You secretly hope for absolute finality—hitting total closure on a draining struggle so the suspense ends and dawn can break cleanly over Card 1; simultaneously, you fear complete collapse, devastating betrayal, rock-bottom defeat, or discovering that everything you invested was pinned down permanently.",
+    "mechanics": "Internally, part of your psyche craves the strange relief of zero-point liberation where nothing worse can happen, while survival instinct braces against painful endings. Externally, abrupt cancellations or collapsing structures in Card 8 (External Environment) heighten dread in Card 2 (Challenge) until you see the sunrise behind the dark sky.",
+    "cross_talks": [
+      "Accept complete closure without clinging via Card 7 (Advice), confirm what stays permanently buried in Card 4 (Your Past / Leaving), and orient upward toward clean rebirth in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Swords",
+    "card_name": "Page of Swords",
+    "hopes_and_fears": "You quietly hope to uncover crucial intelligence—asking sharp questions, spotting hidden clues, and staying intellectually agile around Card 1; simultaneously, you fear harsh scrutiny, gossip, verbal missteps, being caught unprepared during cross-examination, or spiraling into scattered, suspicious over-monitoring.",
+    "mechanics": "Internally, alert curiosity loves investigating angles and learning fast, yet nervous vigilance worries about missing a critical detail or saying too much too soon. Externally, fact-checkers, blunt feedback, or chatty observers in Card 8 (External Environment) sharpen performance anxiety in Card 2 (Challenge).",
+    "cross_talks": [
+      "Verify every detail thoroughly and communicate concisely via Card 7 (Advice), channel gathered facts into Card 3 (Need to Focus On), and leverage analytical agility from Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Swords",
+    "card_name": "Knight of Swords",
+    "hopes_and_fears": "You fiercely hope to slice straight through red tape and hesitation—voicing your truth boldly and charging to rapid intellectual victory around Card 1; simultaneously, you fear speaking too bluntly, triggering unnecessary collateral damage, rushing into blind spots, or colliding head-on with ruthless opposition.",
+    "mechanics": "Internally, cold logical conviction hates slow bureaucracy and urges immediate verbal strike, while a quieter check warns against recklessness at full speed. Externally, impatient, combative debaters in Card 8 (External Environment) provoke sharp reactivity in Card 2 (Challenge).",
+    "cross_talks": [
+      "Aim sharp communication accurately via Card 7 (Advice) and Card 3 (Need to Focus On) while anchoring poise in Card 5 (Strengths) so rapid breakthroughs land cleanly in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Swords",
+    "card_name": "Queen of Swords",
+    "hopes_and_fears": "You ardently hope to stand in unshakeable discernment and sovereign self-respect—enforcing crystal-clear boundaries around Card 1 without guilt or emotional manipulation; simultaneously, you fear becoming hardened, overly cynical, emotionally isolated, or perceived as cold and unapproachable when you refuse to lower your standards.",
+    "mechanics": "Internally, hard-earned wisdom values truth and self-protection above people-pleasing, yet a tender undercurrent wonders whether sharp boundaries keep genuine warmth outside the gate too. Externally, unsentimental evaluators in Card 8 (External Environment) mirror your strict standards while testing relational softness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Stand firmly in sovereign self-respect with calm grace via Card 7 (Advice), rely on clear discernment in Card 5 (Strengths), and maintain clean standards across Card 3 (Need to Focus On) into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Swords",
+    "card_name": "King of Swords",
+    "hopes_and_fears": "You deeply hope to command the entire situation with impartial logic, unassailable ethical authority, and airtight structural order around Card 1; simultaneously, you fear cold institutional judgment, rigid legal or contractual traps, suppressing authentic emotion completely, or bearing solitary responsibility for high-stakes rulings.",
+    "mechanics": "Internally, your highest intellect aspires to grandmaster objectivity and principled fairness, while quiet human vulnerability dreads detached severity or unforgiving accountability. Externally, formal authorities or strict compliance frameworks in Card 8 (External Environment) demand documented rigor in Card 2 (Challenge).",
+    "cross_talks": [
+      "Govern with documented precision and ethical clarity via Card 7 (Advice), align strategic execution with Card 3 (Need to Focus On) and Card 5 (Strengths), and cement durable order in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Cups",
+    "card_name": "Ace of Cups",
+    "hopes_and_fears": "You deeply hope for pure emotional renewal—an overflowing wellspring of unguarded affection, creative grace, spiritual healing, and a fresh heart-led beginning around Card 1 (Current Situation); simultaneously, you fear dropping your emotional armor only to be disappointed again, exposing tender vulnerability to someone unready to receive it, or letting intense feelings sweep away rational boundaries.",
+    "mechanics": "Internally, your heart yearns to trust, soften, and feel deeply without self-protective numbness, yet scar tissue from past letdowns keeps your nervous system braced against unguarded openness. Externally, warm goodwill or sincere invitations in Card 8 (External Environment) invite you to open your palm while triggering subtle self-protection in Card 2 (Challenge) until you ground receptivity in healthy discernment.",
+    "cross_talks": [
+      "Welcome sincere openings with calm, grounded receptivity via Card 7 (Advice) while anchoring early emotional flow into concrete daily structure through Card 3 (Need to Focus On).",
+      "Trace how heart-led renewal matures into lasting fulfillment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Cups",
+    "card_name": "Two of Cups",
+    "hopes_and_fears": "You ardently hope for balanced one-on-one union—eye-to-eye reciprocity, mutual emotional safety, seamless partnership, and meeting a counterpart who invests just as wholeheartedly as you do around Card 1; simultaneously, you fear unequal give-and-take, losing your individual autonomy inside a bond, relational rejection, or discovering that apparent harmony masks hidden asymmetry.",
+    "mechanics": "Internally, your psyche craves true peer-level alliance where you no longer carry the emotional load solo, yet survival vigilance scans closely for signs of over-giving or dependency. Externally, cooperative mirrors in Card 8 (External Environment) highlight opportunities for mutual alignment while testing trust in Card 2 (Challenge).",
+    "cross_talks": [
+      "Prioritize transparent, equal reciprocity via Card 7 (Advice), lean on existing relational strengths in Card 5 (Strengths), and watch how mutual alignment anchors durable harmony in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Cups",
+    "card_name": "Three of Cups",
+    "hopes_and_fears": "You deeply hope for joyful community belonging—warm camaraderie, shared celebration, creative synergy with loyal allies, and feeling genuinely supported by your circle around Card 1; simultaneously, you fear social exclusion, third-party interference, superficial fair-weather friends, or getting pulled off-track by celebratory distractions when focus is critical.",
+    "mechanics": "Internally, your spirit longs to share wins and burdens openly with a trusted tribe rather than grinding in isolation, yet quiet self-protection wonders who remains loyal when the party ends. Externally, uplifting group dynamics in Card 8 (External Environment) offer genuine support while testing healthy focus in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lean into genuine community warmth via Card 7 (Advice) while keeping personal execution anchored in Card 3 (Need to Focus On) so social synergy reinforces real progress toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Cups",
+    "card_name": "Four of Cups",
+    "hopes_and_fears": "You secretly hope to protect your emotional peace through selective withdrawal—refusing mediocre compromises and holding out for something that truly stirs your soul around Card 1; simultaneously, you fear slipping into numb apathy, missing a quiet blessing sitting right beside you because your gaze is locked inward, or discovering that nothing external excites you anymore.",
+    "mechanics": "Internally, mature emotional discernment can blur subtly into protective detachment or sulking over past disappointments, narrowing your peripheral vision. Externally, lukewarm dynamics in Card 8 (External Environment) reinforce inward retreat and magnify stagnation in Card 2 (Challenge) until you lift your eyes consciously.",
+    "cross_talks": [
+      "Audit overlooked opportunities with fresh eyes via Card 7 (Advice), release stale disappointments in Card 4 (Your Past / Leaving), and realign daily focus through Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Cups",
+    "card_name": "Five of Cups",
+    "hopes_and_fears": "You quietly hope to grieve honestly, salvage what still stands intact, and cross the bridge toward emotional healing after disappointment around Card 1; simultaneously, you fear irreversible loss, drowning in lingering regret over spilled expectations, repeating painful mistakes, or being left empty-handed with nothing worth building upon.",
+    "mechanics": "Internally, your heart wrestles between processing real sorrow cleanly and fixating obsessively on the three spilled cups at your feet while ignoring the two upright cups behind you. Externally, regret-heavy dynamics in Card 8 (External Environment) threaten to anchor you backward in Card 2 (Challenge) unless you pivot deliberately.",
+    "cross_talks": [
+      "Complete the mourning cycle and turn toward living assets via Card 7 (Advice), confirm what stays permanently behind in Card 4 (Your Past / Leaving), and lean directly on your intact strengths in Card 5 (Strengths) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Cups",
+    "card_name": "Six of Cups",
+    "hopes_and_fears": "You ardently hope for comforting reconciliation, simple unguarded joy, reconnecting with trusted roots, and feeling emotionally safe again around Card 1; simultaneously, you fear getting pulled backward into outdated childhood or relational roles, romanticizing a past that wasn't actually sustainable, or sacrificing adult boundaries for nostalgic warmth.",
+    "mechanics": "Internally, your inner child longs for uncomplicated kindness and familiar sanctuary after heavy adult friction, yet mature self-awareness warns against mistaking nostalgia for forward growth. Externally, returning allies or familiar ties in Card 8 (External Environment) test how cleanly you balance warmth with present-day standards in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lead with sincere goodwill while maintaining adult boundaries via Card 7 (Advice), verify what belongs strictly to Card 4 (Your Past / Leaving), and carry authentic warmth into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Cups",
+    "card_name": "Seven of Cups",
+    "hopes_and_fears": "You deeply hope that every glittering possibility is within reach—keeping multiple options open and dreaming without limits around Card 1; simultaneously, you fear choosing the wrong cup, discovering that seductive promises are empty illusions, or staying paralyzed by scattered daydreams while real opportunities slip away.",
+    "mechanics": "Internally, imaginative excitement loves exploring endless scenarios while quietly dreading the accountability and trade-offs that come with committing to one concrete path. Externally, mixed signals or glamorous pitches in Card 8 (External Environment) amplify confusion in Card 2 (Challenge) until you inspect what sits inside each cup.",
+    "cross_talks": [
+      "Strip away illusions ruthlessly via Card 7 (Advice) and apply the concrete filter of Card 3 (Need to Focus On) so grounded choice builds real substance in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Cups",
+    "card_name": "Eight of Cups",
+    "hopes_and_fears": "You secretly hope for the courage to walk away cleanly from an emotionally hollow situation—honoring your soul's hunger for deeper meaning beyond Card 1; simultaneously, you fear abandoning familiar security for an uncertain climb, hurting people you care about by leaving, or discovering that walking away feels lonely before new fulfillment appears.",
+    "mechanics": "Internally, quiet self-respect knows an old chapter has run dry, yet nostalgic guilt and fear of the unknown tug backward on your sleeve. Externally, detaching energy in Card 8 (External Environment) mirrors your inner readiness to leave while sharpening grief or hesitation in Card 2 (Challenge).",
+    "cross_talks": [
+      "Align with purposeful, drama-free detachment via Card 7 (Advice), confirm what is officially complete in Card 4 (Your Past / Leaving), and climb toward deeper alignment in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Cups",
+    "card_name": "Nine of Cups",
+    "hopes_and_fears": "You ardently hope for complete personal fulfillment—having your deepest wish granted, enjoying abundant comfort, and feeling genuinely proud and content around Card 1; simultaneously, you fear getting what you wished for only to feel unexpectedly hollow afterward, over-indulging into complacency, or having hard-won happiness snatched away.",
+    "mechanics": "Internally, your spirit craves tangible emotional satisfaction and permission to enjoy life without guilt, yet subtle survival superstition braces against feeling \"too comfortable.\" Externally, celebratory abundance in Card 8 (External Environment) invites gratitude while testing grounded discipline in Card 2 (Challenge).",
+    "cross_talks": [
+      "Anchor in self-sufficient gratitude via Card 7 (Advice) while keeping daily execution sharp in Card 3 (Need to Focus On) so present contentment matures into lasting joy in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Cups",
+    "card_name": "Ten of Cups",
+    "hopes_and_fears": "You deeply hope for lasting relational harmony, domestic peace, unconditional mutual support, and true emotional wholeness around Card 1; simultaneously, you fear family or group friction, chasing a picture-perfect ideal that masks unresolved tension, or losing personal space inside collective expectations.",
+    "mechanics": "Internally, your heart yearns for enduring sanctuary where everyone you care about thrives together, yet quiet realism checks whether peace is authentic rather than performative. Externally, supportive community or family bonds in Card 8 (External Environment) affirm collective alignment while testing honest boundaries in Card 2 (Challenge).",
+    "cross_talks": [
+      "Nurture core bonds consciously via Card 7 (Advice), leverage supportive allies in Card 5 (Strengths), and carry authentic harmony straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Cups",
+    "card_name": "Page of Cups",
+    "hopes_and_fears": "You quietly hope for gentle emotional renewal—receiving a sincere apology, an unexpected creative spark, or open-hearted connection around Card 1; simultaneously, you fear looking naive or overly sensitive, having tender vulnerability dismissed as immature, or trusting fragile intuition without practical proof.",
+    "mechanics": "Internally, imaginative openness and gut sensitivity want room to breathe without harsh self-criticism, while protective armor worries about emotional exposure. Externally, sincere messengers or creative nudges in Card 8 (External Environment) soften tension while testing grounded follow-through in Card 2 (Challenge).",
+    "cross_talks": [
+      "Receive subtle intuitive signals openly via Card 7 (Advice) while anchoring early sparks with steady practical structure in Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Cups",
+    "card_name": "Knight of Cups",
+    "hopes_and_fears": "You fiercely hope to follow your heart wholeheartedly—pursuing your deepest passion, artistic vision, or romantic ideal with poetic conviction around Card 1; simultaneously, you fear romanticizing illusions, getting swept away by intense emotion without practical grounding, or facing disillusionment when reality falls short of the ideal.",
+    "mechanics": "Internally, your spirit refuses cold, soulless routines and hungers for inspired devotion, yet a quieter anchor warns against promising or chasing more than real-world foundations can hold. Externally, expressive, persuasive advocates in Card 8 (External Environment) awaken passion while testing discernment in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lead with authentic passion while verifying practical substance via Card 7 (Advice), anchor execution in Card 3 (Need to Focus On), and carry inspired momentum into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Cups",
+    "card_name": "Queen of Cups",
+    "hopes_and_fears": "You deeply hope to trust your psychic intuition implicitly—holding serene emotional wisdom, compassionate poise, and effortless empathy around Card 1; simultaneously, you fear absorbing everyone else's emotional stress like a sponge, drowning in empathic overwhelm, or sacrificing your own needs while caring for others.",
+    "mechanics": "Internally, heightened emotional intelligence reads every unspoken undercurrent in the room, making firm energetic boundaries essential so compassion never turns into depletion. Externally, sensitive, perceptive dynamics in Card 8 (External Environment) call forth your nurturing wisdom while testing self-protection in Card 2 (Challenge).",
+    "cross_talks": [
+      "Hold compassionate space while protecting your energetic perimeter via Card 7 (Advice), rely on intuitive mastery in Card 5 (Strengths), and carry serene clarity into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Cups",
+    "card_name": "King of Cups",
+    "hopes_and_fears": "You ardently hope to master intense emotional currents with calm diplomatic authority—navigating high-stakes feelings around Card 1 with unshakeable poise and balanced heart-mind wisdom; simultaneously, you fear suppressing genuine vulnerability behind stoic control, feeling silently burdened by holding space for everyone else, or having hidden emotions erupt under pressure.",
+    "mechanics": "Internally, mature emotional leadership strives to stay steady in the storm without becoming detached or repressed, balancing authentic feeling with wise restraint. Externally, calm diplomatic expectations in Card 8 (External Environment) reward steady composure while testing emotional honesty in Card 2 (Challenge).",
+    "cross_talks": [
+      "Govern turbulent dynamics with balanced heart-mind equilibrium via Card 7 (Advice), align strategic execution with Card 3 (Need to Focus On) and Card 5 (Strengths), and guide the spread cleanly into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ace of Pentacles",
+    "card_name": "Ace of Pentacles",
+    "hopes_and_fears": "You deeply hope for tangible, verifiable material footing—a concrete seed investment, signed contract, lucrative role, physical health reset, or real-world asset that anchors Card 1 (Current Situation) in undeniable prosperity; simultaneously, you fear missing a rare golden window, lacking the startup capital or operational readiness to sustain the seed once planted, or watching a promising material opening slip through your fingers before you can lock it down.",
+    "mechanics": "Internally, your nervous system craves the calm certainty of something physical you can verify and hold in your palm, yet deep scarcity conditioning whispers that tangible abundance is scarce, fragile, or hard to capture without overextending. Externally, funded openings, practical resources, or bottom-line gatekeepers in Card 8 (External Environment) excite your pragmatism while triggering subtle hesitation in Card 2 (Challenge) if perfectionism stops you from planting a small seed today.",
+    "cross_talks": [
+      "Seize concrete openings immediately via Card 7 (Advice) while directing daily discipline in Card 3 (Need to Focus On) straight into cultivating the physical asset.",
+      "Rely on your proven practical foundation in Card 5 (Strengths), and trace how planting this tangible seed compounds into durable wealth and security in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Two of Pentacles",
+    "card_name": "Two of Pentacles",
+    "hopes_and_fears": "You ardently hope to juggle competing schedules, variable cash flows, and dual commitments with effortless rhythmic grace—keeping every critical plate spinning smoothly around Card 1; simultaneously, you fear dropping a vital financial or operational obligation, losing balance under sudden market shifts, or remaining trapped in endless reactive busywork without ever arriving at calm, grounded stability.",
+    "mechanics": "Internally, pride in your nimble adaptability collides with quiet physical and mental exhaustion over having to constantly recalibrate moving variables without a fixed safety net. Externally, shifting timelines, multi-tracked demands, or fluctuating budgets in Card 8 (External Environment) hook directly into this inner tension, magnifying overwhelm in Card 2 (Challenge) unless priorities are ranked ruthlessly.",
+    "cross_talks": [
+      "Practice agile prioritization and real-time budget/time management via Card 7 (Advice) while anchoring your core deliverable in Card 3 (Need to Focus On).",
+      "Confirm which chaotic habits stay behind in Card 4 (Your Past / Leaving) so fluid movement matures into steady stability in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Three of Pentacles",
+    "card_name": "Three of Pentacles",
+    "hopes_and_fears": "You deeply hope for skilled collaborative synergy—co-building master-level quality alongside respected specialists and having your craftsmanship formally recognized and compensated around Card 1; simultaneously, you fear being undervalued, underpaid, or micromanaged in group settings, clashing over quality standards, or discovering that relying on external partners slows down or dilutes your vision.",
+    "mechanics": "Internally, your desire for elite execution and peer respect wrestles with protective self-reliance born from past experiences of carrying uneven group workloads solo. Externally, structured team dynamics or specialist gatekeepers in Card 8 (External Environment) invite co-creation while testing trust, role clarity, and ego boundaries in Card 2 (Challenge).",
+    "cross_talks": [
+      "Step out of solo isolation and build collaboratively with clear written blueprints via Card 7 (Advice), leveraging existing network or credential assets in Card 5 (Strengths).",
+      "Anchor joint standards in Card 3 (Need to Focus On) and watch structured co-creation elevate Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Four of Pentacles",
+    "card_name": "Four of Pentacles",
+    "hopes_and_fears": "You secretly hope to lock down ironclad financial, physical, and energetic security—holding firmly onto hard-won reserves, property, intellectual property, and control around Card 1 so nothing outside can destabilize you; simultaneously, you fear sudden financial loss, scarcity, deprivation, or becoming so tightly gripped by self-protection that you strangle healthy cash circulation and future growth.",
+    "mechanics": "Internally, survival vigilance equates tight hoarding, strict budgets, and guarded perimeters with safety, yet clinging too rigidly creates chronic somatic tension in your shoulders and narrows creative expansion. Externally, fiscally conservative or tight-fisted gatekeepers in Card 8 (External Environment) reinforce your scarcity reflex and intensify gridlock in Card 2 (Challenge).",
+    "cross_talks": [
+      "Maintain smart fiscal discipline without scarcity panic via Card 7 (Advice), release outdated survival fear in Card 4 (Your Past / Leaving), and align strategic growth through Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Five of Pentacles",
+    "card_name": "Five of Pentacles",
+    "hopes_and_fears": "You quietly hope to weather lean conditions with dignity intact—finding the warm sanctuary, community lifeline, or practical resource that pulls you safely out of the cold around Card 1; simultaneously, you fear financial ruin, physical depletion, abandonment, professional exclusion, or having to swallow your pride to ask for practical help when resources run tight.",
+    "mechanics": "Internally, deep primal anxiety over material survival and social standing triggers tunnel vision, making you stare at locked doors in the snow while overlooking open lit windows glowing steps behind your shoulder. Externally, budget cuts, economic chill, or austere conditions in Card 8 (External Environment) amplify scarcity dread in Card 2 (Challenge) until humility unlocks available support.",
+    "cross_talks": [
+      "Execute immediate overhead triage and reach out for available lifelines via Card 7 (Advice), tap directly into your battle-tested survival resilience in Card 5 (Strengths), and leave scarcity trauma behind in Card 4 (Your Past / Leaving) toward recovery in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Six of Pentacles",
+    "card_name": "Six of Pentacles",
+    "hopes_and_fears": "You ardently hope for fair material reciprocity—receiving equitable compensation, timely funding, or generous backing that balances the scales cleanly around Card 1; simultaneously, you fear lopsided power imbalances, hidden strings attached to generosity, chronic under-payment, or falling into financial dependency where another party holds leverage over your autonomy.",
+    "mechanics": "Internally, your sense of justice craves clean, transparent value exchange where labor and reward match honestly, while past experiences of uneven ledgers make you hyper-alert to subtle debt traps. Externally, philanthropic, lending, or transactional dynamics in Card 8 (External Environment) test how clearly you negotiate terms in Card 2 (Challenge).",
+    "cross_talks": [
+      "Enforce transparent, written agreements via Card 7 (Advice), anchor negotiations in Card 3 (Need to Focus On), and carry clean reciprocity forward into lasting stability in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Seven of Pentacles",
+    "card_name": "Seven of Pentacles",
+    "hopes_and_fears": "You deeply hope that your patient, long-term investments of time, capital, and labor will ripen into a bountiful, sustainable harvest around Card 1; simultaneously, you fear wasting seasons watering dead crops, stalling on a plateau with diminishing returns, or quitting impatiently right before underground roots break through into visible yield.",
+    "mechanics": "Internally, agricultural patience wrestles with nagging doubt whenever compound growth happens slowly beneath the surface out of immediate sight. Externally, slow-ripening timelines or ROI performance reviews in Card 8 (External Environment) test your discernment between steady cultivation and sunk-cost stubbornness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Conduct an honest ROI audit and prune low-yield drains via Card 7 (Advice), concentrate daily focus on high-performing seeds in Card 3 (Need to Focus On), and trace compound harvest into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Eight of Pentacles",
+    "card_name": "Eight of Pentacles",
+    "hopes_and_fears": "You quietly hope to achieve undeniable technical mastery—honing your craft through focused daily discipline until your specialized skill commands automatic respect and steady income around Card 1; simultaneously, you fear endless thankless grinding, perfectionist nitpicking that delays launch indefinitely, or staying stuck as an apprentice without ever stepping into full executive authority.",
+    "mechanics": "Internally, quiet dedication finds calm sanctuary in step-by-step improvement, yet self-critical standards can whisper that your work is never quite polished enough to present publicly. Externally, detail-obsessed auditors or rigorous standards in Card 8 (External Environment) reward competence while sharpening performance pressure in Card 2 (Challenge).",
+    "cross_talks": [
+      "Lock into deliberate daily craftsmanship without perfectionist paralysis via Card 7 (Advice) aimed directly at Card 3 (Need to Focus On), back it with proven discipline in Card 5 (Strengths), and watch mastered skills pay lasting dividends in Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Nine of Pentacles",
+    "card_name": "Nine of Pentacles",
+    "hopes_and_fears": "You ardently hope for sovereign self-sufficiency—enjoying independent wealth, refined personal sanctuary, and complete freedom from financial or relational dependency around Card 1; simultaneously, you fear lonely self-reliance, carrying the entire burden of maintaining your lifestyle solo, or sacrificing intimate partnership in order to protect your hard-won autonomy.",
+    "mechanics": "Internally, pride in your self-made independence collides with a quiet question of whether letting anyone close threatens the peaceful, well-tended garden you built yourself. Externally, high-standard, autonomous dynamics in Card 8 (External Environment) affirm self-reliance while testing healthy openness in Card 2 (Challenge).",
+    "cross_talks": [
+      "Stand firmly in self-reliance while staying open to balanced allies via Card 7 (Advice), draw on self-made leverage in Card 5 (Strengths), and carry autonomous prosperity straight into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Ten of Pentacles",
+    "card_name": "Ten of Pentacles",
+    "hopes_and_fears": "You deeply hope for generational permanence—building rock-solid wealth, property security, institutional backing, and lasting family or organizational legacy around Card 1; simultaneously, you fear heavy ancestral or institutional expectations, succession disputes, financial entanglement with family dynamics, or feeling boxed inside rigid tradition.",
+    "mechanics": "Internally, your desire for enduring structural security wrestles with the weight of long-term stewardship and inherited patterns around money and duty. Externally, legacy institutions or family networks in Card 8 (External Environment) offer deep backing while testing personal autonomy in Card 2 (Challenge).",
+    "cross_talks": [
+      "Build consciously for long-term permanence via Card 7 (Advice), clear outdated ancestral baggage in Card 4 (Your Past / Leaving), and cement structural wealth into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Page of Pentacles",
+    "card_name": "Page of Pentacles",
+    "hopes_and_fears": "You quietly hope to master a practical new skill, launch a tangible starter venture, and build solid real-world footing step by step around Card 1; simultaneously, you fear slow incremental progress, rookie mistakes, lacking sufficient credentials or capital at the starting line, or getting bogged down in tedious administrative details.",
+    "mechanics": "Internally, humble curiosity and willingness to learn wrestle with restless impatience to skip straight from beginner stages to finished mastery. Externally, studious, detail-oriented gatekeepers in Card 8 (External Environment) test thorough preparation and homework in Card 2 (Challenge).",
+    "cross_talks": [
+      "Do the unglamorous homework and execute small tangible milestones faithfully via Card 7 (Advice), channeling focus into Card 3 (Need to Focus On) toward Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Knight of Pentacles",
+    "card_name": "Knight of Pentacles",
+    "hopes_and_fears": "You ardently hope that steady, methodical persistence and ironclad daily routine will carry you reliably to durable success around Card 1; simultaneously, you fear stagnation, monotonous drudgery, moving too slowly while faster competitors surge ahead, or getting stuck in a rigid rut with zero spontaneity or excitement.",
+    "mechanics": "Internally, your deep respect for dependable follow-through wrestles with restless frustration over unglamorous, incremental pacing. Externally, conservative, routine-driven institutions in Card 8 (External Environment) reward consistency while testing patience in Card 2 (Challenge).",
+    "cross_talks": [
+      "Commit to unstoppable daily consistency via Card 7 (Advice) aimed accurately at Card 3 (Need to Focus On), back it with proven reliability in Card 5 (Strengths), and arrive solidly at Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "Queen of Pentacles",
+    "card_name": "Queen of Pentacles",
+    "hopes_and_fears": "You deeply hope for grounded, abundant stewardship—harmonizing financial prosperity with physical vitality, domestic warmth, and sustainable self-care around Card 1; simultaneously, you fear depleting yourself by over-functioning for everyone else, neglecting your body under heavy workload, or sacrificing personal dreams to keep practical operations running smoothly.",
+    "mechanics": "Internally, your nurturing, resourceful competence wants everyone and everything around you to thrive, making firm personal boundaries essential so caretaking never turns into burnout. Externally, practical, caretaker dynamics in Card 8 (External Environment) support stability while testing bandwidth limits in Card 2 (Challenge).",
+    "cross_talks": [
+      "Balance pragmatic efficiency with genuine physical nourishment via Card 7 (Advice), radiate practical stability from Card 5 (Strengths), and nurture lasting abundance into Card 10 (Potential Outcome)."
+    ]
+  },
+  {
+    "card_number": "King of Pentacles",
+    "card_name": "King of Pentacles",
+    "hopes_and_fears": "You fiercely hope to command empire-level material authority—mastering cash flow, scaling durable assets, and operating from unshakeable executive security around Card 1; simultaneously, you fear financial miscalculation, heavy market responsibility, becoming overly materialistic or stubbornly risk-averse, or losing the human touch while protecting the bottom line.",
+    "mechanics": "Internally, executive ambition aspires to complete material mastery and protective abundance, while quiet self-reflection checks that wealth remains a liberating tool rather than a heavy cage. Externally, high-stakes business arenas in Card 8 (External Environment) demand disciplined fiscal governance in Card 2 (Challenge).",
+    "cross_talks": [
+      "Govern resources with risk-aware discipline via Card 7 (Advice), align strategy with Card 3 (Need to Focus On) and Card 5 (Strengths), and cement enduring wealth and authority in Card 10 (Potential Outcome)."
+    ]
+  }
+]
