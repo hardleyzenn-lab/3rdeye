@@ -42,6 +42,7 @@ The one-time import transfers client accounts and their payment orders, publishe
 3. Set that value as `DATA_IMPORT_SECRET` in the Render service environment and in the local, untracked `admin\.env` file. Do not send the secret or database file in chat or commit either one.
 4. From the repository root, run `npm --prefix admin run import:demo-data -- https://threerdeye-m6wp.onrender.com`. The script reads the local database read-only and sends only the selected client data directly to that HTTPS service.
 5. Confirm the returned counts. Do not redeploy or restart afterward if you need the temporary Free-tier copy; it may be lost at any restart or redeploy.
+If an imported client's email is intentionally configured as the admin email, that client's orders and readings are attached to the admin account during import. Its admin credentials are preserved, but that account can no longer sign in through the client portal.
 
 CLIENT FLOW
 

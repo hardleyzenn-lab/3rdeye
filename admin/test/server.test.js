@@ -224,6 +224,88 @@ test("the one-time data importer merges client data without replacing the live a
   assert.equal(login.data.user.username, "localclient");
 });
 
+test("the data importer preserves client history when its email belongs to the admin account", async (t) => {
+  const secret = "b".repeat(64);
+  const { db, request } = await createHarness(t, {
+    dataImportSecret: secret,
+    nodeEnv: "production"
+  });
+  const adminPassword = "Admin#12345678";
+  const adminHash = await hashPassword(adminPassword);
+  const adminResult = db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('demo', 'shared@example.com', ?, 'admin')
+  `).run(adminHash);
+  const payload = {
+    version: 1,
+    users: [{
+      id: 8,
+      username: "convertedclient",
+      email: "shared@example.com",
+      password_hash: await hashPassword("Client#12"),
+      role: "client",
+      created_at: "2024-01-01 00:00:00"
+    }],
+    payment_orders: [{
+      paypal_order_id: "CONVERTED-CLIENT-ORDER",
+      capture_id: null,
+      status: "COMPLETED",
+      amount: "7.77",
+      currency: "USD",
+      source: "paypal",
+      service_id: "automated-extended-reading",
+      fulfillment_status: "fulfilled",
+      account_id: 8,
+      created_at: "2024-01-01 00:00:00",
+      completed_at: "2024-01-01 00:00:00"
+    }],
+    readings: [{
+      id: 8,
+      account_id: 8,
+      payment_order_id: "CONVERTED-CLIENT-ORDER",
+      title: "Existing client reading",
+      payload: "{\"meta\":{\"title\":\"Existing client reading\"}}",
+      created_at: "2024-01-01 00:00:00",
+      updated_at: "2024-01-01 00:00:00"
+    }],
+    three_card_readings: [],
+    reading_profiles: [],
+    reading_attachments: []
+  };
+
+  const result = await request("/api/admin/data-import", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${secret}` },
+    body: payload
+  });
+  assert.equal(result.response.status, 201);
+  assert.equal(result.data.imported.accounts, 0);
+  assert.equal(result.data.imported.matchedAccounts, 1);
+
+  const admin = db.prepare("SELECT id, role, password_hash FROM users WHERE id = ?")
+    .get(Number(adminResult.lastInsertRowid));
+  assert.equal(admin.role, "admin");
+  assert.equal(admin.password_hash, adminHash);
+  assert.equal(
+    db.prepare("SELECT account_id FROM payment_orders WHERE paypal_order_id = 'CONVERTED-CLIENT-ORDER'").get().account_id,
+    admin.id
+  );
+  assert.equal(
+    db.prepare("SELECT account_id FROM readings WHERE payment_order_id = 'CONVERTED-CLIENT-ORDER'").get().account_id,
+    admin.id
+  );
+
+  const anonymous = await request("/api/bootstrap");
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: anonymous.cookie,
+    csrfToken: anonymous.data.csrfToken,
+    body: { username: "demo", password: adminPassword }
+  });
+  assert.equal(login.response.status, 200);
+  assert.equal(login.data.user.role, "admin");
+});
+
 test("a client demo account can use the login gateway", async (t) => {
   const { db, request } = await createHarness(t);
   const passwordHash = await hashPassword("Demo#123");
