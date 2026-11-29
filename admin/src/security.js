@@ -1,6 +1,7 @@
 import {
   createHash,
   randomBytes,
+  randomInt,
   scrypt as scryptCallback,
   timingSafeEqual
 } from "node:crypto";
@@ -10,6 +11,23 @@ const scrypt = promisify(scryptCallback);
 
 export function hashToken(token) {
   return createHash("sha256").update(token).digest("hex");
+}
+
+export function newVerificationCode() {
+  return randomInt(0, 100_000_000).toString().padStart(8, "0");
+}
+
+export function verifyTokenHash(token, expectedHash) {
+  if (
+    typeof token !== "string"
+    || typeof expectedHash !== "string"
+    || !/^[a-f0-9]{64}$/i.test(expectedHash)
+  ) {
+    return false;
+  }
+  const actual = Buffer.from(hashToken(token), "hex");
+  const expected = Buffer.from(expectedHash, "hex");
+  return timingSafeEqual(actual, expected);
 }
 
 export async function hashPassword(password) {
@@ -50,4 +68,12 @@ export function validEmail(email) {
   return typeof email === "string"
     && email.length <= 254
     && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+export function validClientPassword(password) {
+  return typeof password === "string"
+    && password.length >= 8
+    && password.length <= 12
+    && /\d/.test(password)
+    && /[^A-Za-z0-9\s]/.test(password);
 }

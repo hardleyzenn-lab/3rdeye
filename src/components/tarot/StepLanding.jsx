@@ -91,24 +91,27 @@ export default function StepLanding({ onNext, onZodiacReading, onYesNo }) {
       </div>
 
       <button
+        type="button"
         onClick={handleLogin}
-        className="w-full max-w-xs py-3 rounded-full border border-purple-600/40 bg-transparent hover:bg-purple-900/30 text-purple-300 hover:text-purple-200 font-semibold text-sm transition-all"
+        className="button-link w-full max-w-xs"
       >
         🔐 Login to Your Account
       </button>
       <button
+        type="button"
         onClick={() => navigate("/login")}
-        className="text-gray-500 hover:text-gray-300 text-xs mt-1 underline underline-offset-2 transition-colors"
+        className="button-link mt-2 w-full max-w-xs"
       >
         New here? Create an account →
       </button>
 
-      <a
-        href="/account"
-        className="text-gray-600 hover:text-gray-400 text-xs mt-3 underline underline-offset-2 transition-colors"
+      <button
+        type="button"
+        onClick={() => navigate("/account")}
+        className="button-link mt-3 w-full max-w-xs"
       >
         Need help logging in?
-      </a>
+      </button>
     </motion.div>
   );
 }

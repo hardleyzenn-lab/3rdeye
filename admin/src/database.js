@@ -51,6 +51,27 @@ export function openDatabase(databasePath) {
       updated_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
 
+    CREATE TABLE IF NOT EXISTS three_card_readings (
+      id INTEGER PRIMARY KEY,
+      account_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      payload TEXT NOT NULL,
+      created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+    );
+
+    CREATE TABLE IF NOT EXISTS reading_profiles (
+      account_id INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+      date_of_birth TEXT NOT NULL,
+      full_birth_name TEXT NOT NULL DEFAULT '',
+      married_name TEXT NOT NULL DEFAULT '',
+      birth_time TEXT NOT NULL,
+      location TEXT NOT NULL,
+      location_id TEXT NOT NULL,
+      location_latitude REAL NOT NULL,
+      location_longitude REAL NOT NULL,
+      consent INTEGER NOT NULL CHECK (consent IN (0, 1)),
+      updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+
     CREATE TABLE IF NOT EXISTS reading_attachments (
       reading_id INTEGER PRIMARY KEY REFERENCES readings(id) ON DELETE CASCADE,
       filename TEXT NOT NULL,
@@ -68,11 +89,37 @@ export function openDatabase(databasePath) {
       created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
 
+    CREATE TABLE IF NOT EXISTS account_recovery_codes (
+      account_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      purpose TEXT NOT NULL CHECK (purpose IN ('username', 'password')),
+      code_hash TEXT NOT NULL,
+      expires_at INTEGER NOT NULL,
+      attempts INTEGER NOT NULL DEFAULT 0,
+      created_at TEXT NOT NULL DEFAULT (datetime('now')),
+      PRIMARY KEY (account_id, purpose)
+    );
+
+    CREATE TABLE IF NOT EXISTS account_help_requests (
+      id INTEGER PRIMARY KEY,
+      name TEXT NOT NULL,
+      date_of_birth TEXT NOT NULL,
+      last_reading_date TEXT,
+      reading_topic TEXT,
+      response_email TEXT NOT NULL COLLATE NOCASE,
+      status TEXT NOT NULL DEFAULT 'open'
+        CHECK (status IN ('open', 'reviewing', 'resolved')),
+      created_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+
     CREATE INDEX IF NOT EXISTS payment_orders_account_status
       ON payment_orders(account_id, status);
     CREATE INDEX IF NOT EXISTS readings_account
       ON readings(account_id, updated_at DESC);
+    CREATE INDEX IF NOT EXISTS three_card_readings_account
+      ON three_card_readings(account_id, created_at DESC, id DESC);
     CREATE INDEX IF NOT EXISTS sessions_expiry ON sessions(expires_at);
+    CREATE INDEX IF NOT EXISTS account_help_requests_status
+      ON account_help_requests(status, created_at DESC);
   `);
 
   const paymentColumns = db.pragma("table_info(payment_orders)");
@@ -133,5 +180,38 @@ export function createAdminSeeder(db, { username, email, passwordHash }) {
   db.prepare(`
     INSERT INTO users (username, email, password_hash, role)
     VALUES (?, ?, ?, 'admin')
+  `).run(username, email, passwordHash);
+}
+
+export function createDemoClientSeeder(db, { username, email, passwordHash }) {
+  if (!username || !email || !passwordHash) {
+    throw new Error("Demo client username, email, and password are required.");
+  }
+
+  const existingByUsername = db.prepare(
+    "SELECT id, role FROM users WHERE username = ? COLLATE NOCASE"
+  ).get(username);
+  const existingByEmail = db.prepare(
+    "SELECT id, role FROM users WHERE email = ? COLLATE NOCASE"
+  ).get(email);
+
+  if (existingByUsername || existingByEmail) {
+    if (
+      !existingByUsername
+      || !existingByEmail
+      || existingByUsername.id !== existingByEmail.id
+      || existingByUsername.role !== "client"
+    ) {
+      throw new Error("DEMO_CLIENT_USERNAME or DEMO_CLIENT_EMAIL is already assigned to another account.");
+    }
+
+    db.prepare("UPDATE users SET password_hash = ? WHERE id = ?")
+      .run(passwordHash, existingByUsername.id);
+    return;
+  }
+
+  db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES (?, ?, ?, 'client')
   `).run(username, email, passwordHash);
 }

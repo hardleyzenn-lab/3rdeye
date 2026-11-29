@@ -164,9 +164,25 @@ export function getRandomMessage() {
 
 export function getZodiacSign(dateStr) {
   if (!dateStr) return "Unknown";
-  const date = new Date(dateStr);
-  const month = date.getMonth() + 1;
-  const day = date.getDate();
+  const dateOnlyMatch = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr);
+  let month;
+  let day;
+  if (dateOnlyMatch) {
+    const year = Number(dateOnlyMatch[1]);
+    month = Number(dateOnlyMatch[2]);
+    day = Number(dateOnlyMatch[3]);
+    const date = new Date(Date.UTC(year, month - 1, day));
+    if (
+      date.getUTCFullYear() !== year
+      || date.getUTCMonth() + 1 !== month
+      || date.getUTCDate() !== day
+    ) return "Unknown";
+  } else {
+    const date = new Date(dateStr);
+    if (Number.isNaN(date.getTime())) return "Unknown";
+    month = date.getMonth() + 1;
+    day = date.getDate();
+  }
   
   if ((month === 3 && day >= 21) || (month === 4 && day <= 19)) return "Aries";
   if ((month === 4 && day >= 20) || (month === 5 && day <= 20)) return "Taurus";

@@ -40,7 +40,7 @@ const PaginationLink = ({
     className={cn(buttonVariants({
       variant: isActive ? "outline" : "ghost",
       size,
-    }), className)}
+    }), "min-h-11 min-w-11 rounded-full", className)}
     {...props} />
 )
 PaginationLink.displayName = "PaginationLink"

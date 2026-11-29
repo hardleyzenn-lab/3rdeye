@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: 3rdeye-app
+    runtime: node
+    plan: starter
+    branch: render-deploy
+    buildCommand: npm ci && npm --prefix admin ci && npm run build
+    startCommand: npm --prefix admin start
+    healthCheckPath: /
+    disk:
+      name: 3rdeye-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_PATH
+        value: /var/data/extended-reading.sqlite
+      - key: VITE_BASE_PATH
+        value: /
+      - key: EMAIL_MODE
+        value: smtp
+      - key: DEMO_CLIENT_ENABLED
+        value: "false"
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

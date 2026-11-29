@@ -7,3 +7,10 @@ export async function generateReading(details) {
   });
   return result.text;
 }
+
+export async function saveThreeCardReading(reading) {
+  return apiRequest("/api/readings/three-card", {
+    method: "POST",
+    body: reading,
+  });
+}

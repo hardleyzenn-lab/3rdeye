@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { getZodiacSign } from "./tarotData";
 import { Loader2, Volume2, VolumeX, Download, ChevronDown } from "lucide-react";
-import { generateReading as generateAIReading } from "@/api/readings";
+import { generateReading as generateAIReading, saveThreeCardReading } from "@/api/readings";
 
 const PRICING = [
   { label: "Another Reading", price: "Free", icon: "🔮", desc: "Draw again for new guidance" },
@@ -143,12 +143,16 @@ function downloadFullReading(data, reading, cards, category, subCategory) {
   URL.revokeObjectURL(url);
 }
 
-export default function StepReadingSummary({ data, cards, category, subCategory, onSave, onBack, onRestart }) {
+export default function StepReadingSummary({ data, cards, category, subCategory, isAuthenticated, onSave, onBack, onRestart }) {
   const [reading, setReading] = useState("");
   const [aiSummary, setAiSummary] = useState("");
 
   const [loading, setLoading] = useState(true);
   const [generationError, setGenerationError] = useState("");
+  const [saveError, setSaveError] = useState("");
+  const [saveNotice, setSaveNotice] = useState("");
+  const [savingReading, setSavingReading] = useState(false);
+  const [pendingSavedReading, setPendingSavedReading] = useState(null);
   const [speaking, setSpeaking] = useState(false);
   const [selectedVoice, setSelectedVoice] = useState("default");
   const [showVoicePicker, setShowVoicePicker] = useState(false);
@@ -164,6 +168,43 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
     if (category === "money") return `Money reading — sub-category: ${subCategory || "general"}. Focus on financial energy and opportunities.`;
     if (category === "general") return `General Guidance — Celtic spread based on Jupiter alignment. Focus on expansion, wisdom, and big-picture spiritual purpose. Reference Jupiter's role: expansion & wisdom, Thursday energy, green/gold candle, citrine/amethyst crystals, frankincense.`;
     return "";
+  };
+
+  const saveReading = async (readingData) => {
+    setSavingReading(true);
+    setSaveError("");
+    setSaveNotice("");
+    try {
+      const savePayload = {
+        ...readingData,
+        date_of_birth: readingData.date_of_birth || data.date_of_birth,
+        full_birth_name: data.full_birth_name || readingData.full_birth_name || "",
+        married_name: data.married_name || readingData.married_name || "",
+        birth_time: data.birth_time || readingData.birth_time || "Unknown",
+        consent: data.consent === true || readingData.consent === true,
+        location: readingData.location || data.location,
+        locationId: readingData.locationId || data.locationId,
+        // Older API versions require a meaning field, so send the card name instead of its definition.
+        cards: readingData.cards.map(({ name, image }) => ({
+          name,
+          meaning: name,
+          shortMeaning: "",
+          image,
+        })),
+        readingText: readingData.aiSummary,
+      };
+      const result = await saveThreeCardReading(savePayload);
+      setPendingSavedReading(null);
+      setSaveNotice(
+        result.replacedOldest
+          ? "Saved to My Readings. Your free account keeps its five newest readings."
+          : "Saved to My Readings."
+      );
+    } catch (error) {
+      setSaveError(error.message);
+    } finally {
+      setSavingReading(false);
+    }
   };
 
   const generateReading = async () => {
@@ -183,9 +224,23 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
       });
       const aiSummaryMatch = result.match(/AI_SUMMARY:([\s\S]*?)(?=SORA_SCENE:|$)/);
       const readingText = result.split(/AI_SUMMARY:/)[0].trim();
+      const aiSummaryText = aiSummaryMatch?.[1]?.trim() || "";
       setReading(readingText);
-      setAiSummary(aiSummaryMatch?.[1]?.trim() || "");
+      setAiSummary(aiSummaryText);
       onSave?.(readingText);
+      if (isAuthenticated) {
+        const savedReading = {
+          category,
+          subCategory,
+          cards: cards.map(({ name, image }) => ({
+            name,
+            image,
+          })),
+          aiSummary: aiSummaryText,
+        };
+        setPendingSavedReading(savedReading);
+        await saveReading(savedReading);
+      }
     } catch (error) {
       setGenerationError(error.message);
     } finally {
@@ -300,6 +355,33 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
         </motion.div>
       )}
 
+      {isAuthenticated && (savingReading || saveError || saveNotice) && (
+        <div
+          role={saveError ? "alert" : "status"}
+          className={`w-full max-w-md mb-6 rounded-xl border p-4 text-sm ${
+            saveError
+              ? "border-red-800/50 bg-red-950/40 text-red-200"
+              : "border-green-800/40 bg-green-950/30 text-green-200"
+          }`}
+        >
+          {savingReading && <p>Saving this reading to your account…</p>}
+          {saveError && (
+            <>
+              <p>This reading was generated, but could not be saved: {saveError}</p>
+              <button
+                type="button"
+                onClick={() => pendingSavedReading && saveReading(pendingSavedReading)}
+                disabled={savingReading || !pendingSavedReading}
+                className="button-link mt-3 border-red-500/40 bg-red-900/30 text-red-100 hover:bg-red-800/40 disabled:opacity-50"
+              >
+                Retry saving
+              </button>
+            </>
+          )}
+          {saveNotice && <p>{saveNotice}</p>}
+        </div>
+      )}
+
 
 
       {/* Loading state */}
@@ -312,7 +394,10 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
       {generationError && (
         <div role="alert" className="w-full max-w-md rounded-xl border border-red-800/50 bg-red-950/40 p-4 text-red-200 text-sm">
           <p>{generationError}</p>
-          <button onClick={() => { setLoading(true); generateReading(); }} className="mt-3 underline">
+          <button
+            onClick={() => { setLoading(true); generateReading(); }}
+            className="button-link mt-3 border-red-500/40 bg-red-900/30 text-red-100 hover:bg-red-800/40"
+          >
             Try again
           </button>
         </div>

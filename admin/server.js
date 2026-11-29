@@ -5,17 +5,22 @@ import { randomUUID } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { openDatabase, createAdminSeeder } from "./src/database.js";
+import { openDatabase, createAdminSeeder, createDemoClientSeeder } from "./src/database.js";
 import { getService, services } from "./src/catalog.js";
 import { createPayPalClient } from "./src/paypal.js";
+import { City, Country, State } from "country-state-city";
+import { createEmailSender } from "./src/email.js";
 import {
   hashPassword,
   hashToken,
   newSignupCode,
+  newVerificationCode,
   newOpaqueToken,
   normalizeSignupCode,
+  validClientPassword,
   validEmail,
-  verifyPassword
+  verifyPassword,
+  verifyTokenHash
 } from "./src/security.js";
 
 const rootDirectory = path.dirname(fileURLToPath(import.meta.url));
@@ -24,8 +29,182 @@ const frontendDirectory = path.resolve(rootDirectory, "../dist");
 const SESSION_COOKIE = "extended_reading_session";
 const SESSION_TTL_SECONDS = 60 * 60 * 24 * 7;
 const MAX_BIRTH_CHART_PDF_BYTES = 10 * 1024 * 1024;
+const MAX_FREE_THREE_CARD_READINGS = 5;
+const RECOVERY_CODE_TTL_SECONDS = 15 * 60;
+const MAX_RECOVERY_CODE_ATTEMPTS = 5;
+const THREE_CARD_CATEGORIES = new Set(["love", "career", "money", "general"]);
+
+function validPastDate(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+    return false;
+  }
+  const parsed = new Date(`${value}T00:00:00.000Z`);
+  return !Number.isNaN(parsed.getTime())
+    && parsed.toISOString().slice(0, 10) === value
+    && value <= new Date().toISOString().slice(0, 10);
+}
+
+let cityDirectory;
+function getCityDirectory() {
+  if (cityDirectory) return cityDirectory;
+
+  const countries = new Map(Country.getAllCountries().map((country) => [country.isoCode, country.name]));
+  const states = new Map(State.getAllStates().map((state) => [
+    `${state.countryCode}:${state.isoCode}`,
+    state.name
+  ]));
+  cityDirectory = City.getAllCities().flatMap((city, index) => {
+    const latitude = Number(city.latitude);
+    const longitude = Number(city.longitude);
+    const country = countries.get(city.countryCode);
+    if (!city.name || !country || !Number.isFinite(latitude) || !Number.isFinite(longitude)) {
+      return [];
+    }
+
+    const region = states.get(`${city.countryCode}:${city.stateCode}`) || "";
+    const label = [city.name, region, country].filter(Boolean).join(", ");
+    return [{
+      id: `city-${index}`,
+      name: city.name,
+      region,
+      country,
+      label,
+      latitude,
+      longitude,
+      searchText: `${city.name} ${region} ${country}`.toLowerCase()
+    }];
+  });
+  return cityDirectory;
+}
+
+function getProviderText(result) {
+  const content = result?.choices?.[0]?.message?.content;
+  if (typeof content === "string") return content.trim();
+  if (!Array.isArray(content)) return "";
+  return content
+    .filter((part) => part && typeof part.text === "string" && (!part.type || part.type === "text"))
+    .map((part) => part.text)
+    .join("")
+    .trim();
+}
+
+function usesGroqGptOss(config) {
+  try {
+    return new URL(config.aiApiUrl).hostname === "api.groq.com"
+      && /^openai\/gpt-oss-(20b|120b)$/i.test(config.aiModel);
+  } catch {
+    return false;
+  }
+}
+
+function getThreeCardReadingQuota(db, accountId) {
+  const hasCredit = Boolean(db.prepare(`
+    SELECT 1
+    FROM payment_orders
+    WHERE account_id = ? AND status = 'COMPLETED'
+    LIMIT 1
+  `).get(accountId));
+  const saved = db.prepare(`
+    SELECT COUNT(*) AS count
+    FROM three_card_readings
+    WHERE account_id = ?
+  `).get(accountId).count;
+  return {
+    saved,
+    limit: hasCredit ? null : MAX_FREE_THREE_CARD_READINGS,
+    unlimited: hasCredit
+  };
+}
+
+function getReadingProfile(db, accountId) {
+  const savedProfile = db.prepare(`
+    SELECT date_of_birth, full_birth_name, married_name, birth_time, location,
+           location_id, location_latitude, location_longitude, consent
+    FROM reading_profiles
+    WHERE account_id = ?
+  `).get(accountId);
+
+  if (savedProfile) {
+    return {
+      date_of_birth: savedProfile.date_of_birth,
+      full_birth_name: savedProfile.full_birth_name,
+      married_name: savedProfile.married_name,
+      birth_time: savedProfile.birth_time,
+      location: savedProfile.location,
+      locationId: savedProfile.location_id,
+      locationCoordinates: {
+        latitude: savedProfile.location_latitude,
+        longitude: savedProfile.location_longitude
+      },
+      consent: Boolean(savedProfile.consent)
+    };
+  }
+
+  const legacyReading = db.prepare(`
+    SELECT payload
+    FROM three_card_readings
+    WHERE account_id = ?
+    ORDER BY created_at DESC, id DESC
+    LIMIT 1
+  `).get(accountId);
+
+  if (!legacyReading) return null;
+  const payload = JSON.parse(legacyReading.payload);
+  if (
+    !payload.date_of_birth
+    && !payload.location
+    && !payload.full_birth_name
+    && !payload.married_name
+    && !payload.birth_time
+  ) {
+    return null;
+  }
+
+  return {
+    date_of_birth: payload.date_of_birth || "",
+    full_birth_name: payload.full_birth_name || "",
+    married_name: payload.married_name || "",
+    birth_time: payload.birth_time || "Unknown",
+    location: payload.location || "",
+    locationId: payload.locationId || "",
+    locationCoordinates: payload.locationCoordinates || null,
+    consent: payload.consent !== false
+  };
+}
+
+function saveReadingProfile(db, accountId, profile, location) {
+  db.prepare(`
+    INSERT INTO reading_profiles (
+      account_id, date_of_birth, full_birth_name, married_name, birth_time,
+      location, location_id, location_latitude, location_longitude, consent, updated_at
+    )
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1, datetime('now'))
+    ON CONFLICT(account_id) DO UPDATE SET
+      date_of_birth = excluded.date_of_birth,
+      full_birth_name = excluded.full_birth_name,
+      married_name = excluded.married_name,
+      birth_time = excluded.birth_time,
+      location = excluded.location,
+      location_id = excluded.location_id,
+      location_latitude = excluded.location_latitude,
+      location_longitude = excluded.location_longitude,
+      consent = excluded.consent,
+      updated_at = datetime('now')
+  `).run(
+    accountId,
+    profile.date_of_birth,
+    profile.full_birth_name,
+    profile.married_name,
+    profile.birth_time,
+    location.label,
+    location.id,
+    location.latitude,
+    location.longitude
+  );
+}
 
 function readConfig(env = process.env) {
+  const nodeEnv = env.NODE_ENV || "development";
   const amount = Number(env.PAYMENT_AMOUNT || "77.77");
   if (!Number.isFinite(amount) || amount <= 0 || !/^\d{1,6}(\.\d{1,2})?$/.test(env.PAYMENT_AMOUNT || "77.77")) {
     throw new Error("PAYMENT_AMOUNT must be a positive amount with up to two decimals.");
@@ -41,9 +220,30 @@ function readConfig(env = process.env) {
     throw new Error("PAYPAL_ENV must be either sandbox or live.");
   }
 
+  const emailMode = env.EMAIL_MODE || (nodeEnv === "production" ? "smtp" : "mock");
+  if (!["smtp", "mock"].includes(emailMode) || (nodeEnv === "production" && emailMode === "mock")) {
+    throw new Error("EMAIL_MODE must be smtp in production; mock email is development-only.");
+  }
+  if (
+    env.DEMO_CLIENT_ENABLED !== undefined
+    && !["true", "false"].includes(env.DEMO_CLIENT_ENABLED)
+  ) {
+    throw new Error("DEMO_CLIENT_ENABLED must be either true or false.");
+  }
+  const demoClientEnabled = env.DEMO_CLIENT_ENABLED === undefined
+    ? nodeEnv !== "production" && env.npm_lifecycle_event === "dev"
+    : env.DEMO_CLIENT_ENABLED === "true";
+  if (nodeEnv === "production" && demoClientEnabled) {
+    throw new Error("DEMO_CLIENT_ENABLED cannot be enabled in production.");
+  }
+  const smtpPort = Number(env.SMTP_PORT || "587");
+  if (!Number.isInteger(smtpPort) || smtpPort < 1 || smtpPort > 65535) {
+    throw new Error("SMTP_PORT must be a valid port number.");
+  }
+
   return {
     port: Number(env.PORT || 3000),
-    nodeEnv: env.NODE_ENV || "development",
+    nodeEnv,
     databasePath: path.resolve(path.dirname(rootDirectory), env.DATABASE_PATH || "data/extended-reading.sqlite"),
     paymentAmount: amount.toFixed(2),
     paymentCurrency: currency,
@@ -54,13 +254,84 @@ function readConfig(env = process.env) {
     paypalClientId: env.PAYPAL_CLIENT_ID || "",
     paypalClientSecret: env.PAYPAL_CLIENT_SECRET || "",
     paypalWebhookId: env.PAYPAL_WEBHOOK_ID || "",
+    emailMode,
+    emailFrom: env.EMAIL_FROM || "",
+    smtpHost: env.SMTP_HOST || "",
+    smtpPort,
+    smtpSecure: env.SMTP_SECURE === "true",
+    smtpUser: env.SMTP_USER || "",
+    smtpPass: env.SMTP_PASS || "",
+    publicAppUrl: env.PUBLIC_APP_URL || "",
+    demoClientEnabled,
     adminUsername: env.ADMIN_USERNAME || "",
     adminEmail: env.ADMIN_EMAIL || "",
     adminPassword: env.ADMIN_PASSWORD || ""
   };
 }
 
-function createApplication({ db, config, paypal, logger = console }) {
+function getPublicAppUrl(req, config) {
+  let baseUrl = config.publicAppUrl;
+  if (!baseUrl && config.nodeEnv === "production") {
+    const requestOrigin = req.get("origin");
+    const serverOrigin = `${req.protocol}://${req.get("host")}`;
+    if (requestOrigin !== serverOrigin) {
+      throw new Error("Set PUBLIC_APP_URL or use the same-origin checkout endpoint.");
+    }
+    baseUrl = serverOrigin;
+  } else if (!baseUrl) {
+    const requestOrigin = req.get("origin");
+    if (requestOrigin) {
+      const originUrl = new URL(requestOrigin);
+      if (
+        !["http:", "https:"].includes(originUrl.protocol)
+        || !["localhost", "127.0.0.1", "::1", "[::1]"].includes(originUrl.hostname)
+      ) {
+        throw new Error("Development checkout redirects must use a loopback origin.");
+      }
+      baseUrl = originUrl.origin;
+    } else {
+      baseUrl = `http://localhost:${config.port || 3000}`;
+    }
+  }
+
+  const parsedUrl = new URL(baseUrl);
+  if (
+    !["http:", "https:"].includes(parsedUrl.protocol)
+    || parsedUrl.username
+    || parsedUrl.password
+    || parsedUrl.search
+    || parsedUrl.hash
+    || (config.nodeEnv === "production" && parsedUrl.protocol !== "https:")
+  ) {
+    throw new Error("PUBLIC_APP_URL must be an HTTPS URL in production without credentials, query, or fragment.");
+  }
+  return parsedUrl.href.endsWith("/") ? parsedUrl.href : `${parsedUrl.href}/`;
+}
+
+function getPayPalApprovalUrl(order, config) {
+  const href = order.links?.find((link) => link.rel === "approve")?.href;
+  if (typeof href !== "string") {
+    throw new Error("PayPal did not return an approval link.");
+  }
+
+  const url = new URL(href);
+  const expectedHost = config.paypalEnvironment === "live"
+    ? "www.paypal.com"
+    : "www.sandbox.paypal.com";
+  if (url.protocol !== "https:" || url.hostname !== expectedHost) {
+    throw new Error("PayPal returned an unexpected approval link.");
+  }
+  return url.href;
+}
+
+function createApplication({
+  db,
+  config,
+  paypal,
+  logger = console,
+  emailSender = createEmailSender(config),
+  fetchImpl = globalThis.fetch
+}) {
   const app = express();
   if (config.nodeEnv === "production") {
     app.set("trust proxy", 1);
@@ -241,6 +512,27 @@ function createApplication({ db, config, paypal, logger = console }) {
     legacyHeaders: false,
     message: { error: "Too many reading requests. Please try again later." }
   });
+  const locationSearchLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 120,
+    standardHeaders: "draft-8",
+    legacyHeaders: false,
+    message: { error: "Too many location searches. Please wait and try again." }
+  });
+  const recoveryLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 10,
+    standardHeaders: "draft-8",
+    legacyHeaders: false,
+    message: { error: "Too many recovery attempts. Please wait and try again." }
+  });
+  const helpRequestLimiter = rateLimit({
+    windowMs: 60 * 60 * 1000,
+    limit: 3,
+    standardHeaders: "draft-8",
+    legacyHeaders: false,
+    message: { error: "Too many help requests. Please try again later." }
+  });
 
   app.get("/api/bootstrap", (req, res) => {
     res.json({
@@ -258,6 +550,47 @@ function createApplication({ db, config, paypal, logger = console }) {
         configured: paypal.isConfigured()
       },
       services
+    });
+  });
+
+  app.get("/api/locations/search", locationSearchLimiter, (req, res) => {
+    const rawQuery = req.query.q;
+    if (typeof rawQuery !== "string") {
+      return res.status(400).json({ error: "Enter a city to search." });
+    }
+    const query = rawQuery.trim().toLowerCase().replace(/[,]+/g, " ").replace(/\s+/g, " ");
+    if (query.length < 2 || query.length > 80) {
+      return res.status(400).json({ error: "Search with 2–80 characters." });
+    }
+
+    const compareMatches = (left, right) => (
+      left.score - right.score || left.location.label.localeCompare(right.location.label)
+    );
+    const matches = [];
+    for (const location of getCityDirectory()) {
+      if (!location.searchText.includes(query)) continue;
+      const name = location.name.toLowerCase();
+      const score = name === query ? 0 : name.startsWith(query) ? 1 : location.label.toLowerCase().startsWith(query) ? 2 : 3;
+      const match = { location, score };
+      if (matches.length < 20) {
+        matches.push(match);
+        if (matches.length === 20) matches.sort(compareMatches);
+      } else if (compareMatches(match, matches[19]) < 0) {
+        matches[19] = match;
+        matches.sort(compareMatches);
+      }
+    }
+    res.setHeader("Cache-Control", "public, max-age=3600");
+    res.json({
+      locations: matches.map(({ location }) => ({
+        id: location.id,
+        name: location.name,
+        region: location.region,
+        country: location.country,
+        label: location.label,
+        latitude: location.latitude,
+        longitude: location.longitude
+      }))
     });
   });
 
@@ -316,30 +649,45 @@ function createApplication({ db, config, paypal, logger = console }) {
     }
 
     try {
-      const response = await fetch(config.aiApiUrl, {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${config.aiApiKey}`,
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          model: config.aiModel,
-          messages: [{ role: "user", content: prompt }],
-          temperature: 0.7,
-          max_tokens: kind === "spread" ? 900 : 200
-        })
-      });
-      const result = await response.json();
-      if (!response.ok) {
-        logger.error("Reading provider request failed:", response.status, result.error?.message || "Provider rejected the request.");
-        return res.status(502).json({ error: "Reading generation is temporarily unavailable. Please try again." });
+      let text = "";
+      let result;
+      const groqGptOss = usesGroqGptOss(config);
+      for (let attempt = 0; attempt < 2; attempt += 1) {
+        const response = await fetchImpl(config.aiApiUrl, {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${config.aiApiKey}`,
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            model: config.aiModel,
+            messages: [{ role: "user", content: prompt }],
+            temperature: 0.7,
+            ...(groqGptOss
+              ? {
+                  max_completion_tokens: kind === "spread" ? (attempt === 0 ? 1600 : 3000) : 400,
+                  reasoning_effort: "low"
+                }
+              : { max_tokens: kind === "spread" ? 900 : 200 })
+          })
+        });
+        result = await response.json();
+        if (!response.ok) {
+          logger.error("Reading provider request failed:", response.status, result.error?.message || "Provider rejected the request.");
+          return res.status(502).json({ error: "Reading generation is temporarily unavailable. Please try again." });
+        }
+        text = getProviderText(result);
+        if (text) break;
       }
-      const text = result.choices?.[0]?.message?.content;
-      if (typeof text !== "string" || !text.trim()) {
-        logger.error("Reading provider returned no reading text.");
-        return res.status(502).json({ error: "The reading provider returned an empty response." });
+
+      if (!text) {
+        logger.error(
+          "Reading provider returned no reading text after retry.",
+          result?.choices?.[0]?.finish_reason || "Unknown finish reason."
+        );
+        return res.status(502).json({ error: "The reading provider returned an empty response after retrying. Please try again." });
       }
-      res.json({ text: text.trim() });
+      res.json({ text });
     } catch (error) {
       logger.error("Reading provider request failed:", error.message);
       res.status(502).json({ error: "Reading generation is temporarily unavailable. Please try again." });
@@ -362,7 +710,7 @@ function createApplication({ db, config, paypal, logger = console }) {
     }
 
     rotateSession(req, res, user.id);
-    res.json({ user: publicAccount(user) });
+    res.json({ user: publicAccount(user), csrfToken: req.sessionData.csrf_token });
   });
 
   app.post("/api/auth/signup", authLimiter, requireCsrf, async (req, res) => {
@@ -372,18 +720,28 @@ function createApplication({ db, config, paypal, logger = console }) {
     if (
       typeof username !== "string"
       || !/^[a-zA-Z0-9_.-]{3,32}$/.test(username)
-      || !validEmail(email)
-      || typeof password !== "string"
-      || password.length < 12
-      || password.length > 128
-      || (paypalOrderId !== undefined && typeof paypalOrderId !== "string")
+    ) {
+      return res.status(400).json({
+        error: "Choose a username with 3–32 letters, numbers, periods, underscores, or hyphens."
+      });
+    }
+    if (!validEmail(email)) {
+      return res.status(400).json({ error: "Enter a valid email address." });
+    }
+    if (!validClientPassword(password)) {
+      return res.status(400).json({
+        error: "Use a password of 8–12 characters with at least one number and symbol."
+      });
+    }
+    if (
+      (paypalOrderId !== undefined && typeof paypalOrderId !== "string")
       || (signupCode !== undefined && typeof signupCode !== "string")
       || (hasPaypalOrderId && paypalOrderId.length > 128)
       || (hasSignupCode && signupCode.length > 64)
-      || hasPaypalOrderId === hasSignupCode
+      || (hasPaypalOrderId && hasSignupCode)
     ) {
       return res.status(400).json({
-        error: "Use a valid signup code or completed payment, a 3–32 character username, a valid email, and a password of at least 12 characters."
+        error: "Signup details are invalid. A signup code and PayPal order cannot be used together."
       });
     }
 
@@ -396,7 +754,7 @@ function createApplication({ db, config, paypal, logger = console }) {
       if (!code) {
         return res.status(402).json({ error: "That signup code is invalid or has already been used." });
       }
-    } else {
+    } else if (hasPaypalOrderId) {
       const payment = db.prepare(
         "SELECT paypal_order_id, status, account_id FROM payment_orders WHERE paypal_order_id = ?"
       ).get(paypalOrderId);
@@ -427,7 +785,7 @@ function createApplication({ db, config, paypal, logger = console }) {
               (paypal_order_id, status, amount, currency, source, service_id, account_id, completed_at)
             VALUES (?, 'COMPLETED', '0.00', ?, 'admin_credit', 'admin-credit', ?, datetime('now'))
           `).run(`SIGNUP-CODE-CREDIT-${randomUUID()}`, config.paymentCurrency, accountId);
-        } else {
+        } else if (hasPaypalOrderId) {
           const claimed = db.prepare(`
             UPDATE payment_orders
             SET account_id = ?
@@ -445,7 +803,7 @@ function createApplication({ db, config, paypal, logger = console }) {
         "SELECT id, username, email, role FROM users WHERE id = ?"
       ).get(accountId);
       rotateSession(req, res, accountId);
-      res.status(201).json({ user: publicAccount(user) });
+      res.status(201).json({ user: publicAccount(user), csrfToken: req.sessionData.csrf_token });
     } catch (error) {
       if (error.code === "SQLITE_CONSTRAINT_UNIQUE") {
         return res.status(409).json({ error: "That username or email is already registered." });
@@ -460,6 +818,220 @@ function createApplication({ db, config, paypal, logger = console }) {
     }
   });
 
+  const recoveryMessage = "If a client account matches that email, a verification code has been sent.";
+  app.post("/api/auth/recovery/request", recoveryLimiter, requireCsrf, async (req, res) => {
+    const { email, purpose } = req.body || {};
+    if (!validEmail(email) || !["username", "password"].includes(purpose)) {
+      return res.status(400).json({ error: "Enter a valid email and choose username or password recovery." });
+    }
+    if (!emailSender.isConfigured()) {
+      return res.status(503).json({
+        error: "Account recovery email is not configured. Please use the Need Help form."
+      });
+    }
+
+    const user = db.prepare(`
+      SELECT id, username, email
+      FROM users
+      WHERE email = ? COLLATE NOCASE AND role = 'client'
+    `).get(email.trim());
+    if (!user) {
+      return res.json({ message: recoveryMessage });
+    }
+
+    const recentlySent = db.prepare(`
+      SELECT 1
+      FROM account_recovery_codes
+      WHERE account_id = ? AND purpose = ?
+        AND created_at > datetime('now', '-1 minute')
+    `).get(user.id, purpose);
+    if (recentlySent) {
+      return res.json({ message: recoveryMessage });
+    }
+
+    const code = newVerificationCode();
+    const codeHash = hashToken(code);
+    const expiresAt = Math.floor(Date.now() / 1000) + RECOVERY_CODE_TTL_SECONDS;
+    db.prepare(`
+      INSERT INTO account_recovery_codes (account_id, purpose, code_hash, expires_at, attempts)
+      VALUES (?, ?, ?, ?, 0)
+      ON CONFLICT(account_id, purpose) DO UPDATE SET
+        code_hash = excluded.code_hash,
+        expires_at = excluded.expires_at,
+        attempts = 0,
+        created_at = datetime('now')
+    `).run(user.id, purpose, codeHash, expiresAt);
+
+    const action = purpose === "username" ? "confirm your username recovery" : "reset your password";
+    try {
+      const delivery = await emailSender.send({
+        to: user.email,
+        subject: "Your 3rdEye verification code",
+        text: `Use this code to ${action}: ${code}\n\nThe code expires in 15 minutes. If you did not request this, you can ignore this email.`
+      });
+      res.json({
+        message: recoveryMessage,
+        ...(config.nodeEnv !== "production" && delivery.mocked ? { developmentCode: code } : {})
+      });
+    } catch (error) {
+      db.prepare(`
+        DELETE FROM account_recovery_codes
+        WHERE account_id = ? AND purpose = ? AND code_hash = ?
+      `).run(user.id, purpose, codeHash);
+      logger.error("Account recovery email could not be sent:", error.message);
+      res.json({ message: recoveryMessage });
+    }
+  });
+
+  app.post("/api/auth/recovery/complete", recoveryLimiter, requireCsrf, async (req, res) => {
+    const { email, purpose, code, newPassword } = req.body || {};
+    if (
+      !validEmail(email)
+      || !["username", "password"].includes(purpose)
+      || typeof code !== "string"
+      || !/^\d{8}$/.test(code)
+      || (purpose === "password" && !validClientPassword(newPassword))
+    ) {
+      return res.status(400).json({
+        error: purpose === "password"
+          ? "Enter the 8-digit code and a password of 8–12 characters with a number and symbol."
+          : "Enter the email address and valid 8-digit code."
+      });
+    }
+
+    const user = db.prepare(`
+      SELECT id, username
+      FROM users
+      WHERE email = ? COLLATE NOCASE AND role = 'client'
+    `).get(email.trim());
+    const invalidCode = () => res.status(400).json({
+      error: "That code is invalid or expired. Request a new code and try again."
+    });
+    if (!user) return invalidCode();
+
+    const now = Math.floor(Date.now() / 1000);
+    const storedCode = db.prepare(`
+      SELECT code_hash, expires_at, attempts
+      FROM account_recovery_codes
+      WHERE account_id = ? AND purpose = ?
+    `).get(user.id, purpose);
+    if (
+      !storedCode
+      || storedCode.expires_at <= now
+      || storedCode.attempts >= MAX_RECOVERY_CODE_ATTEMPTS
+    ) {
+      return invalidCode();
+    }
+    if (!verifyTokenHash(code, storedCode.code_hash)) {
+      db.prepare(`
+        UPDATE account_recovery_codes
+        SET attempts = attempts + 1
+        WHERE account_id = ? AND purpose = ? AND code_hash = ?
+      `).run(user.id, purpose, storedCode.code_hash);
+      return invalidCode();
+    }
+
+    if (purpose === "username") {
+      const completed = db.transaction(() => {
+        const current = db.prepare(`
+          SELECT code_hash, expires_at, attempts
+          FROM account_recovery_codes
+          WHERE account_id = ? AND purpose = ?
+        `).get(user.id, purpose);
+        if (
+          !current
+          || current.expires_at <= now
+          || current.attempts >= MAX_RECOVERY_CODE_ATTEMPTS
+          || !verifyTokenHash(code, current.code_hash)
+        ) return false;
+        return db.prepare(`
+          DELETE FROM account_recovery_codes
+          WHERE account_id = ? AND purpose = ? AND code_hash = ?
+        `).run(user.id, purpose, current.code_hash).changes === 1;
+      })();
+      if (!completed) return invalidCode();
+      return res.json({ username: user.username });
+    }
+
+    const passwordHash = await hashPassword(newPassword);
+    const completed = db.transaction(() => {
+      const current = db.prepare(`
+        SELECT code_hash, expires_at, attempts
+        FROM account_recovery_codes
+        WHERE account_id = ? AND purpose = ?
+      `).get(user.id, purpose);
+      if (
+        !current
+        || current.expires_at <= now
+        || current.attempts >= MAX_RECOVERY_CODE_ATTEMPTS
+        || !verifyTokenHash(code, current.code_hash)
+      ) return false;
+
+      db.prepare("UPDATE users SET password_hash = ? WHERE id = ?").run(passwordHash, user.id);
+      db.prepare("DELETE FROM account_recovery_codes WHERE account_id = ?").run(user.id);
+      db.prepare("DELETE FROM sessions WHERE account_id = ?").run(user.id);
+      return true;
+    })();
+    if (!completed) return invalidCode();
+    res.json({ message: "Your password was reset. Sign in with your new password." });
+  });
+
+  app.post("/api/auth/recovery/help", helpRequestLimiter, requireCsrf, async (req, res) => {
+    const {
+      name,
+      dateOfBirth,
+      lastReadingDate = "",
+      readingTopic = "",
+      responseEmail
+    } = req.body || {};
+    const normalizedName = typeof name === "string" ? name.trim() : "";
+    const normalizedTopic = typeof readingTopic === "string" ? readingTopic.trim() : "";
+    const normalizedLastReadingDate = typeof lastReadingDate === "string" ? lastReadingDate : "";
+    if (
+      normalizedName.length < 2
+      || normalizedName.length > 100
+      || !validPastDate(dateOfBirth)
+      || (lastReadingDate !== undefined && typeof lastReadingDate !== "string")
+      || (readingTopic !== undefined && typeof readingTopic !== "string")
+      || (normalizedLastReadingDate && !validPastDate(normalizedLastReadingDate))
+      || normalizedTopic.length > 500
+      || (!normalizedLastReadingDate && !normalizedTopic)
+      || !validEmail(responseEmail)
+    ) {
+      return res.status(400).json({
+        error: "Enter your name, date of birth, a valid contact email, and either a remembered reading date or topic."
+      });
+    }
+
+    db.prepare(`
+      INSERT INTO account_help_requests
+        (name, date_of_birth, last_reading_date, reading_topic, response_email)
+      VALUES (?, ?, ?, ?, ?)
+    `).run(
+      normalizedName,
+      dateOfBirth,
+      normalizedLastReadingDate || null,
+      normalizedTopic || null,
+      responseEmail.trim().toLowerCase()
+    );
+
+    if (validEmail(config.adminEmail) && emailSender.isConfigured() && config.emailMode === "smtp") {
+      try {
+        await emailSender.send({
+          to: config.adminEmail,
+          subject: "A new 3rdEye account-help request needs review",
+          text: "A new account-help request was submitted. Sign in to the 3rdEye admin portal to review it."
+        });
+      } catch (error) {
+        logger.error("Account-help notification could not be sent:", error.message);
+      }
+    }
+
+    res.status(201).json({
+      message: "Your request was received. An administrator will review it and contact the email you provided."
+    });
+  });
+
   app.post("/api/auth/logout", requireCsrf, (req, res) => {
     db.prepare("DELETE FROM sessions WHERE token_hash = ?").run(req.sessionData.token_hash);
     const anonymousSession = createSession();
@@ -471,6 +1043,166 @@ function createApplication({ db, config, paypal, logger = console }) {
       maxAge: SESSION_TTL_SECONDS * 1000
     });
     res.json({ csrfToken: anonymousSession.csrfToken });
+  });
+
+  app.put("/api/account/profile", requireCsrf, requireAccount, async (req, res) => {
+    const body = req.body || {};
+    const username = typeof body.username === "string" ? body.username.trim() : "";
+    const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+    const currentPassword = body.currentPassword;
+    if (
+      !/^[a-zA-Z0-9_.-]{3,32}$/.test(username)
+      || !validEmail(email)
+      || typeof currentPassword !== "string"
+      || currentPassword.length < 1
+      || currentPassword.length > 128
+    ) {
+      return res.status(400).json({ error: "Choose a valid username and email, and enter your current password." });
+    }
+
+    const account = db.prepare(
+      "SELECT id, password_hash FROM users WHERE id = ?"
+    ).get(req.sessionData.account_id);
+    if (!account) {
+      return res.status(401).json({ error: "Please sign in to continue." });
+    }
+    if (!(await verifyPassword(currentPassword, account.password_hash))) {
+      return res.status(403).json({ error: "Your current password is incorrect." });
+    }
+
+    try {
+      db.prepare("UPDATE users SET username = ?, email = ? WHERE id = ?")
+        .run(username, email, account.id);
+      const updatedAccount = db.prepare(
+        "SELECT id, username, email, role FROM users WHERE id = ?"
+      ).get(account.id);
+      res.json({ user: publicAccount(updatedAccount) });
+    } catch (error) {
+      if (error.code === "SQLITE_CONSTRAINT_UNIQUE") {
+        return res.status(409).json({ error: "That username or email is already in use." });
+      }
+      throw error;
+    }
+  });
+
+  app.get("/api/readings/profile", requireClient, (req, res) => {
+    res.json({ profile: getReadingProfile(db, req.sessionData.account_id) });
+  });
+
+  app.put("/api/readings/profile", requireCsrf, requireClient, (req, res) => {
+    const body = req.body || {};
+    const optionalText = (value, maxLength) => {
+      if (value === undefined || value === null || value === "") return "";
+      return typeof value === "string" && value.trim().length <= maxLength
+        ? value.trim()
+        : null;
+    };
+    const fullBirthName = optionalText(body.full_birth_name, 200);
+    const marriedName = optionalText(body.married_name, 200);
+    const requestedBirthTime = optionalText(body.birth_time, 20);
+    const birthTime = requestedBirthTime || "Unknown";
+    const locationId = typeof body.locationId === "string" ? body.locationId : "";
+    const selectedLocation = getCityDirectory().find((location) => location.id === locationId);
+
+    if (
+      !validPastDate(body.date_of_birth)
+      || fullBirthName === null
+      || marriedName === null
+      || requestedBirthTime === null
+      || body.consent !== true
+      || (birthTime !== "Unknown" && !/^([01]\d|2[0-3]):[0-5]\d$/.test(birthTime))
+      || !selectedLocation
+      || body.location !== selectedLocation.label
+    ) {
+      return res.status(400).json({ error: "Your birth details, location, and consent are required." });
+    }
+
+    saveReadingProfile(db, req.sessionData.account_id, {
+      date_of_birth: body.date_of_birth,
+      full_birth_name: fullBirthName,
+      married_name: marriedName,
+      birth_time: birthTime
+    }, selectedLocation);
+    res.json({ profile: getReadingProfile(db, req.sessionData.account_id) });
+  });
+
+  app.post("/api/readings/three-card", requireCsrf, requireClient, (req, res) => {
+    const body = req.body || {};
+    const category = typeof body.category === "string" ? body.category.trim() : "";
+    const subCategory = body.subCategory === undefined || body.subCategory === null
+      ? ""
+      : typeof body.subCategory === "string" && body.subCategory.trim().length <= 60
+        ? body.subCategory.trim()
+        : null;
+    const aiSummary = body.aiSummary === undefined || body.aiSummary === null
+      ? ""
+      : typeof body.aiSummary === "string" && body.aiSummary.trim().length <= 2000
+        ? body.aiSummary.trim()
+        : null;
+    const cards = Array.isArray(body.cards) && body.cards.length === 3
+      ? body.cards.map((card) => {
+          const name = typeof card?.name === "string" ? card.name.trim() : "";
+          const image = typeof card?.image === "string" ? card.image.trim() : "";
+          if (
+            !name || name.length > 100
+            || image.length > 2048
+            || (image && !/^https:\/\//i.test(image) && !image.startsWith("/"))
+          ) {
+            return null;
+          }
+          return { name, image };
+        })
+      : null;
+
+    if (
+      !THREE_CARD_CATEGORIES.has(category)
+      || subCategory === null
+      || !aiSummary
+      || !cards
+      || cards.some((card) => card === null)
+    ) {
+      return res.status(400).json({ error: "The three-card reading details are incomplete or invalid." });
+    }
+
+    const payload = {
+      username: req.sessionData.username,
+      category,
+      subCategory,
+      cards,
+      ai_summary: aiSummary
+    };
+
+    const savedReading = db.transaction(() => {
+      let quota = getThreeCardReadingQuota(db, req.sessionData.account_id);
+      let replacedOldest = false;
+      while (!quota.unlimited && quota.saved >= MAX_FREE_THREE_CARD_READINGS) {
+        const oldest = db.prepare(`
+          SELECT id
+          FROM three_card_readings
+          WHERE account_id = ?
+          ORDER BY created_at ASC, id ASC
+          LIMIT 1
+        `).get(req.sessionData.account_id);
+        if (!oldest) break;
+        db.prepare("DELETE FROM three_card_readings WHERE id = ? AND account_id = ?")
+          .run(oldest.id, req.sessionData.account_id);
+        replacedOldest = true;
+        quota = { ...quota, saved: quota.saved - 1 };
+      }
+
+      const result = db.prepare(`
+        INSERT INTO three_card_readings (account_id, payload)
+        VALUES (?, ?)
+      `).run(req.sessionData.account_id, JSON.stringify(payload));
+
+      return {
+        id: Number(result.lastInsertRowid),
+        replacedOldest,
+        readingQuota: getThreeCardReadingQuota(db, req.sessionData.account_id)
+      };
+    })();
+
+    res.status(201).json(savedReading);
   });
 
   app.get("/api/readings", requireClient, (req, res) => {
@@ -493,6 +1225,20 @@ function createApplication({ db, config, paypal, logger = console }) {
       updatedAt: reading.updated_at,
       hasBirthChartPdf: Boolean(reading.has_birth_chart_pdf),
       birthChartPdfFilename: reading.birth_chart_pdf_filename,
+      ...JSON.parse(reading.payload),
+      isReaderReading: true
+    }));
+
+    const threeCardReadings = db.prepare(`
+      SELECT id, payload, created_at
+      FROM three_card_readings
+      WHERE account_id = ?
+      ORDER BY created_at DESC, id DESC
+    `).all(req.sessionData.account_id).map((reading) => ({
+      id: `three-card-${reading.id}`,
+      createdAt: reading.created_at,
+      updatedAt: reading.created_at,
+      isThreeCardReading: true,
       ...JSON.parse(reading.payload)
     }));
 
@@ -519,7 +1265,18 @@ function createApplication({ db, config, paypal, logger = console }) {
       hasReading: Boolean(purchase.has_reading)
     }));
 
-    res.json({ readings, purchases });
+    const allReadings = [...readings, ...threeCardReadings].sort((a, b) => {
+      const aTimestamp = Date.parse(a.updatedAt || a.createdAt) || 0;
+      const bTimestamp = Date.parse(b.updatedAt || b.createdAt) || 0;
+      return bTimestamp - aTimestamp || String(b.id).localeCompare(String(a.id));
+    });
+
+    res.json({
+      profile: getReadingProfile(db, req.sessionData.account_id),
+      readings: allReadings,
+      purchases,
+      readingQuota: getThreeCardReadingQuota(db, req.sessionData.account_id)
+    });
   });
 
   app.get("/api/readings/:id/birth-chart-pdf", requireClient, (req, res) => {
@@ -541,16 +1298,32 @@ function createApplication({ db, config, paypal, logger = console }) {
       return res.status(400).json({ error: "Choose an available reading service." });
     }
 
+    let appBaseUrl;
+    try {
+      appBaseUrl = getPublicAppUrl(req, config);
+    } catch (error) {
+      logger.error("PayPal redirect URL configuration failed:", error.message);
+      return res.status(503).json({ error: "PayPal redirect checkout is not configured for this site." });
+    }
+    const returnUrl = new URL("checkout/return", appBaseUrl).href;
+    const cancelUrl = new URL(
+      `offers?serviceId=${encodeURIComponent(service.id)}&checkout=cancelled`,
+      appBaseUrl
+    ).href;
+
     try {
       const order = await paypal.createOrder({
         amount: service.amount,
         currency: service.currency,
         description: service.name,
-        serviceId: service.id
+        serviceId: service.id,
+        returnUrl,
+        cancelUrl
       });
       if (!order.id) {
         throw new Error("PayPal did not return an order ID.");
       }
+      const approvalUrl = getPayPalApprovalUrl(order, config);
 
       db.prepare(`
         INSERT INTO payment_orders
@@ -568,7 +1341,8 @@ function createApplication({ db, config, paypal, logger = console }) {
         serviceId: service.id,
         serviceName: service.name,
         amount: service.amount,
-        currency: service.currency
+        currency: service.currency,
+        approvalUrl
       });
     } catch (error) {
       logger.error("PayPal order creation failed:", error.message);
@@ -697,12 +1471,10 @@ function createApplication({ db, config, paypal, logger = console }) {
       typeof username !== "string"
       || !/^[a-zA-Z0-9_.-]{3,32}$/.test(username)
       || !validEmail(email)
-      || typeof password !== "string"
-      || password.length < 12
-      || password.length > 128
+      || !validClientPassword(password)
     ) {
       return res.status(400).json({
-        error: "Use a 3–32 character username, a valid email, and a password of at least 12 characters."
+        error: "Use a 3–32 character username, a valid email, and a password of 8–12 characters with at least one number and symbol."
       });
     }
 
@@ -753,6 +1525,40 @@ function createApplication({ db, config, paypal, logger = console }) {
       ORDER BY u.created_at DESC
     `).all();
     res.json({ clients });
+  });
+
+  app.get("/api/admin/account-help-requests", requireAdmin, (req, res) => {
+    res.setHeader("Cache-Control", "private, no-store");
+    const requests = db.prepare(`
+      SELECT id, name, date_of_birth AS dateOfBirth,
+             last_reading_date AS lastReadingDate,
+             reading_topic AS readingTopic,
+             response_email AS responseEmail,
+             status, created_at AS createdAt
+      FROM account_help_requests
+      ORDER BY CASE status WHEN 'open' THEN 0 WHEN 'reviewing' THEN 1 ELSE 2 END,
+               created_at DESC
+      LIMIT 100
+    `).all();
+    res.json({ requests });
+  });
+
+  app.patch("/api/admin/account-help-requests/:id/status", requireCsrf, requireAdmin, (req, res) => {
+    const requestId = Number(req.params.id);
+    const { status } = req.body || {};
+    if (!Number.isSafeInteger(requestId) || requestId < 1 || !["open", "reviewing", "resolved"].includes(status)) {
+      return res.status(400).json({ error: "Choose a valid request status." });
+    }
+
+    const result = db.prepare(`
+      UPDATE account_help_requests
+      SET status = ?
+      WHERE id = ?
+    `).run(status, requestId);
+    if (result.changes !== 1) {
+      return res.status(404).json({ error: "That help request was not found." });
+    }
+    res.json({ id: requestId, status });
   });
 
   app.get("/api/admin/purchases", requireAdmin, (req, res) => {
@@ -1017,28 +1823,28 @@ function createApplication({ db, config, paypal, logger = console }) {
   app.get("/admin/orders", (req, res) => {
     res.sendFile(path.join(rootDirectory, "admin.html"));
   });
-  app.get("/readings", (req, res) => {
-    const frontendEntry = path.join(frontendDirectory, "index.html");
+  const frontendEntry = path.join(frontendDirectory, "index.html");
+  const serveClientPage = (req, res) => {
     if (!fs.existsSync(frontendEntry)) {
+      if (config.nodeEnv !== "production") {
+        return res.sendFile(path.join(rootDirectory, "admin.html"));
+      }
       return res.status(503).send("The 3rdEye web app has not been built. Run npm run build first.");
     }
     res.sendFile(frontendEntry);
-  });
-  app.get("/", (req, res) => {
-    const frontendEntry = path.join(frontendDirectory, "index.html");
-    if (!fs.existsSync(frontendEntry)) {
-      return res.status(503).send("The 3rdEye web app has not been built. Run npm run build first.");
-    }
-    res.sendFile(frontendEntry);
-  });
+  };
+  app.get("/readings", serveClientPage);
+  app.get("/", serveClientPage);
 
   app.use((req, res) => {
     if (req.path.startsWith("/api/")) {
       return res.status(404).json({ error: "API endpoint not found." });
     }
-    const frontendEntry = path.join(frontendDirectory, "index.html");
     if (fs.existsSync(frontendEntry) && !path.extname(req.path)) {
       return res.sendFile(frontendEntry);
+    }
+    if (!fs.existsSync(frontendEntry) && config.nodeEnv !== "production" && !path.extname(req.path)) {
+      return res.sendFile(path.join(rootDirectory, "admin.html"));
     }
     res.status(404).send("Not found");
   });
@@ -1077,6 +1883,14 @@ async function start() {
       username: config.adminUsername,
       email: config.adminEmail,
       passwordHash: await hashPassword(config.adminPassword)
+    });
+  }
+
+  if (config.demoClientEnabled) {
+    createDemoClientSeeder(db, {
+      username: "demo",
+      email: "demo@example.com",
+      passwordHash: await hashPassword("Demo#123")
     });
   }
 

@@ -16,7 +16,7 @@ export default function Offers() {
 
         {/* Header */}
         <div className="mb-8">
-          <Link to="/" className="inline-flex items-center gap-1 text-gray-500 hover:text-gray-300 text-sm mb-4 transition-colors">
+          <Link to="/" className="button-link mb-4">
             ← Home
           </Link>
           <div className="text-center">
@@ -52,10 +52,10 @@ export default function Offers() {
             <ServiceCatalog />
 
             <div className="flex flex-col items-center gap-1 mt-1">
-              <p className="text-gray-500 text-xs">{user ? "Already have an account?" : "Already purchased or have a signup code?"}</p>
+              <p className="text-gray-500 text-xs">{user ? "Already have an account?" : "Create a free account or sign in:"}</p>
               <Link
-              to={user ? "/account" : "/login"}
-                className="text-purple-400/80 hover:text-purple-300 text-sm font-semibold transition-colors"
+                to={user ? "/account" : "/login"}
+                className="button-link mt-1"
               >
               {user ? "View your account" : "Sign in or create an account"}
               </Link>

@@ -110,7 +110,7 @@ export default function StepCardReveal({ card, message, onNext, onBack, onDrawAn
         <button
           onClick={onDrawAnother}
           disabled={loading}
-          className="text-purple-400/70 hover:text-purple-300 text-sm transition-colors disabled:opacity-40"
+          className="button-link w-full disabled:opacity-40"
         >
           🔮 Get another free card
         </button>

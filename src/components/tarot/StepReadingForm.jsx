@@ -1,22 +1,46 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
 
-export default function StepReadingForm({ data, onUpdate, onNext, onBack, onSkip }) {
+export default function StepReadingForm({ data, onUpdate, onNext, onBack }) {
   const [errors, setErrors] = useState({});
+  const dateOfBirthRef = useRef(null);
+  const consentRef = useRef(null);
 
   const validate = () => {
     const errs = {};
-    if (!data.date_of_birth) errs.date_of_birth = "Date of birth is required";
+    const birthDate = typeof data.date_of_birth === "string" && /^\d{4}-\d{2}-\d{2}$/.test(data.date_of_birth)
+      ? new Date(`${data.date_of_birth}T00:00:00.000Z`)
+      : null;
+    if (
+      !birthDate
+      || Number.isNaN(birthDate.getTime())
+      || birthDate.toISOString().slice(0, 10) !== data.date_of_birth
+      || data.date_of_birth > new Date().toISOString().slice(0, 10)
+    ) {
+      errs.date_of_birth = "Enter a valid date of birth that is not in the future";
+    }
+    if (!data.consent) errs.consent = "Consent is required to continue";
     setErrors(errs);
+    if (errs.date_of_birth) {
+      dateOfBirthRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      dateOfBirthRef.current?.querySelector("input")?.focus({ preventScroll: true });
+    } else if (errs.consent) {
+      consentRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      consentRef.current?.querySelector("button")?.focus({ preventScroll: true });
+    }
     return Object.keys(errs).length === 0;
+  };
+
+  const advance = () => {
+    if (validate()) onNext();
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (validate()) onNext();
+    advance();
   };
 
   const inputClass = "bg-white/5 border-purple-800/30 text-white placeholder:text-gray-500 h-12 rounded-xl focus:border-purple-600";
@@ -46,6 +70,32 @@ export default function StepReadingForm({ data, onUpdate, onNext, onBack, onSkip
       </p>
 
       <form onSubmit={handleSubmit} className="w-full max-w-sm space-y-4">
+        <div className="flex justify-end">
+          <button
+            type="button"
+            onClick={advance}
+            className="rounded-full border border-purple-700/40 px-3 py-1.5 text-xs font-medium text-purple-300 transition hover:border-purple-500/60 hover:text-purple-100"
+          >
+            Skip for now ↓
+          </button>
+        </div>
+
+        {/* Date of Birth */}
+        <div ref={dateOfBirthRef}>
+          <Label className="text-gray-400 text-xs mb-1 block">Date of Birth <span className="text-purple-400">(required)</span></Label>
+          <Input
+            type="date"
+            required
+            max={new Date().toISOString().slice(0, 10)}
+            value={data.date_of_birth || ""}
+            onChange={(e) => {
+              onUpdate({ date_of_birth: e.target.value });
+              setErrors((current) => ({ ...current, date_of_birth: "" }));
+            }}
+            className={inputClass}
+          />
+          {errors.date_of_birth && <p className="text-red-400 text-xs mt-1">{errors.date_of_birth}</p>}
+        </div>
 
         {/* Full Birth Name */}
         <div>
@@ -69,19 +119,6 @@ export default function StepReadingForm({ data, onUpdate, onNext, onBack, onSkip
             className={inputClass}
           />
           <p className="text-gray-600 text-[11px] mt-1">If different from birth name — both will be used in your reading</p>
-        </div>
-
-        {/* Date of Birth */}
-        <div>
-          <Label className="text-gray-400 text-xs mb-1 block">Date of Birth <span className="text-purple-400">(required)</span></Label>
-          <Input
-            type="date"
-            required
-            value={data.date_of_birth || ""}
-            onChange={(e) => onUpdate({ date_of_birth: e.target.value })}
-            className={inputClass}
-          />
-          {errors.date_of_birth && <p className="text-red-400 text-xs mt-1">{errors.date_of_birth}</p>}
         </div>
 
         {/* Birth Time */}
@@ -109,30 +146,24 @@ export default function StepReadingForm({ data, onUpdate, onNext, onBack, onSkip
           </div>
         </div>
 
-        {/* Exact Location */}
-        <div>
-          <Label className="text-gray-400 text-xs mb-1 block">Exact Birth Location <span className="text-gray-500">(optional)</span></Label>
-          <Input
-            placeholder="City, State/Province, Country — e.g. Austin, TX, USA"
-            value={data.location || ""}
-            onChange={(e) => onUpdate({ location: e.target.value })}
-            className={inputClass}
-          />
-          <p className="text-gray-600 text-[11px] mt-1">Be as specific as possible — city + country required for birth chart</p>
-        </div>
-
         {/* Consent */}
-        <div className="flex items-start gap-3 pt-2">
+        <div ref={consentRef} className="flex items-start gap-3 pt-2">
           <Checkbox
             id="consent"
+            aria-required="true"
+            aria-invalid={Boolean(errors.consent)}
             checked={data.consent || false}
-            onCheckedChange={(checked) => onUpdate({ consent: checked })}
+            onCheckedChange={(checked) => {
+              onUpdate({ consent: checked === true });
+              setErrors((current) => ({ ...current, consent: "" }));
+            }}
             className="mt-1 border-purple-600/50 data-[state=checked]:bg-purple-700 data-[state=checked]:border-purple-600"
           />
           <label htmlFor="consent" className="text-gray-400 text-xs leading-relaxed cursor-pointer">
-            I consent to receiving a tarot reading for spiritual guidance and entertainment purposes.
+            I consent to receiving a tarot reading for spiritual guidance and entertainment purposes. <span className="text-purple-400">(required)</span>
           </label>
         </div>
+        {errors.consent && <p className="text-red-400 text-xs" role="alert">{errors.consent}</p>}
         <motion.button
           type="submit"
           whileHover={{ scale: 1.02 }}
@@ -145,7 +176,7 @@ export default function StepReadingForm({ data, onUpdate, onNext, onBack, onSkip
         </motion.button>
         <button
           type="button"
-          onClick={onSkip}
+          onClick={advance}
           className="w-full min-h-11 rounded-full border border-purple-500/60 bg-purple-900/20 px-6 py-3 text-purple-200 font-semibold hover:bg-purple-800/40 transition-colors"
         >
           Skip for now

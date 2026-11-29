@@ -208,7 +208,7 @@ export default function StepZodiacReading({ onBack, onDone }) {
 
                 <button
                   onClick={onDone}
-                  className="text-gray-500 hover:text-gray-300 text-sm text-center transition-colors"
+                  className="button-link w-full"
                 >
                   Return to Tarot Reading
                 </button>

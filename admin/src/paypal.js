@@ -57,7 +57,7 @@ export function createPayPalClient({ clientId, clientSecret, environment, webhoo
   return {
     isConfigured: () => Boolean(clientId && clientSecret),
 
-    async createOrder({ amount, currency, description, serviceId }) {
+    async createOrder({ amount, currency, description, serviceId, returnUrl, cancelUrl }) {
       return request("/v2/checkout/orders", {
         method: "POST",
         headers: { "PayPal-Request-Id": randomUUID() },
@@ -69,6 +69,8 @@ export function createPayPalClient({ clientId, clientSecret, environment, webhoo
             ...(serviceId ? { custom_id: serviceId } : {})
           }],
           application_context: {
+            return_url: returnUrl,
+            cancel_url: cancelUrl,
             user_action: "PAY_NOW",
             shipping_preference: "NO_SHIPPING"
           }

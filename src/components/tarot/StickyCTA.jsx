@@ -18,6 +18,12 @@ export default function StickyCTA({ onHome, onDrawCard }) {
         Home
       </button>
       <button
+        onClick={() => navigate("/offers")}
+        className="px-4 py-2.5 rounded-full border border-amber-700/40 bg-amber-950/20 hover:bg-amber-950/40 text-amber-200 font-semibold text-sm transition-all"
+      >
+        Offers
+      </button>
+      <button
         onClick={onDrawCard}
         className="relative flex-1 py-2.5 rounded-full overflow-hidden group"
       >

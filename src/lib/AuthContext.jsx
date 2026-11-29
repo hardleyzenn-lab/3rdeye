@@ -56,6 +56,11 @@ export const AuthProvider = ({ children }) => {
     setAuthError("");
   };
 
+  const updateUser = (updatedUser) => {
+    setUser(updatedUser);
+    setAuthError("");
+  };
+
   return (
     <AuthContext.Provider value={{
     user,
@@ -66,6 +71,7 @@ export const AuthProvider = ({ children }) => {
     logout,
     login,
     signup,
+    updateUser,
     refreshSession,
     }}>
       {children}

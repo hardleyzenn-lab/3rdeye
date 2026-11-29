@@ -1,5 +1,12 @@
 # Dark Side of the Moon Oracle
 
+## Production hosting
+Deploy the full app to Render using the Blueprint in `render.yaml` and the `render-deploy` branch. The Render service serves both the React frontend and Express API from one origin, which is required for the app's cookie-based login to work reliably.
+
+The Blueprint uses a paid web service and a 1 GB persistent disk for the SQLite database. Set the prompted `ADMIN_USERNAME`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` values in Render; the password must be at least 12 characters. Configure SMTP environment variables in Render to enable account recovery by email, and configure PayPal credentials before enabling live checkout.
+
+GitHub Pages can host only the static frontend; it cannot run the API or persist accounts. The Pages version therefore cannot support login, signup, checkout, or other `/api` features.
+
 ## Description
 The "Dark Side of the Moon Oracle" is a unique tarot reading application that combines the traditional art of tarot with modern technology to provide users with insightful and context-aware interpretations of their readings. 
 
@@ -10,11 +17,12 @@ The "Dark Side of the Moon Oracle" is a unique tarot reading application that co
 - **Reading history**: Users can save and view their past readings.
 - **Animations**: Engaging animations enhance the user experience during readings.
 
-## How to Use
-1. Navigate to the `index.html` file to load the landing page.
-2. Select a spread type and enter your question in the provided input.
-3. Click 'Start Reading' to see your tarot cards drawn and interpreted based on their positions.
-4. Review your reading and save it if desired.
+## Local Development
+1. From the repository root, install dependencies with `npm ci`.
+2. Start the app with `npm run dev`.
+3. Open the local URL printed by Vite (usually `http://localhost:5173`).
+
+Do not open `index.html` directly from disk. It loads React source modules that need Vite to serve and compile them.
 
 ## File Structure
 - `index.html`: The landing page of the application.
@@ -25,10 +33,8 @@ The "Dark Side of the Moon Oracle" is a unique tarot reading application that co
 - `oracle-main.js`: Main logic for the oracle app, handling user interactions and readings.
 - `oracle-styles.css`: CSS file for styling the application.
 
-## Setup Instructions
-1. Clone the repository: `git clone https://github.com/hardleyzenn-lab/3rdeye.git`
-2. Navigate into the project directory: `cd 3rdeye`
-3. Open `index.html` in your web browser to start using the oracle.
+## Production Build
+Run `npm run build` from the repository root. Vite writes the deployable site to `dist`.
 
 ## Customization Guide
 - To change the logo, replace `LOGO_URL_HERE` in the HTML file with the URL of your logo image.

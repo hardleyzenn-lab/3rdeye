@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3rdEye - Admin Portal & Client Gateway</title>
+  <title>Extended Reading - Admin Portal & Client Gateway</title>
+  <script>
+    if (window.location.protocol === 'file:') {
+      window.location.replace('http://localhost:3001/');
+    }
+  </script>
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -114,35 +119,21 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
       
       <!-- Brand Identity -->
-      <div class="flex items-center space-x-3 cursor-pointer" @click="currentTab = 'gateway'">
+      <div class="flex items-center space-x-3 cursor-pointer" @click="currentTab = 'admin'">
         <div class="w-10 h-10 rounded-xl bg-brand-card border border-brand-purple/40 flex items-center justify-center text-brand-gold purple-glow">
           <i data-lucide="sparkles" class="w-5 h-5"></i>
         </div>
         <div>
-          <h1 class="font-cinzel text-lg font-bold tracking-wider purple-gradient-text">3RDEYE</h1>
+          <h1 class="font-cinzel text-lg font-bold tracking-wider purple-gradient-text">EXTENDED READING</h1>
           <p class="text-[11px] text-slate-400 font-medium">Tarot & Astrological Gateway</p>
         </div>
       </div>
 
-      <!-- Mode Selector Controls -->
       <div class="flex items-center gap-2 bg-black/50 p-1 rounded-xl border border-brand-border">
-        <button 
-          @click="currentTab = 'admin'" 
-          :class="currentTab === 'admin' ? 'bg-brand-purple text-white font-medium shadow-lg' : 'text-slate-400 hover:text-slate-200'"
-          class="px-3.5 py-1.5 rounded-lg text-xs transition flex items-center gap-2"
-        >
+        <span class="px-3.5 py-1.5 rounded-lg text-xs text-white bg-brand-purple font-medium shadow-lg flex items-center gap-2">
           <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
           <span>Admin Reader Portal</span>
-        </button>
-
-        <button 
-          @click="currentTab = 'gateway'; $nextTick(() => loadPayPalSdk())" 
-          :class="currentTab === 'gateway' || currentTab === 'client-output' ? 'bg-brand-gold text-brand-bg font-semibold shadow-lg' : 'text-slate-400 hover:text-slate-200'"
-          class="px-3.5 py-1.5 rounded-lg text-xs transition flex items-center gap-2"
-        >
-          <i data-lucide="lock" class="w-3.5 h-3.5"></i>
-          <span>Client Access Gateway</span>
-        </button>
+        </span>
       </div>
 
     </div>
@@ -1037,14 +1028,14 @@
 
   <!-- FOOTER -->
   <footer class="border-t border-brand-border/60 py-6 text-center text-xs text-slate-500 mt-auto">
-    <p class="font-cinzel tracking-wider">3RDEYE &bull; Powered by Rider-Waite Visual System</p>
+    <p class="font-cinzel tracking-wider">EXTENDED READING &bull; Powered by Rider-Waite Visual System</p>
   </footer>
 
   <!-- APP STATE & DATA LOGIC -->
   <script>
     function extendedReadingApp() {
       return {
-        currentTab: 'gateway',
+        currentTab: 'admin',
         csrfToken: '',
         authUser: null,
         authError: '',
@@ -1244,9 +1235,20 @@
         },
 
         async apiRequest(url, options = {}) {
-          const method = options.method || 'GET';
+          const method = (options.method || 'GET').toUpperCase();
           const headers = { ...(options.headers || {}) };
-          if (method !== 'GET' && this.csrfToken) {
+          if (method !== 'GET' && method !== 'HEAD') {
+            const bootstrapResponse = await fetch('/api/bootstrap', {
+              credentials: 'same-origin'
+            });
+            const bootstrapData = await bootstrapResponse.json().catch(() => ({}));
+            if (!bootstrapResponse.ok) {
+              throw new Error(bootstrapData.error || 'Could not refresh your session. Please try again.');
+            }
+            if (typeof bootstrapData.csrfToken !== 'string' || !bootstrapData.csrfToken) {
+              throw new Error('Your session expired. Refresh the page and try again.');
+            }
+            this.csrfToken = bootstrapData.csrfToken;
             headers['X-CSRF-Token'] = this.csrfToken;
           }
           if (options.body && !headers['Content-Type']) {
@@ -1263,6 +1265,7 @@
           if (!response.ok) {
             throw new Error(data.error || 'The server could not complete the request.');
           }
+          if (typeof data.csrfToken === 'string') this.csrfToken = data.csrfToken;
           return data;
         },
 
@@ -1431,7 +1434,7 @@
             this.paidOrderServiceId = '';
             sessionStorage.removeItem('pendingPaidOrderId');
             sessionStorage.removeItem('pendingPaidServiceId');
-            this.currentTab = 'gateway';
+            this.currentTab = 'admin';
             await this.loadBootstrap();
           } catch (error) {
             this.authError = error.message;
@@ -1451,7 +1454,7 @@
             this.loginPassword = '';
             this.paypalButtonsRendered = false;
             await this.loadBootstrap();
-            this.currentTab = this.authUser?.role === 'admin' ? 'admin' : 'gateway';
+            this.currentTab = 'admin';
           } catch (error) {
             this.authError = error.message;
           }
@@ -1469,7 +1472,7 @@
             this.clientReadings = [];
             this.clientPurchases = [];
             this.activeClientReading = null;
-            this.currentTab = 'gateway';
+            this.currentTab = 'admin';
             this.paymentNotice = '';
             this.paypalButtonsRendered = false;
             this.$nextTick(() => this.loadPayPalSdk());
@@ -1793,7 +1796,7 @@
 
         returnToAccount() {
           this.activeClientReading = null;
-          this.currentTab = 'gateway';
+          this.currentTab = 'admin';
           this.$nextTick(() => this.mountPayPalButtons());
         }
       };

@@ -86,3 +86,9 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer components {
+  .button-link {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-purple-700/50 bg-purple-900/20 px-5 py-3.5 text-base font-semibold text-purple-200 transition-all hover:bg-purple-900/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400;
+  }
+}

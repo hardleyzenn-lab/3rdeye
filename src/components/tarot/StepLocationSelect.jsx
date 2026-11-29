@@ -1,84 +1,81 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { MapPin, Loader2, Search } from "lucide-react";
-
-// Common city suggestions for quick picks
-const QUICK_PICKS = [
-  "New York, NY, USA",
-  "Los Angeles, CA, USA",
-  "Chicago, IL, USA",
-  "Houston, TX, USA",
-  "London, England, UK",
-  "Toronto, Ontario, Canada",
-  "Sydney, NSW, Australia",
-  "Mexico City, CDMX, Mexico",
-];
+import { Loader2, MapPin, Search } from "lucide-react";
+import { apiRequest } from "@/api/client";
 
 export default function StepLocationSelect({ data, onUpdate, onNext, onBack }) {
-  const [query, setQuery] = useState(data.location || "");
+  const [selectedLocation, setSelectedLocation] = useState(() => {
+    if (!data.locationId || !data.locationCoordinates || !data.location) return null;
+    return {
+      id: data.locationId,
+      label: data.location,
+      latitude: data.locationCoordinates.latitude,
+      longitude: data.locationCoordinates.longitude,
+    };
+  });
+  const [query, setQuery] = useState(selectedLocation?.label || "");
   const [suggestions, setSuggestions] = useState([]);
-  const [detecting, setDetecting] = useState(false);
+  const [searching, setSearching] = useState(false);
   const [error, setError] = useState("");
-  const debounceRef = useRef(null);
 
-  // Filter suggestions based on query
   useEffect(() => {
-    clearTimeout(debounceRef.current);
-    if (query.length < 2) {
+    const searchTerm = query.trim();
+    if (searchTerm.length < 2 || selectedLocation?.label === searchTerm) {
       setSuggestions([]);
-      return;
+      setSearching(false);
+      return undefined;
     }
-    debounceRef.current = setTimeout(() => {
-      const lower = query.toLowerCase();
-      const filtered = QUICK_PICKS.filter((s) => s.toLowerCase().includes(lower));
-      // Also generate basic suggestion if not in list
-      if (filtered.length === 0 && query.length > 3) {
-        setSuggestions([query]);
-      } else {
-        setSuggestions(filtered);
-      }
-    }, 250);
-    return () => clearTimeout(debounceRef.current);
-  }, [query]);
 
-  const handleDetect = () => {
-    setDetecting(true);
-    setError("");
-    navigator.geolocation?.getCurrentPosition(
-      async (pos) => {
-        try {
-          const { latitude, longitude } = pos.coords;
-          const res = await fetch(
-            `https://nominatim.openstreetmap.org/reverse?lat=${latitude}&lon=${longitude}&format=json`
-          );
-          const json = await res.json();
-          const addr = json.address;
-          const city = addr.city || addr.town || addr.village || "";
-          const state = addr.state || "";
-          const country = addr.country || "";
-          const location = [city, state, country].filter(Boolean).join(", ");
-          setQuery(location);
-          onUpdate({ location });
-        } catch {
-          setError("Could not detect location. Please type it in.");
-        }
-        setDetecting(false);
-      },
-      () => {
-        setError("Location access denied. Please type your city.");
-        setDetecting(false);
+    let active = true;
+    const timer = setTimeout(async () => {
+      setSearching(true);
+      setError("");
+      try {
+        const result = await apiRequest(`/api/locations/search?q=${encodeURIComponent(searchTerm)}`);
+        if (active) setSuggestions(result.locations);
+      } catch (requestError) {
+        if (active) setError(requestError.message);
+      } finally {
+        if (active) setSearching(false);
       }
-    );
+    }, 350);
+
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [query, selectedLocation]);
+
+  const handleQueryChange = (event) => {
+    const value = event.target.value;
+    setQuery(value);
+    setSelectedLocation(null);
+    setSuggestions([]);
+    setSearching(false);
+    setError("");
+    onUpdate({ location: "", locationId: null, locationCoordinates: null });
   };
 
-  const handleSelect = (loc) => {
-    setQuery(loc);
+  const handleSelect = (location) => {
+    setSelectedLocation(location);
+    setQuery(location.label);
     setSuggestions([]);
-    onUpdate({ location: loc });
+    setError("");
+    onUpdate({
+      location: location.label,
+      locationId: location.id,
+      locationCoordinates: {
+        latitude: location.latitude,
+        longitude: location.longitude,
+      },
+    });
   };
 
   const handleConfirm = () => {
-    if (query.trim()) onUpdate({ location: query.trim() });
+    if (!selectedLocation) {
+      setError("Choose a city from the search results before continuing.");
+      return;
+    }
     onNext();
   };
 
@@ -87,9 +84,10 @@ export default function StepLocationSelect({ data, onUpdate, onNext, onBack }) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -20 }}
-      className="flex flex-col items-center min-h-[80vh] px-5 py-10"
+      className="flex min-h-[80vh] flex-col items-center px-5 py-10"
     >
       <button
+        type="button"
         onClick={onBack}
         className="self-start mb-6 min-h-11 px-4 py-2 rounded-full border border-purple-500/60 bg-purple-900/30 text-purple-100 hover:bg-purple-800/50 transition-colors flex items-center gap-2 text-base font-semibold"
       >
@@ -99,83 +97,80 @@ export default function StepLocationSelect({ data, onUpdate, onNext, onBack }) {
       <div className="text-3xl mb-4 opacity-70">🌍</div>
       <h2 className="text-2xl font-bold text-white mb-2 text-center">Where Were You Born?</h2>
       <p className="text-gray-400 text-sm mb-8 text-center max-w-xs">
-        Your birth location powers your astrological chart.
+        Search the worldwide city list, select your birth location, then confirm it to continue.
       </p>
 
-      {/* Auto-detect button */}
-      <button
-        onClick={handleDetect}
-        disabled={detecting}
-        className="flex items-center gap-2 px-5 py-3 mb-5 rounded-full border border-purple-700/40 bg-purple-900/20 hover:bg-purple-900/40 text-purple-200 text-sm font-semibold transition-all disabled:opacity-50 w-full max-w-sm justify-center"
-      >
-        {detecting ? <Loader2 className="w-4 h-4 animate-spin" /> : <MapPin className="w-4 h-4" />}
-        {detecting ? "Detecting…" : "Auto-Detect My Location"}
-      </button>
-
-      <div className="w-full max-w-sm relative">
-        {/* Search input */}
+      <div className="relative w-full max-w-sm">
+        <label htmlFor="birth-location-search" className="mb-2 block text-gray-300 text-sm">
+          Birth city
+        </label>
         <div className="relative">
-          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500 pointer-events-none" />
+          <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" />
           <input
-            type="text"
-            placeholder="City, State/Province, Country"
+            id="birth-location-search"
+            type="search"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-controls="birth-location-results"
+            aria-expanded={suggestions.length > 0}
+            autoComplete="off"
+            placeholder="Type a city, region, or country"
             value={query}
-            onChange={(e) => { setQuery(e.target.value); setError(""); }}
-            className="w-full h-12 pl-10 pr-4 bg-white/5 border border-purple-800/30 text-white placeholder:text-gray-500 rounded-xl text-sm focus:outline-none focus:border-purple-600 transition-colors"
+            onChange={handleQueryChange}
+            className="h-12 w-full rounded-xl border border-purple-800/30 bg-white/5 pl-10 pr-4 text-sm text-white placeholder:text-gray-500 transition-colors focus:border-purple-600 focus:outline-none"
           />
+          {searching && <Loader2 className="absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 animate-spin text-purple-300" />}
         </div>
 
-        {/* Dropdown suggestions */}
         {suggestions.length > 0 && (
-          <motion.div
-            initial={{ opacity: 0, y: -4 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="absolute top-full left-0 right-0 mt-1 bg-[#12091f] border border-purple-800/40 rounded-xl overflow-hidden z-20 shadow-2xl"
+          <ul
+            id="birth-location-results"
+            role="listbox"
+            className="absolute left-0 right-0 top-full z-20 mt-1 max-h-64 overflow-y-auto rounded-xl border border-purple-800/40 bg-[#12091f] shadow-2xl"
           >
-            {suggestions.map((s) => (
-              <button
-                key={s}
-                onClick={() => handleSelect(s)}
-                className="w-full text-left px-4 py-3 text-gray-300 text-sm hover:bg-purple-900/30 transition-all flex items-center gap-2 border-b border-purple-900/20 last:border-0"
-              >
-                <MapPin className="w-3.5 h-3.5 text-purple-400 flex-shrink-0" />
-                {s}
-              </button>
+            {suggestions.map((location) => (
+              <li key={location.id} role="presentation">
+                <button
+                  type="button"
+                  role="option"
+                  aria-selected={selectedLocation?.id === location.id}
+                  onClick={() => handleSelect(location)}
+                  className="flex w-full items-center gap-3 border-b border-purple-900/20 px-4 py-3 text-left text-sm text-gray-200 transition last:border-0 hover:bg-purple-900/30"
+                >
+                  <MapPin className="h-4 w-4 shrink-0 text-purple-400" />
+                  <span>{location.label}</span>
+                </button>
+              </li>
             ))}
-          </motion.div>
+          </ul>
         )}
       </div>
 
-      {/* Quick picks */}
-      {!query && (
-        <div className="w-full max-w-sm mt-4">
-          <p className="text-gray-600 text-xs mb-2 text-center">Quick picks</p>
-          <div className="flex flex-wrap gap-2 justify-center">
-            {QUICK_PICKS.slice(0, 6).map((s) => (
-              <button
-                key={s}
-                onClick={() => handleSelect(s)}
-                className="px-3 py-1.5 rounded-full bg-white/5 border border-purple-800/30 text-gray-400 text-xs hover:bg-white/10 transition-all"
-              >
-                {s.split(",")[0]}
-              </button>
-            ))}
-          </div>
-        </div>
+      {query.trim().length >= 2 && !searching && suggestions.length === 0 && !error && !selectedLocation && (
+        <p className="mt-3 w-full max-w-sm text-center text-xs text-gray-500">
+          No city found. Try another spelling or include the region or country.
+        </p>
+      )}
+      {error && <p role="alert" className="mt-3 w-full max-w-sm text-center text-sm text-red-300">{error}</p>}
+
+      {selectedLocation && (
+        <p role="status" className="mt-4 flex w-full max-w-sm items-center gap-2 rounded-lg border border-green-800/40 bg-green-950/30 p-3 text-sm text-green-200">
+          <MapPin className="h-4 w-4 shrink-0" />
+          Confirmed selection: {selectedLocation.label}
+        </p>
       )}
 
-      {error && <p className="text-red-400 text-xs mt-3">{error}</p>}
-
-      {/* Confirm button */}
       <motion.button
-        whileHover={{ scale: 1.02 }}
-        whileTap={{ scale: 0.97 }}
+        type="button"
+        whileHover={selectedLocation ? { scale: 1.02 } : undefined}
+        whileTap={selectedLocation ? { scale: 0.97 } : undefined}
         onClick={handleConfirm}
-        className="relative w-full max-w-sm py-4 rounded-full text-white font-semibold text-base overflow-hidden group mt-8"
+        disabled={!selectedLocation || searching}
+        className="relative mt-8 w-full max-w-sm overflow-hidden rounded-full py-4 text-base font-semibold text-white transition disabled:cursor-not-allowed disabled:opacity-40"
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-red-900 via-red-800 to-purple-900 group-hover:from-red-800 group-hover:to-purple-800 transition-all" />
-        <div className="absolute inset-0 border border-red-600/30 rounded-full" />
-        <span className="relative z-10">{query.trim() ? "Confirm Location → Continue" : "Continue without Location →"}</span>
+        <div className="absolute inset-0 bg-gradient-to-r from-red-900 via-red-800 to-purple-900" />
+        <div className="absolute inset-0 rounded-full border border-red-600/30" />
+        <span className="relative z-10">Confirm Location → Continue</span>
       </motion.button>
     </motion.div>
   );

@@ -15,10 +15,11 @@ export async function apiRequest(path, { method = "GET", body, headers = {} } = 
     requestHeaders.set("Content-Type", "application/json");
   }
 
-  if (normalizedMethod !== "GET" && normalizedMethod !== "HEAD" && !csrfToken) {
-    await loadBootstrap();
-  }
   if (normalizedMethod !== "GET" && normalizedMethod !== "HEAD") {
+    await loadBootstrap();
+    if (!csrfToken) {
+      throw new ApiError("Your session expired. Refresh the page and try again.", 403);
+    }
     requestHeaders.set("X-CSRF-Token", csrfToken);
   }
 

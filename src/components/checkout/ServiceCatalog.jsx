@@ -1,13 +1,12 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { Check, Loader2 } from "lucide-react";
+import { Loader2 } from "lucide-react";
 import { apiRequest } from "@/api/client";
 import CheckoutPanel from "@/components/checkout/CheckoutPanel";
 
 export default function ServiceCatalog() {
   const [services, setServices] = useState([]);
   const [paypal, setPaypal] = useState(null);
-  const [selectedId, setSelectedId] = useState("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
@@ -25,7 +24,6 @@ export default function ServiceCatalog() {
         }));
         setServices(catalog);
         setPaypal(state.paypal);
-        setSelectedId(catalog[0]?.id || "");
       })
       .catch((requestError) => { if (active) setError(requestError.message); })
       .finally(() => { if (active) setLoading(false); });
@@ -42,44 +40,32 @@ export default function ServiceCatalog() {
     return <p className="text-center text-gray-500 text-sm py-10">The service catalog is empty.</p>;
   }
 
-  const selectedService = services.find((service) => service.id === selectedId);
-
   return (
     <div className="flex flex-col gap-5">
       {services.map((service, index) => (
-        <motion.button
-          type="button"
+        <motion.article
           key={service.id}
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: index * 0.06 }}
-          onClick={() => setSelectedId(service.id)}
-          aria-pressed={selectedId === service.id}
-          className={`relative rounded-2xl border text-left transition-all ${
-            selectedId === service.id
-              ? "border-purple-500/60 bg-purple-900/20"
-              : "border-purple-800/30 bg-white/5 hover:bg-white/10"
-          }`}
+          className="rounded-2xl border border-purple-500/40 bg-gradient-to-br from-purple-950/60 via-black/70 to-black/90 shadow-[0_0_28px_rgba(168,85,247,0.12)]"
         >
           <div className="p-5">
-            <div className="flex items-center justify-between gap-3 mb-3">
+            <div className="flex items-start justify-between gap-4 mb-3">
               <span className="flex items-center gap-3 text-white font-bold">
                 <span className="text-2xl">{service.icon}</span>
                 {service.name}
               </span>
-              <span className="text-amber-300 font-bold">${service.price.toFixed(2)}</span>
+              <div className="flex shrink-0 flex-col items-end gap-0.5">
+                <span className="text-amber-300 font-bold">${service.price.toFixed(2)}</span>
+                <CheckoutPanel offering={service} paypal={paypal} />
+              </div>
             </div>
             <p className="text-gray-400 text-sm">{service.description}</p>
             <p className="text-purple-300/80 text-xs mt-3">{service.fulfillment}</p>
           </div>
-          {selectedId === service.id && (
-            <span className="absolute top-3 right-3 w-5 h-5 rounded-full bg-purple-500 flex items-center justify-center">
-              <Check className="w-3 h-3 text-white" />
-            </span>
-          )}
-        </motion.button>
+        </motion.article>
       ))}
-      <CheckoutPanel offering={selectedService} paypal={paypal} />
     </div>
   );
 }

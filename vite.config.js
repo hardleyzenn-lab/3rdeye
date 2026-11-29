@@ -8,8 +8,10 @@ const adminDirectory = fileURLToPath(new URL("./admin", import.meta.url));
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, adminDirectory, "");
   const port = process.env.PORT || env.PORT || "3000";
+  const productionBase = process.env.VITE_BASE_PATH || env.VITE_BASE_PATH || "/3rdeye/";
 
   return {
+    base: mode === "production" ? productionBase : "/",
     plugins: [react()],
     resolve: {
       alias: {
