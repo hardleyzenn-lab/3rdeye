@@ -52,5 +52,6 @@ Client account passwords must be 8–12 characters and include at least one numb
 4. The admin dashboard lists completed service orders. Track live services by changing fulfillment status. For reading-eligible services, choose the client and order, create the reading, and publish it.
 5. Optionally attach a birth chart PDF (up to 10 MB) in Astrology Placements. The file is stored privately with that reading and is only downloadable by its assigned client or an admin.
 6. Clients can request an 8-digit, 15-minute email code to reveal a username or reset a password. If they cannot access the registered email, they can submit an account-help request; administrators review and update its status in the admin portal. Help requests include a date of birth and remembered reading details and are visible only to administrators.
+7. An authenticated administrator can reset a client password directly from the Client Accounts table without email delivery. Share the temporary password privately; the reset signs that client's existing sessions out.
 
 Google, Microsoft, and Apple sign-in are not implemented yet; use username/email and password meanwhile. Existing browser-only readings and old access codes are not automatically migrated into SQLite. Email recovery requires SMTP configuration in production; development uses a mock email code.

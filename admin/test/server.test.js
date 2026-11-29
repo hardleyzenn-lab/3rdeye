@@ -320,6 +320,103 @@ test("an account owner can update username and email with current-password confi
   assert.equal(refreshedSession.data.user.email, "new@example.com");
 });
 
+test("only an administrator can reset a client password, and the reset signs out existing sessions", async (t) => {
+  const { db, request } = await createHarness(t);
+  const adminPassword = "Admin#12345678";
+  const clientPassword = "Client#12";
+  const adminId = Number(db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('resetadmin', 'resetadmin@example.com', ?, 'admin')
+  `).run(await hashPassword(adminPassword)).lastInsertRowid);
+  const clientId = Number(db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('resetclient', 'resetclient@example.com', ?, 'client')
+  `).run(await hashPassword(clientPassword)).lastInsertRowid);
+  db.prepare(`
+    INSERT INTO account_recovery_codes (account_id, purpose, code_hash, expires_at)
+    VALUES (?, 'password', ?, ?)
+  `).run(clientId, "a".repeat(64), Date.now() + 60_000);
+
+  const anonymous = await request("/api/bootstrap");
+  const unauthenticatedReset = await request(`/api/admin/clients/${clientId}/password`, {
+    method: "PUT",
+    cookie: anonymous.cookie,
+    csrfToken: anonymous.data.csrfToken,
+    body: { password: "Reset#123" }
+  });
+  assert.equal(unauthenticatedReset.response.status, 403);
+
+  const clientLogin = await request("/api/auth/login", {
+    method: "POST",
+    cookie: anonymous.cookie,
+    csrfToken: anonymous.data.csrfToken,
+    body: { username: "resetclient", password: clientPassword }
+  });
+  assert.equal(clientLogin.response.status, 200);
+  const clientReset = await request(`/api/admin/clients/${clientId}/password`, {
+    method: "PUT",
+    cookie: clientLogin.cookie,
+    csrfToken: clientLogin.data.csrfToken,
+    body: { password: "Reset#123" }
+  });
+  assert.equal(clientReset.response.status, 403);
+
+  const adminBootstrap = await request("/api/bootstrap");
+  const adminLogin = await request("/api/auth/login", {
+    method: "POST",
+    cookie: adminBootstrap.cookie,
+    csrfToken: adminBootstrap.data.csrfToken,
+    body: { username: "resetadmin", password: adminPassword }
+  });
+  assert.equal(adminLogin.response.status, 200);
+
+  const invalidPassword = await request(`/api/admin/clients/${clientId}/password`, {
+    method: "PUT",
+    cookie: adminLogin.cookie,
+    csrfToken: adminLogin.data.csrfToken,
+    body: { password: "short" }
+  });
+  assert.equal(invalidPassword.response.status, 400);
+
+  const reset = await request(`/api/admin/clients/${clientId}/password`, {
+    method: "PUT",
+    cookie: adminLogin.cookie,
+    csrfToken: adminLogin.data.csrfToken,
+    body: { password: "Reset#123" }
+  });
+  assert.equal(reset.response.status, 200);
+  assert.match(reset.data.message, /existing sessions have been signed out/);
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM account_recovery_codes WHERE account_id = ?").get(clientId).count,
+    0
+  );
+
+  const oldClientSession = await request("/api/bootstrap", { cookie: clientLogin.cookie });
+  assert.equal(oldClientSession.data.user, null);
+  const oldPasswordLogin = await request("/api/auth/login", {
+    method: "POST",
+    cookie: oldClientSession.cookie,
+    csrfToken: oldClientSession.data.csrfToken,
+    body: { username: "resetclient", password: clientPassword }
+  });
+  assert.equal(oldPasswordLogin.response.status, 401);
+  const newPasswordLogin = await request("/api/auth/login", {
+    method: "POST",
+    cookie: oldClientSession.cookie,
+    csrfToken: oldClientSession.data.csrfToken,
+    body: { username: "resetclient", password: "Reset#123" }
+  });
+  assert.equal(newPasswordLogin.response.status, 200);
+
+  const adminTargetReset = await request(`/api/admin/clients/${adminId}/password`, {
+    method: "PUT",
+    cookie: adminLogin.cookie,
+    csrfToken: adminLogin.data.csrfToken,
+    body: { password: "Reset#123" }
+  });
+  assert.equal(adminTargetReset.response.status, 404);
+});
+
 test("a client receives their published reader readings separately from saved three-card readings", async (t) => {
   const { db, request } = await createHarness(t);
   const passwordHash = await hashPassword("Client#12");

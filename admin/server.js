@@ -1571,6 +1571,39 @@ function createApplication({
     res.json({ clients });
   });
 
+  app.put("/api/admin/clients/:id/password", requireCsrf, requireAdmin, async (req, res) => {
+    const accountId = Number(req.params.id);
+    const { password } = req.body || {};
+    if (!Number.isSafeInteger(accountId) || accountId < 1) {
+      return res.status(400).json({ error: "Choose a valid client account." });
+    }
+    if (!validClientPassword(password)) {
+      return res.status(400).json({
+        error: "Use a password of 8–12 characters with at least one number and symbol."
+      });
+    }
+
+    const passwordHash = await hashPassword(password);
+    const resetClientPassword = db.transaction(() => {
+      const update = db.prepare(`
+        UPDATE users SET password_hash = ?
+        WHERE id = ? AND role = 'client'
+      `).run(passwordHash, accountId);
+      if (update.changes !== 1) return false;
+
+      db.prepare("DELETE FROM sessions WHERE account_id = ?").run(accountId);
+      db.prepare("DELETE FROM account_recovery_codes WHERE account_id = ?").run(accountId);
+      return true;
+    });
+
+    if (!resetClientPassword()) {
+      return res.status(404).json({ error: "Client account not found." });
+    }
+    res.json({
+      message: "Client password reset. Their existing sessions have been signed out."
+    });
+  });
+
   app.get("/api/admin/account-help-requests", requireAdmin, (req, res) => {
     res.setHeader("Cache-Control", "private, no-store");
     const requests = db.prepare(`
