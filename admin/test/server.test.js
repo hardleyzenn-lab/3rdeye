@@ -6,7 +6,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { createApplication, readConfig } from "../server.js";
-import { openDatabase } from "../src/database.js";
+import { createAdminSeeder, openDatabase } from "../src/database.js";
 import { hashPassword } from "../src/security.js";
 
 test("readConfig validates payment and data import settings", () => {
@@ -83,6 +83,49 @@ async function createHarness(t, { dataImportSecret = "", nodeEnv = "test" } = {}
 
   return { db, request };
 }
+
+test("admin seeding converts the account with the configured email and keeps its history", async (t) => {
+  const { db, request } = await createHarness(t);
+  const clientHash = await hashPassword("Client#12");
+  const adminHash = await hashPassword("Admin#12345678");
+  const client = db.prepare(`
+    INSERT INTO users (username, email, password_hash)
+    VALUES (?, ?, ?)
+  `).run("formerclient", "3rdeyezenn@gmail.com", clientHash);
+  const accountId = Number(client.lastInsertRowid);
+  db.prepare(`
+    INSERT INTO payment_orders (paypal_order_id, status, amount, currency, account_id)
+    VALUES (?, 'COMPLETED', '7.77', 'USD', ?)
+  `).run("EXISTING-CLIENT-ORDER", accountId);
+
+  createAdminSeeder(db, {
+    username: "demo",
+    email: "3rdeyezenn@gmail.com",
+    passwordHash: adminHash
+  });
+
+  const admin = db.prepare("SELECT id, username, email, role, password_hash FROM users WHERE id = ?")
+    .get(accountId);
+  assert.equal(admin.username, "demo");
+  assert.equal(admin.email, "3rdeyezenn@gmail.com");
+  assert.equal(admin.role, "admin");
+  assert.equal(admin.password_hash, adminHash);
+  assert.equal(
+    db.prepare("SELECT account_id FROM payment_orders WHERE paypal_order_id = ?")
+      .get("EXISTING-CLIENT-ORDER").account_id,
+    accountId
+  );
+
+  const bootstrap = await request("/api/bootstrap");
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: bootstrap.cookie,
+    csrfToken: bootstrap.data.csrfToken,
+    body: { username: "demo", password: "Admin#12345678" }
+  });
+  assert.equal(login.response.status, 200);
+  assert.equal(login.data.user.role, "admin");
+});
 
 test("the mixed app serves the client and admin surfaces", async (t) => {
   const { request } = await createHarness(t);

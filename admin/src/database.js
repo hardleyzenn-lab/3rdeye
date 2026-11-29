@@ -157,28 +157,32 @@ export function createAdminSeeder(db, { username, email, passwordHash }) {
     throw new Error("Admin username, email, and password are required.");
   }
 
-  const existing = db.prepare(
+  const existingByUsername = db.prepare(
     "SELECT id, email, role FROM users WHERE username = ? COLLATE NOCASE"
   ).get(username);
+  const existingByEmail = db.prepare(
+    "SELECT id, email, role FROM users WHERE email = ? COLLATE NOCASE"
+  ).get(email);
 
+  if (
+    existingByUsername
+    && existingByEmail
+    && existingByUsername.id !== existingByEmail.id
+  ) {
+    throw new Error("ADMIN_USERNAME or ADMIN_EMAIL is already assigned to another account.");
+  }
+
+  const existing = existingByUsername || existingByEmail;
   if (existing) {
-    if (existing.role !== "admin") {
+    if (existingByUsername && existing.role !== "admin" && !existingByEmail) {
       throw new Error("ADMIN_USERNAME is already assigned to a client account.");
-    }
-    if (existing.email.toLowerCase() !== email.toLowerCase()) {
-      const emailOwner = db.prepare(
-        "SELECT id FROM users WHERE email = ? COLLATE NOCASE AND id != ?"
-      ).get(email, existing.id);
-      if (emailOwner) {
-        throw new Error("ADMIN_EMAIL is already used by another account.");
-      }
     }
 
     db.prepare(`
       UPDATE users
-      SET email = ?, password_hash = ?, role = 'admin'
+      SET username = ?, email = ?, password_hash = ?, role = 'admin'
       WHERE id = ?
-    `).run(email, passwordHash, existing.id);
+    `).run(username, email, passwordHash, existing.id);
     return;
   }
 
