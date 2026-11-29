@@ -1,7 +1,7 @@
 import dotenv from "dotenv";
 import express from "express";
 import { rateLimit } from "express-rate-limit";
-import { randomUUID } from "node:crypto";
+import { randomUUID, timingSafeEqual } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -10,6 +10,7 @@ import { getService, services } from "./src/catalog.js";
 import { createPayPalClient } from "./src/paypal.js";
 import { City, Country, State } from "country-state-city";
 import { createEmailSender } from "./src/email.js";
+import { DataImportError, mergeClientData } from "./src/data-import.js";
 import {
   hashPassword,
   hashToken,
@@ -240,6 +241,10 @@ function readConfig(env = process.env) {
   if (!Number.isInteger(smtpPort) || smtpPort < 1 || smtpPort > 65535) {
     throw new Error("SMTP_PORT must be a valid port number.");
   }
+  const dataImportSecret = env.DATA_IMPORT_SECRET || "";
+  if (dataImportSecret && !/^[a-f0-9]{64}$/i.test(dataImportSecret)) {
+    throw new Error("DATA_IMPORT_SECRET must be a 64-character hexadecimal value.");
+  }
 
   return {
     port: Number(env.PORT || 3000),
@@ -263,6 +268,7 @@ function readConfig(env = process.env) {
     smtpPass: env.SMTP_PASS || "",
     publicAppUrl: env.PUBLIC_APP_URL || "",
     demoClientEnabled,
+    dataImportSecret,
     adminUsername: env.ADMIN_USERNAME || "",
     adminEmail: env.ADMIN_EMAIL || "",
     adminPassword: env.ADMIN_PASSWORD || ""
@@ -344,6 +350,44 @@ function createApplication({
     res.setHeader("X-Frame-Options", "DENY");
     next();
   });
+
+  app.post(
+    "/api/admin/data-import",
+    rateLimit({
+      windowMs: 15 * 60 * 1000,
+      limit: 3,
+      standardHeaders: "draft-8",
+      legacyHeaders: false
+    }),
+    (req, res, next) => {
+      if (config.nodeEnv !== "production" || !config.dataImportSecret) {
+        return res.sendStatus(404);
+      }
+      const authorization = req.get("authorization") || "";
+      const token = authorization.startsWith("Bearer ") ? authorization.slice(7) : "";
+      const provided = Buffer.from(token);
+      const expected = Buffer.from(config.dataImportSecret);
+      if (provided.length !== expected.length || !timingSafeEqual(provided, expected)) {
+        return res.status(401).json({ error: "Import authorization failed." });
+      }
+      next();
+    },
+    express.json({ limit: "50mb" }),
+    (req, res) => {
+      try {
+        const imported = mergeClientData(db, req.body);
+        res.status(201).json({ imported });
+      } catch (error) {
+        if (error instanceof DataImportError) {
+          return res.status(error.status).json({ error: error.message });
+        }
+        if (error.code === "SQLITE_CONSTRAINT_UNIQUE") {
+          return res.status(409).json({ error: "Imported data conflicts with an existing live record." });
+        }
+        throw error;
+      }
+    }
+  );
 
   app.use(express.json({ limit: "1mb" }));
 
@@ -1855,7 +1899,10 @@ function createApplication({
       return next(error);
     }
     if (error.type === "entity.too.large") {
-      return res.status(413).json({ error: "PDF files must be 10 MB or smaller." });
+      const message = req.path === "/api/admin/data-import"
+        ? "The import file exceeds the 50 MB limit."
+        : "PDF files must be 10 MB or smaller.";
+      return res.status(413).json({ error: message });
     }
     res.status(500).json({ error: "The server could not complete the request." });
   });

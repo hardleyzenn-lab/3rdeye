@@ -9,18 +9,19 @@ import { createApplication, readConfig } from "../server.js";
 import { openDatabase } from "../src/database.js";
 import { hashPassword } from "../src/security.js";
 
-test("readConfig validates payment settings", () => {
+test("readConfig validates payment and data import settings", () => {
   assert.equal(readConfig({}).paymentAmount, "77.77");
   assert.equal(readConfig({ PAYMENT_AMOUNT: "77.77" }).paymentCurrency, "USD");
   assert.throws(() => readConfig({ PAYMENT_AMOUNT: "0" }), /PAYMENT_AMOUNT/);
   assert.throws(() => readConfig({ PAYMENT_CURRENCY: "US" }), /PAYMENT_CURRENCY/);
+  assert.throws(() => readConfig({ DATA_IMPORT_SECRET: "short" }), /DATA_IMPORT_SECRET/);
 });
 
-async function createHarness(t) {
+async function createHarness(t, { dataImportSecret = "", nodeEnv = "test" } = {}) {
   const directory = mkdtempSync(path.join(os.tmpdir(), "extended-reading-test-"));
   const db = openDatabase(path.join(directory, "test.sqlite"));
   const config = {
-    nodeEnv: "test",
+    nodeEnv,
     paymentAmount: "77.77",
     paymentCurrency: "USD",
     paypalClientId: "test-client",
@@ -34,7 +35,8 @@ async function createHarness(t) {
     emailMode: "mock",
     adminUsername: "",
     adminEmail: "",
-    adminPassword: ""
+    adminPassword: "",
+    dataImportSecret
   };
   const paypal = {
     isConfigured: () => true,
@@ -53,11 +55,18 @@ async function createHarness(t) {
     rmSync(directory, { recursive: true, force: true });
   });
 
-  async function request(url, { method = "GET", cookie = "", csrfToken = "", body } = {}) {
+  async function request(url, {
+    method = "GET",
+    cookie = "",
+    csrfToken = "",
+    headers: extraHeaders = {},
+    body
+  } = {}) {
     const headers = {};
     if (cookie) headers.Cookie = cookie;
     if (csrfToken) headers["X-CSRF-Token"] = csrfToken;
     if (body !== undefined) headers["Content-Type"] = "application/json";
+    Object.assign(headers, extraHeaders);
     const response = await fetch(`${baseUrl}${url}`, {
       method,
       headers,
@@ -86,6 +95,133 @@ test("the mixed app serves the client and admin surfaces", async (t) => {
   const bootstrap = await request("/api/bootstrap");
   assert.equal(bootstrap.response.status, 200);
   assert.ok(Array.isArray(bootstrap.data.services));
+});
+
+test("the data import endpoint is disabled outside production or without a secret", async (t) => {
+  const withoutSecret = await createHarness(t);
+  const disabled = await withoutSecret.request("/api/admin/data-import", {
+    method: "POST",
+    body: {}
+  });
+  assert.equal(disabled.response.status, 404);
+
+  const nonProduction = await createHarness(t, { dataImportSecret: "a".repeat(64) });
+  const stillDisabled = await nonProduction.request("/api/admin/data-import", {
+    method: "POST",
+    body: {}
+  });
+  assert.equal(stillDisabled.response.status, 404);
+});
+
+test("the one-time data importer merges client data without replacing the live admin", async (t) => {
+  const secret = "a".repeat(64);
+  const { db, request } = await createHarness(t, {
+    dataImportSecret: secret,
+    nodeEnv: "production"
+  });
+  const adminHash = await hashPassword("Admin#123");
+  const adminResult = db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('liveadmin', 'liveadmin@example.com', ?, 'admin')
+  `).run(adminHash);
+  const sourcePasswordHash = await hashPassword("Client#12");
+  const pdf = Buffer.from("%PDF-1.4\n");
+  const payload = {
+    version: 1,
+    users: [{
+      id: 1,
+      username: "localclient",
+      email: "localclient@example.com",
+      password_hash: sourcePasswordHash,
+      role: "client",
+      created_at: "2024-01-01 00:00:00"
+    }],
+    payment_orders: [{
+      paypal_order_id: "LOCAL-ORDER-1",
+      capture_id: null,
+      status: "COMPLETED",
+      amount: "7.77",
+      currency: "USD",
+      source: "paypal",
+      service_id: "automated-extended-reading",
+      fulfillment_status: "fulfilled",
+      account_id: 1,
+      created_at: "2024-01-01 00:00:00",
+      completed_at: "2024-01-01 00:00:00"
+    }],
+    readings: [{
+      id: 1,
+      account_id: 1,
+      payment_order_id: "LOCAL-ORDER-1",
+      title: "Saved reading",
+      payload: "{\"meta\":{\"title\":\"Saved reading\"}}",
+      created_at: "2024-01-01 00:00:00",
+      updated_at: "2024-01-01 00:00:00"
+    }],
+    three_card_readings: [{
+      id: 1,
+      account_id: 1,
+      payload: "{\"category\":\"general\"}",
+      created_at: "2024-01-01T00:00:00.000Z"
+    }],
+    reading_profiles: [],
+    reading_attachments: [{
+      reading_id: 1,
+      filename: "chart.pdf",
+      content_type: "application/pdf",
+      data: pdf.toString("base64"),
+      size_bytes: pdf.length,
+      updated_at: "2024-01-01 00:00:00"
+    }]
+  };
+
+  const unauthorized = await request("/api/admin/data-import", {
+    method: "POST",
+    body: payload
+  });
+  assert.equal(unauthorized.response.status, 401);
+
+  const authorizedRequest = {
+    method: "POST",
+    headers: { Authorization: `Bearer ${secret}` },
+    body: payload
+  };
+  const result = await request("/api/admin/data-import", authorizedRequest);
+  assert.equal(result.response.status, 201);
+  const imported = result.data;
+  assert.equal(imported.imported.accounts, 1);
+  assert.equal(imported.imported.paymentOrders, 1);
+  assert.equal(imported.imported.readings, 1);
+  assert.equal(imported.imported.threeCardReadings, 1);
+  assert.equal(imported.imported.attachments, 1);
+
+  const admin = db.prepare("SELECT id, role FROM users WHERE username = 'liveadmin'").get();
+  assert.equal(admin.id, Number(adminResult.lastInsertRowid));
+  assert.equal(admin.role, "admin");
+  const client = db.prepare("SELECT id, role FROM users WHERE username = 'localclient'").get();
+  assert.equal(client.role, "client");
+  assert.notEqual(client.id, payload.users[0].id);
+  assert.equal(
+    db.prepare("SELECT account_id FROM readings WHERE payment_order_id = 'LOCAL-ORDER-1'").get().account_id,
+    client.id
+  );
+  assert.equal(
+    db.prepare("SELECT reading_id FROM reading_attachments").get().reading_id,
+    db.prepare("SELECT id FROM readings WHERE payment_order_id = 'LOCAL-ORDER-1'").get().id
+  );
+
+  const duplicate = await request("/api/admin/data-import", authorizedRequest);
+  assert.equal(duplicate.response.status, 409);
+
+  const anonymous = await request("/api/bootstrap");
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: anonymous.cookie,
+    csrfToken: anonymous.data.csrfToken,
+    body: { username: "localclient", password: "Client#12" }
+  });
+  assert.equal(login.response.status, 200);
+  assert.equal(login.data.user.username, "localclient");
 });
 
 test("a client demo account can use the login gateway", async (t) => {

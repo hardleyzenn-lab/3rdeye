@@ -33,6 +33,16 @@ PAYPAL AND PRODUCTION
 - The admin account is created from `ADMIN_USERNAME`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` when the server starts. Do not use the example values or reuse a personal password.
 - Never rely on a browser redirect as proof of payment. The server checks PayPal's capture status and amount before allowing signup or adding a paid purchase.
 
+TEMPORARY LOCAL DEMO IMPORT
+
+The one-time import transfers client accounts and their payment orders, published readings, saved three-card readings, profiles, and reading attachments from `data\extended-reading.sqlite`. Administrator accounts, sessions, recovery codes, signup codes, and account-help requests are excluded. Existing live accounts and their credentials are not overwritten; conflicting usernames, emails, or payment records stop the import without partial changes. The endpoint stays disabled unless `DATA_IMPORT_SECRET` is configured and accepts one successful import per database.
+
+1. Back up anything currently in the live app. A Free Render service has ephemeral storage; deploying or restarting it may erase the live database, and imported data is not durable.
+2. Deploy the importer code to the Render service, then create a random 64-character hexadecimal secret locally with `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`.
+3. Set that value as `DATA_IMPORT_SECRET` in the Render service environment and in the local, untracked `admin\.env` file. Do not send the secret or database file in chat or commit either one.
+4. From the repository root, run `npm --prefix admin run import:demo-data -- https://threerdeye-m6wp.onrender.com`. The script reads the local database read-only and sends only the selected client data directly to that HTTPS service.
+5. Confirm the returned counts. Do not redeploy or restart afterward if you need the temporary Free-tier copy; it may be lost at any restart or redeploy.
+
 CLIENT FLOW
 
 1. Anyone can create a free account. A client can also create an account after paying through PayPal; the completed purchase is attached to that account. Entering a one-time signup code creates an account and grants one complimentary reading credit.

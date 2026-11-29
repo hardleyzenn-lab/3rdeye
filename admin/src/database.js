@@ -111,6 +111,11 @@ export function openDatabase(databasePath) {
       created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
 
+    CREATE TABLE IF NOT EXISTS data_import_guard (
+      import_key TEXT PRIMARY KEY CHECK (import_key = 'demo-data'),
+      imported_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+
     CREATE INDEX IF NOT EXISTS payment_orders_account_status
       ON payment_orders(account_id, status);
     CREATE INDEX IF NOT EXISTS readings_account

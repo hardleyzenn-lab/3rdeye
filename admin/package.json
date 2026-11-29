@@ -9,7 +9,8 @@
   "scripts": {
     "dev": "node --watch server.js",
     "start": "node server.js",
-    "test": "node --test"
+    "test": "node --test",
+    "import:demo-data": "node scripts/import-demo-data.js"
   },
   "dependencies": {
     "better-sqlite3": "^12.4.1",
