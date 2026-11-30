@@ -600,7 +600,7 @@
                 <input type="email" x-model="newClient.email" required autocomplete="off" placeholder="Client email"
                   class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
                 <div x-data="{ passwordVisible: false }" class="relative md:col-span-2">
-                  <input :type="passwordVisible ? 'text' : 'password'" x-model="newClient.password" required minlength="12" maxlength="128" autocomplete="new-password" placeholder="Initial password (12+ characters)"
+                  <input :type="passwordVisible ? 'text' : 'password'" x-model="newClient.password" required minlength="8" maxlength="12" pattern="(?=.*[0-9])(?=.*[^A-Za-z0-9\s]).{8,12}" title="Use 8–12 characters, including at least one number and symbol" autocomplete="new-password" placeholder="Initial password (8–12 characters)"
                     class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 pr-16 text-sm text-slate-100">
                   <button type="button" @click="passwordVisible = !passwordVisible" :aria-label="passwordVisible ? 'Hide password' : 'Show password'" :aria-pressed="passwordVisible"
                     class="absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-[11px] text-brand-accent hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
