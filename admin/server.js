@@ -206,6 +206,8 @@ function saveReadingProfile(db, accountId, profile, location) {
 
 function readConfig(env = process.env) {
   const nodeEnv = env.NODE_ENV || "development";
+  const aiApiKey = env.AI_API_KEY || "";
+  const groqKeyDefault = aiApiKey.startsWith("gsk_");
   const amount = Number(env.PAYMENT_AMOUNT || "77.77");
   if (!Number.isFinite(amount) || amount <= 0 || !/^\d{1,6}(\.\d{1,2})?$/.test(env.PAYMENT_AMOUNT || "77.77")) {
     throw new Error("PAYMENT_AMOUNT must be a positive amount with up to two decimals.");
@@ -253,9 +255,11 @@ function readConfig(env = process.env) {
     paymentAmount: amount.toFixed(2),
     paymentCurrency: currency,
     paypalEnvironment,
-    aiApiKey: env.AI_API_KEY || "",
-    aiApiUrl: env.AI_API_URL || "https://api.openai.com/v1/chat/completions",
-    aiModel: env.AI_MODEL || "gpt-4o-mini",
+    aiApiKey,
+    aiApiUrl: env.AI_API_URL || (groqKeyDefault
+      ? "https://api.groq.com/openai/v1/chat/completions"
+      : "https://api.openai.com/v1/chat/completions"),
+    aiModel: env.AI_MODEL || (groqKeyDefault ? "openai/gpt-oss-20b" : "gpt-4o-mini"),
     paypalClientId: env.PAYPAL_CLIENT_ID || "",
     paypalClientSecret: env.PAYPAL_CLIENT_SECRET || "",
     paypalWebhookId: env.PAYPAL_WEBHOOK_ID || "",

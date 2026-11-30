@@ -28,6 +28,12 @@ test("readConfig reads AI provider settings", () => {
   assert.equal(config.aiModel, "test-model");
 });
 
+test("readConfig selects Groq defaults for a Groq key", () => {
+  const config = readConfig({ AI_API_KEY: "gsk_test-key" });
+  assert.equal(config.aiApiUrl, "https://api.groq.com/openai/v1/chat/completions");
+  assert.equal(config.aiModel, "openai/gpt-oss-20b");
+});
+
 test("reading generation reports provider status details", async (t) => {
   const { request } = await createHarness(t, {
     aiApiKey: "test-key",
