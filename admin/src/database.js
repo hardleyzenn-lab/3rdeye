@@ -172,12 +172,15 @@ export function createAdminSeeder(db, { username, email, passwordHash }) {
     throw new Error("ADMIN_USERNAME or ADMIN_EMAIL is already assigned to another account.");
   }
 
+  if (existingByUsername?.role !== undefined && existingByUsername.role !== "admin") {
+    throw new Error("ADMIN_USERNAME is already assigned to a client account.");
+  }
+  if (existingByEmail?.role !== undefined && existingByEmail.role !== "admin") {
+    throw new Error("ADMIN_EMAIL is already assigned to a client account.");
+  }
+
   const existing = existingByUsername || existingByEmail;
   if (existing) {
-    if (existingByUsername && existing.role !== "admin" && !existingByEmail) {
-      throw new Error("ADMIN_USERNAME is already assigned to a client account.");
-    }
-
     db.prepare(`
       UPDATE users
       SET username = ?, email = ?, password_hash = ?, role = 'admin'

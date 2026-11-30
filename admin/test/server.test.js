@@ -122,7 +122,7 @@ async function createHarness(t, { dataImportSecret = "", nodeEnv = "test", fetch
   return { db, request };
 }
 
-test("admin seeding converts the account with the configured email and keeps its history", async (t) => {
+test("admin seeding rejects a client username or email instead of converting the client", async (t) => {
   const { db, request } = await createHarness(t);
   const clientHash = await hashPassword("Client#12");
   const adminHash = await hashPassword("Admin#12345678");
@@ -136,18 +136,21 @@ test("admin seeding converts the account with the configured email and keeps its
     VALUES (?, 'COMPLETED', '7.77', 'USD', ?)
   `).run("EXISTING-CLIENT-ORDER", accountId);
 
-  createAdminSeeder(db, {
-    username: "demo",
-    email: "3rdeyezenn@gmail.com",
-    passwordHash: adminHash
-  });
+  assert.throws(
+    () => createAdminSeeder(db, {
+      username: "demo",
+      email: "3rdeyezenn@gmail.com",
+      passwordHash: adminHash
+    }),
+    /ADMIN_EMAIL is already assigned to a client account/
+  );
 
-  const admin = db.prepare("SELECT id, username, email, role, password_hash FROM users WHERE id = ?")
+  const preservedClient = db.prepare("SELECT id, username, email, role, password_hash FROM users WHERE id = ?")
     .get(accountId);
-  assert.equal(admin.username, "demo");
-  assert.equal(admin.email, "3rdeyezenn@gmail.com");
-  assert.equal(admin.role, "admin");
-  assert.equal(admin.password_hash, adminHash);
+  assert.equal(preservedClient.username, "formerclient");
+  assert.equal(preservedClient.email, "3rdeyezenn@gmail.com");
+  assert.equal(preservedClient.role, "client");
+  assert.equal(preservedClient.password_hash, clientHash);
   assert.equal(
     db.prepare("SELECT account_id FROM payment_orders WHERE paypal_order_id = ?")
       .get("EXISTING-CLIENT-ORDER").account_id,
@@ -155,14 +158,13 @@ test("admin seeding converts the account with the configured email and keeps its
   );
 
   const bootstrap = await request("/api/bootstrap");
-  const login = await request("/api/auth/login", {
+  const adminLogin = await request("/api/auth/login", {
     method: "POST",
     cookie: bootstrap.cookie,
     csrfToken: bootstrap.data.csrfToken,
     body: { username: "demo", password: "Admin#12345678" }
   });
-  assert.equal(login.response.status, 200);
-  assert.equal(login.data.user.role, "admin");
+  assert.equal(adminLogin.response.status, 401);
 });
 
 test("the mixed app serves the client and admin surfaces", async (t) => {
@@ -305,7 +307,7 @@ test("the one-time data importer merges client data without replacing the live a
   assert.equal(login.data.user.username, "localclient");
 });
 
-test("the data importer preserves client history when its email belongs to the admin account", async (t) => {
+test("the data importer rejects a client whose email belongs to the live admin account", async (t) => {
   const secret = "b".repeat(64);
   const { db, request } = await createHarness(t, {
     dataImportSecret: secret,
@@ -359,32 +361,17 @@ test("the data importer preserves client history when its email belongs to the a
     headers: { Authorization: `Bearer ${secret}` },
     body: payload
   });
-  assert.equal(result.response.status, 201);
-  assert.equal(result.data.imported.accounts, 0);
-  assert.equal(result.data.imported.matchedAccounts, 1);
+  assert.equal(result.response.status, 409);
+  assert.match(result.data.error, /conflicts with an existing live account/);
 
   const admin = db.prepare("SELECT id, role, password_hash FROM users WHERE id = ?")
     .get(Number(adminResult.lastInsertRowid));
   assert.equal(admin.role, "admin");
   assert.equal(admin.password_hash, adminHash);
   assert.equal(
-    db.prepare("SELECT account_id FROM payment_orders WHERE paypal_order_id = 'CONVERTED-CLIENT-ORDER'").get().account_id,
-    admin.id
+    db.prepare("SELECT COUNT(*) AS count FROM payment_orders WHERE paypal_order_id = 'CONVERTED-CLIENT-ORDER'").get().count,
+    0
   );
-  assert.equal(
-    db.prepare("SELECT account_id FROM readings WHERE payment_order_id = 'CONVERTED-CLIENT-ORDER'").get().account_id,
-    admin.id
-  );
-
-  const anonymous = await request("/api/bootstrap");
-  const login = await request("/api/auth/login", {
-    method: "POST",
-    cookie: anonymous.cookie,
-    csrfToken: anonymous.data.csrfToken,
-    body: { username: "demo", password: adminPassword }
-  });
-  assert.equal(login.response.status, 200);
-  assert.equal(login.data.user.role, "admin");
 });
 
 test("a client demo account can use the login gateway", async (t) => {

@@ -250,11 +250,6 @@ export function mergeClientData(db, payload) {
     for (const user of payload.users) {
       const byUsername = selectUsername.get(user.username);
       const byEmail = selectEmail.get(user.email);
-      if (!byUsername && byEmail?.role === "admin") {
-        accountIds.set(user.id, byEmail.id);
-        imported.matchedAccounts += 1;
-        continue;
-      }
       if (byUsername || byEmail) {
         if (
           !byUsername

@@ -30,7 +30,7 @@ PAYPAL AND PRODUCTION
 - When AI readings are configured, only the entered reading username, chosen category, zodiac sign/life-path number, and selected card names/meanings are sent to the configured AI provider. Email, birth date, birth time, and birth location are not sent by this integration.
 - The database file defaults to `./data/extended-reading.sqlite`. Production hosting must provide persistent storage for this file and regular backups.
 - Deploy behind HTTPS. The app marks session cookies Secure in production.
-- The admin account is created from `ADMIN_USERNAME`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` when the server starts. If the configured email already belongs to a client, that account is promoted to admin, its history is kept, and its username and password are replaced by the configured values; it can no longer sign in through the client portal. Do not use the example values or reuse a personal password.
+- The admin account is created or updated from `ADMIN_USERNAME`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` when the server starts. Startup refuses to convert a client account or reuse a client username/email. Do not use the example values or reuse a personal password.
 - Never rely on a browser redirect as proof of payment. The server checks PayPal's capture status and amount before allowing signup or adding a paid purchase.
 
 TEMPORARY LOCAL DEMO IMPORT
@@ -42,7 +42,7 @@ The one-time import transfers client accounts and their payment orders, publishe
 3. Set that value as `DATA_IMPORT_SECRET` in the Render service environment and in the local, untracked `admin\.env` file. Do not send the secret or database file in chat or commit either one.
 4. From the repository root, run `npm --prefix admin run import:demo-data -- https://threerdeye-m6wp.onrender.com`. The script reads the local database read-only and sends only the selected client data directly to that HTTPS service.
 5. Confirm the returned counts. Do not redeploy or restart afterward if you need the temporary Free-tier copy; it may be lost at any restart or redeploy.
-If an imported client's email is intentionally configured as the admin email, that client's orders and readings are attached to the admin account during import if the admin exists already. If the client account is already live, startup promotes it to admin while preserving its account history. In either case, the account can no longer sign in through the client portal.
+If an imported client's username or email belongs to an existing live account, the entire import is rejected rather than attaching the client to the admin or changing the live account's role. Existing client accounts and credentials are preserved.
 
 CLIENT FLOW
 
