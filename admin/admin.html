@@ -190,8 +190,14 @@
                       class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
                     <input type="text" x-model="signupUsername" required minlength="3" maxlength="32" autocomplete="username" placeholder="Username"
                       class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
-                    <input type="password" x-model="signupPassword" required minlength="12" maxlength="128" autocomplete="new-password" placeholder="Password (at least 12 characters)"
-                      class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
+                    <div x-data="{ passwordVisible: false }" class="relative">
+                      <input :type="passwordVisible ? 'text' : 'password'" x-model="signupPassword" required minlength="12" maxlength="128" autocomplete="new-password" placeholder="Password (at least 12 characters)"
+                        class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 pr-16 text-sm text-slate-100">
+                      <button type="button" @click="passwordVisible = !passwordVisible" :aria-label="passwordVisible ? 'Hide password' : 'Show password'" :aria-pressed="passwordVisible"
+                        class="absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-[11px] text-brand-accent hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
+                        <span x-text="passwordVisible ? 'Hide' : 'Show'"></span>
+                      </button>
+                    </div>
                     <button type="submit" class="w-full py-2.5 rounded-lg bg-brand-purple hover:bg-brand-violet text-white text-sm font-semibold">
                       Create Account
                     </button>
@@ -209,8 +215,14 @@
                       class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
                     <input type="text" x-model="signupUsername" required minlength="3" maxlength="32" autocomplete="username" placeholder="Username"
                       class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
-                    <input type="password" x-model="signupPassword" required minlength="12" maxlength="128" autocomplete="new-password" placeholder="Password (at least 12 characters)"
-                      class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
+                    <div x-data="{ passwordVisible: false }" class="relative">
+                      <input :type="passwordVisible ? 'text' : 'password'" x-model="signupPassword" required minlength="12" maxlength="128" autocomplete="new-password" placeholder="Password (at least 12 characters)"
+                        class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 pr-16 text-sm text-slate-100">
+                      <button type="button" @click="passwordVisible = !passwordVisible" :aria-label="passwordVisible ? 'Hide password' : 'Show password'" :aria-pressed="passwordVisible"
+                        class="absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-[11px] text-brand-accent hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
+                        <span x-text="passwordVisible ? 'Hide' : 'Show'"></span>
+                      </button>
+                    </div>
                     <button type="submit" class="w-full py-2.5 rounded-lg bg-brand-purple hover:bg-brand-violet text-white text-sm font-semibold">
                       Sign Up With Code
                     </button>
@@ -235,8 +247,14 @@
                 <div class="flex items-center gap-3 text-[10px] text-slate-500"><span class="h-px bg-brand-border flex-1"></span><span>OR SIGN IN WITH EMAIL</span><span class="h-px bg-brand-border flex-1"></span></div>
                 <input type="text" x-model="loginUsername" required autocomplete="username" placeholder="Username or email"
                   class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
-                <input type="password" x-model="loginPassword" required autocomplete="current-password" placeholder="Password"
-                  class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
+                <div x-data="{ passwordVisible: false }" class="relative">
+                  <input :type="passwordVisible ? 'text' : 'password'" x-model="loginPassword" required autocomplete="current-password" placeholder="Password"
+                    class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 pr-16 text-sm text-slate-100">
+                  <button type="button" @click="passwordVisible = !passwordVisible" :aria-label="passwordVisible ? 'Hide password' : 'Show password'" :aria-pressed="passwordVisible"
+                    class="absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-[11px] text-brand-accent hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
+                    <span x-text="passwordVisible ? 'Hide' : 'Show'"></span>
+                  </button>
+                </div>
                 <button type="submit" class="w-full py-2.5 rounded-lg border border-brand-purple/60 text-brand-accent hover:bg-brand-purple/20 text-sm font-semibold">
                   Sign In
                 </button>
@@ -341,8 +359,14 @@
         <form @submit.prevent="login()" class="space-y-4">
           <input type="text" x-model="loginUsername" required autocomplete="username" placeholder="Admin username"
             class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2.5 text-sm text-slate-100">
-          <input type="password" x-model="loginPassword" required autocomplete="current-password" placeholder="Password"
-            class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2.5 text-sm text-slate-100">
+          <div x-data="{ passwordVisible: false }" class="relative">
+            <input :type="passwordVisible ? 'text' : 'password'" x-model="loginPassword" required autocomplete="current-password" placeholder="Password"
+              class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2.5 pr-16 text-sm text-slate-100">
+            <button type="button" @click="passwordVisible = !passwordVisible" :aria-label="passwordVisible ? 'Hide password' : 'Show password'" :aria-pressed="passwordVisible"
+              class="absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-[11px] text-brand-accent hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
+              <span x-text="passwordVisible ? 'Hide' : 'Show'"></span>
+            </button>
+          </div>
           <button type="submit" class="w-full py-2.5 rounded-lg bg-brand-purple text-white text-sm font-semibold">Sign In</button>
         </form>
         <p x-show="authError" class="text-xs text-red-300 mt-4" x-text="authError"></p>
@@ -575,8 +599,14 @@
                   class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
                 <input type="email" x-model="newClient.email" required autocomplete="off" placeholder="Client email"
                   class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100">
-                <input type="password" x-model="newClient.password" required minlength="12" maxlength="128" autocomplete="new-password" placeholder="Initial password (12+ characters)"
-                  class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 text-sm text-slate-100 md:col-span-2">
+                <div x-data="{ passwordVisible: false }" class="relative md:col-span-2">
+                  <input :type="passwordVisible ? 'text' : 'password'" x-model="newClient.password" required minlength="12" maxlength="128" autocomplete="new-password" placeholder="Initial password (12+ characters)"
+                    class="w-full bg-black/50 border border-brand-border rounded-lg px-3 py-2 pr-16 text-sm text-slate-100">
+                  <button type="button" @click="passwordVisible = !passwordVisible" :aria-label="passwordVisible ? 'Hide password' : 'Show password'" :aria-pressed="passwordVisible"
+                    class="absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-[11px] text-brand-accent hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
+                    <span x-text="passwordVisible ? 'Hide' : 'Show'"></span>
+                  </button>
+                </div>
               </div>
               <p class="text-[11px] text-slate-500">Share the initial password with the client privately.</p>
               <button type="submit" class="px-4 py-2 rounded-lg bg-brand-purple hover:bg-brand-violet text-white text-xs font-semibold">
@@ -632,17 +662,23 @@
                           @submit.prevent="resetClientPassword(client)"
                           class="mt-2 flex flex-col items-end gap-2"
                         >
-                          <input
-                            type="password"
-                            x-model="clientPasswordResetPassword"
-                            required
-                            minlength="8"
-                            maxlength="12"
-                            autocomplete="new-password"
-                            aria-label="Temporary client password"
-                            placeholder="Temporary password"
-                            class="w-48 bg-black/50 border border-brand-border rounded-lg px-2 py-1.5 text-xs text-slate-100"
-                          >
+                          <div x-data="{ passwordVisible: false }" class="relative w-48">
+                            <input
+                              :type="passwordVisible ? 'text' : 'password'"
+                              x-model="clientPasswordResetPassword"
+                              required
+                              minlength="8"
+                              maxlength="12"
+                              autocomplete="new-password"
+                              aria-label="Temporary client password"
+                              placeholder="Temporary password"
+                              class="w-full bg-black/50 border border-brand-border rounded-lg px-2 py-1.5 pr-14 text-xs text-slate-100"
+                            >
+                            <button type="button" @click="passwordVisible = !passwordVisible" :aria-label="passwordVisible ? 'Hide password' : 'Show password'" :aria-pressed="passwordVisible"
+                              class="absolute right-1 top-1/2 -translate-y-1/2 rounded px-1.5 py-1 text-[10px] text-brand-accent hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
+                              <span x-text="passwordVisible ? 'Hide' : 'Show'"></span>
+                            </button>
+                          </div>
                           <span class="max-w-56 text-right text-[10px] text-slate-400">
                             8–12 characters, including a number and symbol. Share privately.
                           </span>

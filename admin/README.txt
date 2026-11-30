@@ -48,6 +48,7 @@ CLIENT FLOW
 
 1. Anyone can create a free account. A client can also create an account after paying through PayPal; the completed purchase is attached to that account. Entering a one-time signup code creates an account and grants one complimentary reading credit.
 Client account passwords must be 8–12 characters and include at least one number and one symbol.
+Password fields on the client and admin pages include a Show/Hide control while entering a password. Stored passwords remain one-way hashes and cannot be viewed later.
 2. A signed-in client can purchase any listed service; confirmed orders appear in their account.
 3. In the admin portal, choose Add Client to create an account with a username, email, and initial password, or choose Generate 5 Signup Codes to issue a batch of one-time codes. Codes are shown only once; save and share them privately.
 4. The admin dashboard lists completed service orders. Track live services by changing fulfillment status. For reading-eligible services, choose the client and order, create the reading, and publish it.

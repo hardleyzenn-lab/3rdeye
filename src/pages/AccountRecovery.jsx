@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { apiRequest } from "@/api/client";
+import PasswordInput from "@/components/PasswordInput";
 import CosmicBackground from "@/components/tarot/CosmicBackground";
 
 const fieldClass = "mt-1 w-full rounded-lg border border-purple-800/50 bg-black/50 px-3 py-2.5 text-white";
@@ -167,9 +168,8 @@ export default function AccountRecovery() {
                 {purpose === "password" && (
                   <label className="text-gray-300 text-sm">
                     New password
-                    <input
+                    <PasswordInput
                       required
-                      type="password"
                       minLength={8}
                       maxLength={12}
                       pattern="(?=.*[0-9])(?=.*[^A-Za-z0-9\\s]).{8,12}"

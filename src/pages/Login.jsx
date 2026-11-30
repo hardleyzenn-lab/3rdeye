@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import CosmicBackground from "@/components/tarot/CosmicBackground";
+import PasswordInput from "@/components/PasswordInput";
 import { useAuth } from "@/lib/AuthContext";
 
 export default function Login() {
@@ -99,9 +100,8 @@ export default function Login() {
 
           <label className="text-gray-300 text-sm">
             Password
-            <input
+            <PasswordInput
               required
-              type="password"
               minLength={mode === "signup" ? 8 : 1}
               maxLength={mode === "signup" ? 12 : 128}
               pattern={mode === "signup" ? "(?=.*[0-9])(?=.*[^A-Za-z0-9\\s]).{8,12}" : undefined}

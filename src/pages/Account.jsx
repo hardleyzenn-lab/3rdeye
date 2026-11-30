@@ -6,6 +6,7 @@ import ReadingCard from "@/components/tarot/ReadingCard";
 import { getZodiacSign } from "@/components/tarot/tarotData";
 import { apiRequest } from "@/api/client";
 import { useAuth } from "@/lib/AuthContext";
+import PasswordInput from "@/components/PasswordInput";
 
 function PersonalDetailsEditor({ profile, onSave, onCancel }) {
   const alreadyConsented = profile?.consent === true || Boolean(profile?.date_of_birth && profile?.location);
@@ -301,10 +302,9 @@ function AccountIdentityEditor({ user, onSave, onCancel }) {
 
       <label htmlFor="account-current-password" className="block text-xs text-gray-400">
         Current password
-        <input
+        <PasswordInput
           id="account-current-password"
           required
-          type="password"
           maxLength={128}
           autoComplete="current-password"
           value={form.currentPassword}
