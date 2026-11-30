@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Download, Loader2 } from "lucide-react";
+import { getTarotCardImage } from "./tarotData";
 
 function ReaderPublishedReadingCard({ reading }) {
   const payload = reading.payload || reading;
@@ -139,6 +140,16 @@ function ReaderPublishedReadingCard({ reading }) {
                 </p>
                 <h4 className="mt-2 font-semibold text-white">{slot.cardName || "Card not selected"}</h4>
                 <p className="mt-1 text-xs text-gray-400">{slot.reversed ? "Reversed orientation" : "Upright orientation"}</p>
+                {getTarotCardImage(slot.cardName) && (
+                  <div className="mt-3 aspect-[2/3] max-w-40 overflow-hidden rounded-lg border border-amber-700/40">
+                    <img
+                      src={getTarotCardImage(slot.cardName)}
+                      alt={slot.cardName}
+                      className={`h-full w-full object-cover${slot.reversed ? " rotate-180" : ""}`}
+                      loading="lazy"
+                    />
+                  </div>
+                )}
                 <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-gray-300">
                   {slot.meaning || "No written interpretation provided for this card position."}
                 </p>
