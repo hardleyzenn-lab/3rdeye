@@ -717,8 +717,13 @@ function createApplication({
         });
         result = await response.json();
         if (!response.ok) {
-          logger.error("Reading provider request failed:", response.status, result.error?.message || "Provider rejected the request.");
-          return res.status(502).json({ error: "Reading generation is temporarily unavailable. Please try again." });
+          const providerMessage = typeof result.error?.message === "string"
+            ? result.error.message.trim().slice(0, 300)
+            : "Provider rejected the request.";
+          logger.error("Reading provider request failed:", response.status, providerMessage);
+          return res.status(502).json({
+            error: `Reading generation is temporarily unavailable (provider ${response.status}: ${providerMessage})`
+          });
         }
         text = getProviderText(result);
         if (text) break;

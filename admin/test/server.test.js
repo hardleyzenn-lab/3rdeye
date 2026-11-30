@@ -28,7 +28,28 @@ test("readConfig reads AI provider settings", () => {
   assert.equal(config.aiModel, "test-model");
 });
 
-async function createHarness(t, { dataImportSecret = "", nodeEnv = "test" } = {}) {
+test("reading generation reports provider status details", async (t) => {
+  const { request } = await createHarness(t, {
+    aiApiKey: "test-key",
+    fetchImpl: async () => ({
+      ok: false,
+      status: 401,
+      json: async () => ({ error: { message: "Invalid API key" } })
+    })
+  });
+  const bootstrap = await request("/api/bootstrap");
+  const result = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: bootstrap.cookie,
+    csrfToken: bootstrap.data.csrfToken,
+    body: { kind: "zodiac", sign: "Aries" }
+  });
+  assert.equal(result.response.status, 502);
+  assert.match(result.data.error, /provider 401/);
+  assert.match(result.data.error, /Invalid API key/);
+});
+
+async function createHarness(t, { dataImportSecret = "", nodeEnv = "test", fetchImpl, aiApiKey = "" } = {}) {
   const directory = mkdtempSync(path.join(os.tmpdir(), "extended-reading-test-"));
   const db = openDatabase(path.join(directory, "test.sqlite"));
   const config = {
@@ -39,7 +60,7 @@ async function createHarness(t, { dataImportSecret = "", nodeEnv = "test" } = {}
     paypalClientSecret: "test-secret",
     paypalWebhookId: "test-webhook",
     paypalEnvironment: "sandbox",
-    aiApiKey: "",
+    aiApiKey,
     aiApiUrl: "https://provider.test/v1/chat/completions",
     aiModel: "test-model",
     publicAppUrl: "",
@@ -55,7 +76,7 @@ async function createHarness(t, { dataImportSecret = "", nodeEnv = "test" } = {}
     captureOrder: async () => ({ id: "TEST", status: "COMPLETED" }),
     verifyWebhook: async () => ({ verification_status: "SUCCESS" })
   };
-  const app = createApplication({ db, config, paypal });
+  const app = createApplication({ db, config, paypal, fetchImpl });
   const server = app.listen(0);
   await once(server, "listening");
   const baseUrl = `http://127.0.0.1:${server.address().port}`;
