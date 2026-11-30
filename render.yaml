@@ -22,6 +22,12 @@ services:
         value: smtp
       - key: DEMO_CLIENT_ENABLED
         value: "false"
+      - key: AI_API_URL
+        value: https://api.groq.com/openai/v1/chat/completions
+      - key: AI_MODEL
+        value: openai/gpt-oss-20b
+      - key: AI_API_KEY
+        sync: false
       - key: ADMIN_USERNAME
         sync: false
       - key: ADMIN_EMAIL

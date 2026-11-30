@@ -7,6 +7,16 @@ The Blueprint uses a paid web service and a 1 GB persistent disk for the SQLite 
 
 GitHub Pages can host only the static frontend; it cannot run the API or persist accounts. The Pages version therefore cannot support login, signup, checkout, or other `/api` features.
 
+## AI reading configuration
+
+The Express API requires an OpenAI-compatible chat-completions provider. Set these environment variables on the server:
+
+- `AI_API_KEY`: provider API key
+- `AI_API_URL`: chat-completions endpoint (the included Render configuration uses Groq)
+- `AI_MODEL`: provider model name (the included Render configuration uses `openai/gpt-oss-20b`)
+
+For local development, copy `admin/.env.example` to `admin/.env` and fill in `AI_API_KEY`. For Render, keep `AI_API_KEY` as a secret environment variable instead of placing it in `render.yaml`. Redeploy after setting the key.
+
 ## Description
 The "Dark Side of the Moon Oracle" is a unique tarot reading application that combines the traditional art of tarot with modern technology to provide users with insightful and context-aware interpretations of their readings. 
 

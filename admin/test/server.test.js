@@ -17,6 +17,17 @@ test("readConfig validates payment and data import settings", () => {
   assert.throws(() => readConfig({ DATA_IMPORT_SECRET: "short" }), /DATA_IMPORT_SECRET/);
 });
 
+test("readConfig reads AI provider settings", () => {
+  const config = readConfig({
+    AI_API_KEY: "test-key",
+    AI_API_URL: "https://provider.test/v1/chat/completions",
+    AI_MODEL: "test-model"
+  });
+  assert.equal(config.aiApiKey, "test-key");
+  assert.equal(config.aiApiUrl, "https://provider.test/v1/chat/completions");
+  assert.equal(config.aiModel, "test-model");
+});
+
 async function createHarness(t, { dataImportSecret = "", nodeEnv = "test" } = {}) {
   const directory = mkdtempSync(path.join(os.tmpdir(), "extended-reading-test-"));
   const db = openDatabase(path.join(directory, "test.sqlite"));
