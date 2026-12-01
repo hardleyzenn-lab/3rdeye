@@ -2,14 +2,19 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { getZodiacSign } from "./tarotData";
 import { Loader2, Volume2, VolumeX, Download, ChevronDown } from "lucide-react";
+import { apiRequest } from "@/api/client";
 import { generateReading as generateAIReading, saveThreeCardReading } from "@/api/readings";
+import SubscriptionPanel from "@/components/checkout/SubscriptionPanel";
+import ServiceCodeRedemption from "@/components/checkout/ServiceCodeRedemption";
 
 const PRICING = [
+  { label: "Monthly Subscription", price: "$7.77/month", icon: "✦", desc: "Up to 10 extended readings and 1 live chat credit monthly", checkoutId: "monthly-subscription" },
   { label: "Another Reading", price: "Free", icon: "🔮", desc: "Draw again for new guidance" },
-  { label: "Extended Reading", price: "$7.77", icon: "✦", desc: "Deep dive into your situation" },
-  { label: "Chat Live", price: "$7.77", icon: "💬", desc: "Real-time chat with a reader" },
-  { label: "Recorded Presentation", price: "$17.77", icon: "🎬", desc: "20–30 min personalized video" },
-  { label: "Live Virtual Reader", price: "$77.77", icon: "🌙", desc: "1-on-1 live session" },
+  { label: "Automated Extended Reading", price: "$3.69", icon: "✦", desc: "Deep dive into your situation", checkoutId: "automated-extended-reading" },
+  { label: "Live Chat", price: "$7.77", icon: "💬", desc: "Real-time chat with a reader", checkoutId: "live-chat" },
+  { label: "Both Extended & Live Chats", price: "$17.77", icon: "✦", desc: "Extended reading plus a live chat", checkoutId: "live-chat-extended-reading" },
+  { label: "Reading Recorded Live", price: "$27.77", icon: "🎬", desc: "A personalized recorded reading", checkoutId: "recorded-live-presentation" },
+  { label: "Live Presentation", price: "$77.77", icon: "🌙", desc: "A private live reading session", checkoutId: "live-reader" },
 ];
 
 const AVATAR_FRAMES = ["🔮", "✦", "🌙", "⭐", "✦", "🔮", "🌟"];
@@ -74,7 +79,7 @@ function downloadFullReading(data, reading, cards, category, subCategory) {
 
   const content = [
     "================================================",
-    "              3rdEye Tarot Reading",
+    "            3rd Eye Zenn Tarot Reading",
     "       PERSONALIZED TAROT READING & BIRTH CHART",
     "================================================",
     "",
@@ -130,7 +135,7 @@ function downloadFullReading(data, reading, cards, category, subCategory) {
     `Reading Date: ${today}`,
     "",
     "================================================",
-    "  3rdEye · For entertainment purposes only",
+    "  3rd Eye Zenn · For entertainment purposes only",
     "================================================",
   ].join("\n");
 
@@ -138,16 +143,21 @@ function downloadFullReading(data, reading, cards, category, subCategory) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `3rdEye_Reading_${username.replace(/\s+/g, "_")}.txt`;
+  a.download = `3rd_Eye_Zenn_Reading_${username.replace(/\s+/g, "_")}.txt`;
   a.click();
   URL.revokeObjectURL(url);
 }
 
-export default function StepReadingSummary({ data, cards, category, subCategory, isAuthenticated, onSave, onBack, onRestart }) {
-  const [reading, setReading] = useState("");
-  const [aiSummary, setAiSummary] = useState("");
+export default function StepReadingSummary({ data, cards, category, subCategory, isAuthenticated, onSave, onBack, onRestart, onUpdateBirthDate }) {
+  const [reading, setReading] = useState(data.readingSummary || "");
+  const [aiSummary, setAiSummary] = useState(data.readingAiSummary || "");
+  const [checkoutState, setCheckoutState] = useState(null);
+  const [checkoutError, setCheckoutError] = useState("");
+  const [checkoutLoading, setCheckoutLoading] = useState(true);
+  const [checkoutBusy, setCheckoutBusy] = useState("");
+  const [checkoutActionError, setCheckoutActionError] = useState("");
 
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!data.readingSummary);
   const [generationError, setGenerationError] = useState("");
   const [saveError, setSaveError] = useState("");
   const [saveNotice, setSaveNotice] = useState("");
@@ -157,10 +167,59 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
   const [selectedVoice, setSelectedVoice] = useState("default");
   const [showVoicePicker, setShowVoicePicker] = useState(false);
   const utteranceRef = useRef(null);
+  const needsDateOfBirth = generationError === "Choose a valid zodiac sign.";
 
   const username = data.username || "Seeker";
 
-  useEffect(() => { generateReading(); }, []);
+  useEffect(() => {
+    if (!data.readingSummary) generateReading();
+  }, []);
+
+  const startServiceCheckout = async (serviceId) => {
+    if (checkoutBusy) return;
+    const checkoutWindow = window.open(
+      "about:blank",
+      "_blank",
+      "popup,width=500,height=700,resizable=yes,scrollbars=yes",
+    );
+    if (!checkoutWindow) {
+      setCheckoutActionError("Allow pop-ups for this site to continue to checkout.");
+      return;
+    }
+    checkoutWindow.opener = null;
+    setCheckoutBusy(serviceId);
+    setCheckoutActionError("");
+    try {
+      const order = await apiRequest("/api/paypal/orders", {
+        method: "POST",
+        body: { serviceId, accountPurchase: Boolean(checkoutState?.user) },
+      });
+      if (!order.approveUrl) {
+        throw new Error("PayPal did not provide a checkout link. Please try again.");
+      }
+      checkoutWindow.location.replace(order.approveUrl);
+    } catch (requestError) {
+      checkoutWindow.close();
+      setCheckoutActionError(requestError.message);
+    } finally {
+      setCheckoutBusy("");
+    }
+  };
+
+  useEffect(() => {
+    let active = true;
+    apiRequest("/api/bootstrap")
+      .then((state) => {
+        if (active) setCheckoutState(state);
+      })
+      .catch((error) => {
+        if (active) setCheckoutError(error.message);
+      })
+      .finally(() => {
+        if (active) setCheckoutLoading(false);
+      });
+    return () => { active = false; };
+  }, []);
 
   const getCategoryContext = () => {
     if (category === "love") return `Love reading — sub-category: ${subCategory || "relationship"}. Focus on emotional connections and romantic dynamics.`;
@@ -227,7 +286,7 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
       const aiSummaryText = aiSummaryMatch?.[1]?.trim() || "";
       setReading(readingText);
       setAiSummary(aiSummaryText);
-      onSave?.(readingText);
+      onSave?.(readingText, aiSummaryText);
       if (isAuthenticated) {
         const savedReading = {
           category,
@@ -393,12 +452,18 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
       )}
       {generationError && (
         <div role="alert" className="w-full max-w-md rounded-xl border border-red-800/50 bg-red-950/40 p-4 text-red-200 text-sm">
-          <p>{generationError}</p>
+          <p>
+            {needsDateOfBirth
+              ? "We need your details for the best reading. Please update your date of birth."
+              : generationError}
+          </p>
           <button
-            onClick={() => { setLoading(true); generateReading(); }}
+            onClick={needsDateOfBirth
+              ? onUpdateBirthDate
+              : () => { setLoading(true); generateReading(); }}
             className="button-link mt-3 border-red-500/40 bg-red-900/30 text-red-100 hover:bg-red-800/40"
           >
-            Try again
+            {needsDateOfBirth ? "Update DOB" : "Try again"}
           </button>
         </div>
       )}
@@ -416,7 +481,7 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
             className="w-full flex items-center justify-center gap-3 px-5 py-4 rounded-2xl border border-amber-700/40 bg-amber-950/30 hover:bg-amber-950/50 text-amber-200 text-sm font-semibold transition-all"
           >
             <Download className="w-4 h-4" />
-            Download Full Reading + Birth Chart · 3rdEye
+            Download Full Reading + Birth Chart · 3rd Eye Zenn
           </button>
           <p className="text-gray-700 text-xs text-center mt-2">Includes your full reading, card spread & birth chart</p>
         </motion.div>
@@ -434,28 +499,79 @@ export default function StepReadingSummary({ data, cards, category, subCategory,
           <p className="text-gray-500 text-xs text-center mb-6">Choose your next step with the cards</p>
           <div className="flex flex-col gap-3">
             {PRICING.map((item, i) => (
-              <motion.button
-                key={item.label}
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.6 + i * 0.08 }}
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.97 }}
-                onClick={item.label === "Another Reading" ? onRestart : undefined}
-                className="relative w-full text-left px-5 py-4 rounded-2xl overflow-hidden border border-purple-800/30 group"
-              >
-                <div className="absolute inset-0 bg-black/40 group-hover:bg-white/5 transition-all" />
-                <div className="relative z-10 flex items-center gap-4">
-                  <span className="text-2xl">{item.icon}</span>
-                  <div className="flex-1">
-                    <p className="text-white font-semibold text-sm">{item.label}</p>
-                    <p className="text-gray-500 text-xs">{item.desc}</p>
+              item.checkoutId === "monthly-subscription" ? (
+                checkoutLoading ? (
+                  <div key={item.label} className="flex justify-center rounded-2xl border border-amber-300/30 p-5">
+                    <Loader2 className="h-5 w-5 animate-spin text-amber-300" />
                   </div>
-                  <span className={`font-bold text-sm ${item.price === "Free" ? "text-green-400" : "text-amber-300"}`}>
-                    {item.price}
-                  </span>
-                </div>
-              </motion.button>
+                ) : checkoutError ? (
+                  <p key={item.label} role="alert" className="text-sm text-red-200">{checkoutError}</p>
+                ) : checkoutState?.subscriptionPlan ? (
+                  <SubscriptionPanel
+                    key={item.label}
+                    plan={checkoutState?.subscriptionPlan}
+                    paypal={checkoutState?.paypal}
+                    accountSubscription={checkoutState?.accountSubscription}
+                  />
+                ) : (
+                  <p key={item.label} role="alert" className="text-sm text-red-200">
+                    Subscription checkout is unavailable.
+                  </p>
+                )
+              ) : (
+                <motion.article
+                  key={item.label}
+                  initial={{ opacity: 0, y: 12 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.6 + i * 0.08 }}
+                  className="rounded-2xl border border-purple-800/30 bg-black/40"
+                >
+                  <motion.button
+                    type="button"
+                    whileHover={{ scale: 1.02 }}
+                    whileTap={{ scale: 0.97 }}
+                    disabled={item.label !== "Another Reading" && (
+                      checkoutLoading
+                      || !checkoutState?.paypal?.configured
+                      || checkoutBusy === item.checkoutId
+                    )}
+                    onClick={item.label === "Another Reading"
+                      ? onRestart
+                      : () => startServiceCheckout(item.checkoutId)}
+                    aria-busy={checkoutBusy === item.checkoutId}
+                    className="relative w-full rounded-2xl px-5 py-4 text-left transition-all hover:bg-white/5 disabled:cursor-not-allowed disabled:opacity-70"
+                  >
+                    <div className="flex items-center gap-4">
+                      <span className="text-2xl">{item.icon}</span>
+                      <div className="flex-1">
+                        <p className="text-white font-semibold text-sm">{item.label}</p>
+                        <p className="text-gray-500 text-xs">{item.desc}</p>
+                      </div>
+                      <span className={`font-bold text-sm ${item.label === "Another Reading" ? "text-green-400" : "text-amber-300"}`}>
+                        {item.price}
+                      </span>
+                    </div>
+                    {item.checkoutId && (
+                      <div className="mt-2 text-xs">
+                        {checkoutLoading ? (
+                          <Loader2 className="h-4 w-4 animate-spin text-amber-300" />
+                        ) : checkoutError || checkoutActionError ? (
+                          <p role="alert" className="text-red-200">{checkoutError || checkoutActionError}</p>
+                        ) : checkoutBusy === item.checkoutId ? (
+                          <p role="status" className="text-amber-100/80">Opening secure checkout…</p>
+                        ) : !checkoutState?.paypal?.configured ? (
+                          <span className="text-amber-100/70">Checkout unavailable</span>
+                        ) : null}
+                      </div>
+                    )}
+                  </motion.button>
+                  {item.checkoutId && item.checkoutId !== "monthly-subscription" && (
+                    <div className="px-5 pb-4">
+                      <ServiceCodeRedemption serviceId={item.checkoutId} serviceName={item.label} />
+                    </div>
+                  )}
+                </motion.article>
+              )
             ))}
           </div>
           <p className="text-gray-700 text-xs text-center mt-6">For entertainment and spiritual guidance purposes only.</p>

@@ -48,10 +48,10 @@ export default function Login() {
     <div className="min-h-screen relative flex items-center justify-center px-4 py-10">
       <CosmicBackground />
       <div className="relative z-10 w-full max-w-md rounded-2xl border border-purple-800/40 bg-black/70 p-6 shadow-2xl">
-        <Link to="/" className="button-link">← 3rdEye</Link>
+        <Link to="/" className="button-link">← 3rd Eye Zenn</Link>
         <h1 className="text-white text-2xl font-bold mt-5">{mode === "login" ? "Sign in" : "Create your account"}</h1>
         <p className="text-gray-400 text-sm mt-2">
-          {mode === "login" ? "Access your 3rdEye readings and purchases." : "Create a free account to save your readings and purchases."}
+          {mode === "login" ? "Access your 3rd Eye Zenn readings and purchases." : "Create a free account to save your readings and purchases."}
         </p>
 
         <form onSubmit={submit} className="mt-6 flex flex-col gap-4">

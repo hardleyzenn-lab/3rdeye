@@ -2,7 +2,7 @@ export const services = [
   {
     id: "automated-extended-reading",
     name: "Automated Extended Reading",
-    amount: "7.77",
+    amount: "3.69",
     currency: "USD",
     description: "A personalized digital reading with card and layout analysis.",
     fulfillment: "Digital reading prepared in your account.",
@@ -11,7 +11,7 @@ export const services = [
   {
     id: "live-chat",
     name: "Live Chat",
-    amount: "12.40",
+    amount: "7.77",
     currency: "USD",
     description: "Ask about card and layout meanings and receive a brief overview.",
     fulfillment: "Reader will arrange the live chat.",
@@ -19,7 +19,7 @@ export const services = [
   },
   {
     id: "live-chat-extended-reading",
-    name: "Live Chat + Extended Reading",
+    name: "Both Extended & Live Chats",
     amount: "17.77",
     currency: "USD",
     description: "A live chat combined with an extended reading for one card layout.",
@@ -28,8 +28,8 @@ export const services = [
   },
   {
     id: "recorded-live-presentation",
-    name: "Recorded Live Presentation",
-    amount: "17.77",
+    name: "Reading Recorded Live",
+    amount: "27.77",
     currency: "USD",
     description: "A recorded presentation with interpretation and card layouts.",
     fulfillment: "Video presentation prepared and added to your reading.",
@@ -37,7 +37,7 @@ export const services = [
   },
   {
     id: "live-reader",
-    name: "Live Reader",
+    name: "Live Presentation",
     amount: "77.77",
     currency: "USD",
     description: "A private live reading session with recording and questions.",
@@ -45,6 +45,14 @@ export const services = [
     readingAssignable: false
   }
 ];
+
+export const subscriptionPlan = {
+  id: "P-14D21301WN7748233NMG2EBY",
+  amount: "7.77",
+  currency: "USD",
+  name: "Monthly Subscription",
+  description: "Up to 10 extended readings and 1 live chat credit each month."
+};
 
 export function getService(serviceId) {
   return services.find((service) => service.id === serviceId) || null;

@@ -92,3 +92,22 @@
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-purple-700/50 bg-purple-900/20 px-5 py-3.5 text-base font-semibold text-purple-200 transition-all hover:bg-purple-900/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400;
   }
 }
+
+@keyframes cosmic-star-drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(var(--star-drift-x), var(--star-drift-y), 0);
+  }
+}
+
+.cosmic-star {
+  animation: cosmic-star-drift 16s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmic-star {
+    animation: none;
+  }
+}

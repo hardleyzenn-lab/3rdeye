@@ -78,6 +78,23 @@ export function createPayPalClient({ clientId, clientSecret, environment, webhoo
       });
     },
 
+    async createSubscription({ planId, customId, returnUrl, cancelUrl }) {
+      return request("/v1/billing/subscriptions", {
+        method: "POST",
+        headers: { "PayPal-Request-Id": randomUUID() },
+        body: JSON.stringify({
+          plan_id: planId,
+          custom_id: customId,
+          application_context: {
+            brand_name: "3rd Eye Zenn",
+            user_action: "SUBSCRIBE_NOW",
+            return_url: returnUrl,
+            cancel_url: cancelUrl
+          }
+        })
+      });
+    },
+
     async captureOrder(orderId) {
       return request(`/v2/checkout/orders/${encodeURIComponent(orderId)}/capture`, {
         method: "POST",
@@ -86,6 +103,10 @@ export function createPayPalClient({ clientId, clientSecret, environment, webhoo
         },
         body: "{}"
       });
+    },
+
+    async getSubscription(subscriptionId) {
+      return request(`/v1/billing/subscriptions/${encodeURIComponent(subscriptionId)}`);
     },
 
     async verifyWebhook(headers, event) {

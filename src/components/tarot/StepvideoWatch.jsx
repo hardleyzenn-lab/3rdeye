@@ -69,7 +69,7 @@ export default function StepVideoWatch({ onNext, onBack }) {
       <div className="w-full max-w-sm rounded-2xl overflow-hidden border border-purple-800/30 mb-8 aspect-video">
         <iframe
           className="w-full h-full"
-          src={`https://www.youtube.com/embed/${VIDEO_ID}?rel=0&stage=${Math.min(videoIndex + 1, VIDEO_COUNT)}`}
+          src={`https://www.youtube.com/embed/${VIDEO_ID}?rel=0&autoplay=1&mute=1&stage=${Math.min(videoIndex + 1, VIDEO_COUNT)}`}
           title={`Tarot message ${Math.min(videoIndex + 1, VIDEO_COUNT)} of ${VIDEO_COUNT}`}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen

@@ -11,6 +11,22 @@ const STATUS_CONFIG = {
 export default function ServiceCard({ service }) {
   const cfg = STATUS_CONFIG[service.status] || STATUS_CONFIG.pending;
   const Icon = cfg.icon;
+  let videoUrl = service.video_url || "";
+  if (videoUrl) {
+    try {
+      const parsed = new URL(videoUrl);
+      if (
+        ["youtube.com", "www.youtube.com", "youtu.be", "www.youtube-nocookie.com"].includes(parsed.hostname)
+      ) {
+        parsed.searchParams.set("autoplay", "1");
+        parsed.searchParams.set("mute", "1");
+        if (!parsed.searchParams.has("rel")) parsed.searchParams.set("rel", "0");
+        videoUrl = parsed.href;
+      }
+    } catch {
+      videoUrl = "";
+    }
+  }
 
   return (
     <motion.div
@@ -38,8 +54,9 @@ export default function ServiceCard({ service }) {
             <div className="rounded-xl overflow-hidden border border-purple-800/30 aspect-video">
               <iframe
                 className="w-full h-full"
-                src={service.video_url}
+                src={videoUrl}
                 title="Your Reading"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
             </div>

@@ -1,5 +1,5 @@
 {
-  "name": "3rdEye",
+  "name": "3rd Eye Zenn",
   "site": {
     "installCommand": "npm install",
     "buildCommand": "npm run build",

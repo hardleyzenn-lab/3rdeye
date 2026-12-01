@@ -17,6 +17,8 @@ The Express API requires an OpenAI-compatible chat-completions provider. Set the
 
 For local development, copy `admin/.env.example` to `admin/.env` and fill in `AI_API_KEY`. For Render, keep `AI_API_KEY` as a secret environment variable instead of placing it in `render.yaml`. Redeploy after setting the key.
 
+Automated extended readings generate a standalone GPT definition the first time each card is drawn and save it in `carddefine/AI Tarot Meanings.json`. Later readings reuse that saved card definition; they still use the existing card and position data files. Render stores this file on its persistent disk at `/var/data/AI Tarot Meanings.json`.
+
 ## Description
 The "Dark Side of the Moon Oracle" is a unique tarot reading application that combines the traditional art of tarot with modern technology to provide users with insightful and context-aware interpretations of their readings. 
 

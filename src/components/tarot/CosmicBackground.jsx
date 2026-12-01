@@ -5,6 +5,10 @@ const STARS = Array.from({ length: 64 }, (_, index) => ({
   top: `${(index * 61) % 100}%`,
   opacity: 0.25 + ((index * 13) % 70) / 100,
   size: `${1 + (index % 2)}px`,
+  driftX: `${((index % 7) - 3) * 2}px`,
+  driftY: `${((index % 5) - 2) * 2}px`,
+  duration: `${12 + (index % 12)}s`,
+  delay: `${-((index * 3) % 20)}s`,
 }));
 
 export default function CosmicBackground() {
@@ -14,8 +18,18 @@ export default function CosmicBackground() {
       {STARS.map((star, index) => (
         <span
           key={index}
-          className="absolute rounded-full bg-white"
-          style={{ left: star.left, top: star.top, opacity: star.opacity, width: star.size, height: star.size }}
+          className="cosmic-star absolute rounded-full bg-white"
+          style={{
+            left: star.left,
+            top: star.top,
+            opacity: star.opacity,
+            width: star.size,
+            height: star.size,
+            "--star-drift-x": star.driftX,
+            "--star-drift-y": star.driftY,
+            animationDuration: star.duration,
+            animationDelay: star.delay,
+          }}
         />
       ))}
     </div>

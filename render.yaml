@@ -16,6 +16,8 @@ services:
         value: production
       - key: DATABASE_PATH
         value: /var/data/extended-reading.sqlite
+      - key: AI_TAROT_MEANINGS_PATH
+        value: /var/data/AI Tarot Meanings.json
       - key: VITE_BASE_PATH
         value: /
       - key: EMAIL_MODE

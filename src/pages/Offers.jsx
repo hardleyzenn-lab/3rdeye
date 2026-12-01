@@ -1,24 +1,33 @@
 import React, { useRef } from "react";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import CosmicBackground from "@/components/tarot/CosmicBackground";
+import StickyCTA from "@/components/tarot/StickyCTA";
 import ServiceCatalog from "@/components/checkout/ServiceCatalog";
 import { useAuth } from "@/lib/AuthContext";
 
 export default function Offers() {
   const topRef = useRef(null);
+  const location = useLocation();
+  const navigate = useNavigate();
   const { user } = useAuth();
+  const searchParams = new URLSearchParams(location.search);
+  const serviceId = searchParams.get("service");
+  const readingCreditType = searchParams.get("readingCreditType") === "ten_card"
+    ? "ten_card"
+    : "standard";
 
   return (
     <div className="min-h-screen relative" ref={topRef}>
       <CosmicBackground />
-      <div className="relative z-10 w-full max-w-6xl mx-auto px-4 py-8">
+      <StickyCTA
+        onHome={() => navigate("/")}
+        onDrawCard={() => navigate("/?start=category")}
+      />
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-4 pb-8 pt-20">
 
         {/* Header */}
         <div className="mb-8">
-          <Link to="/" className="button-link mb-4">
-            ← Home
-          </Link>
           <div className="text-center">
             <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Customized Reading</h1>
             <p className="text-gray-400 text-base">Simple readings for simple answers</p>
@@ -49,7 +58,7 @@ export default function Offers() {
 
           {/* LEFT: One-time service catalog + secure checkout */}
           <div className="flex-1 flex flex-col gap-5">
-            <ServiceCatalog />
+            <ServiceCatalog serviceId={serviceId} readingCreditType={readingCreditType} />
 
             <div className="flex flex-col items-center gap-1 mt-1">
               <p className="text-gray-500 text-xs">{user ? "Already have an account?" : "Create a free account or sign in:"}</p>

@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { once } from "node:events";
 import Database from "better-sqlite3";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
@@ -10,10 +11,14 @@ import { createAdminSeeder, openDatabase } from "../src/database.js";
 import { hashPassword } from "../src/security.js";
 
 test("readConfig validates payment and data import settings", () => {
-  assert.equal(readConfig({}).paymentAmount, "77.77");
-  assert.equal(readConfig({ PAYMENT_AMOUNT: "77.77" }).paymentCurrency, "USD");
-  assert.throws(() => readConfig({ PAYMENT_AMOUNT: "0" }), /PAYMENT_AMOUNT/);
+  assert.equal(readConfig({}).paymentCurrency, "USD");
+  assert.equal(readConfig({}).paypalSubscriptionPlanId, "");
+  assert.equal(
+    readConfig({ PAYPAL_ENV: "live" }).paypalSubscriptionPlanId,
+    "P-14D21301WN7748233NMG2EBY"
+  );
   assert.throws(() => readConfig({ PAYMENT_CURRENCY: "US" }), /PAYMENT_CURRENCY/);
+  assert.throws(() => readConfig({ PAYPAL_SUBSCRIPTION_PLAN_ID: "not-a-plan" }), /PAYPAL_SUBSCRIPTION_PLAN_ID/);
   assert.throws(() => readConfig({ DATA_IMPORT_SECRET: "short" }), /DATA_IMPORT_SECRET/);
 });
 
@@ -32,6 +37,11 @@ test("readConfig selects Groq defaults for a Groq key", () => {
   const config = readConfig({ AI_API_KEY: "gsk_test-key" });
   assert.equal(config.aiApiUrl, "https://api.groq.com/openai/v1/chat/completions");
   assert.equal(config.aiModel, "openai/gpt-oss-20b");
+});
+
+test("readConfig allows the AI tarot meanings file to use persistent storage", () => {
+  const config = readConfig({ AI_TAROT_MEANINGS_PATH: "data/AI Tarot Meanings.json" });
+  assert.ok(config.aiTarotMeaningsPath.endsWith(path.join("data", "AI Tarot Meanings.json")));
 });
 
 test("reading generation reports provider status details", async (t) => {
@@ -55,34 +65,353 @@ test("reading generation reports provider status details", async (t) => {
   assert.match(result.data.error, /Invalid API key/);
 });
 
-async function createHarness(t, { dataImportSecret = "", nodeEnv = "test", fetchImpl, aiApiKey = "" } = {}) {
+test("layout reading generation sends enriched card context to the AI provider", async (t) => {
+  let providerRequest;
+  let providerCallCount = 0;
+  const { db, request, aiTarotMeaningsPath } = await createHarness(t, {
+    aiApiKey: "test-key",
+    fetchImpl: async (_url, options) => {
+      providerCallCount += 1;
+      providerRequest = JSON.parse(options.body);
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          choices: [{
+            message: {
+              content: JSON.stringify([{
+                card_name: "The Fool",
+                ai_summary: "A curious beginning invites a thoughtful leap into new possibilities."
+              }])
+            }
+          }]
+        })
+      };
+    }
+  });
+  const passwordHash = await hashPassword("Client#12");
+  const insertedUser = db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('extendedclient', 'extendedclient@example.com', ?, 'client')
+  `).run(passwordHash);
+  const accountId = Number(insertedUser.lastInsertRowid);
+  const bootstrap = await request("/api/bootstrap");
+  const anonymousReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: bootstrap.cookie,
+    csrfToken: bootstrap.data.csrfToken,
+    body: { kind: "layout_spread" }
+  });
+  assert.equal(anonymousReading.response.status, 403);
+
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: bootstrap.cookie,
+    csrfToken: bootstrap.data.csrfToken,
+    body: { username: "extendedclient", password: "Client#12" }
+  });
+  assert.equal(login.response.status, 200);
+  const layoutBody = {
+    kind: "layout_spread",
+    layoutName: "3-Card Quick Spread",
+    cards: [{
+      position: "Card 1",
+      positionTitle: "Who / What",
+      positionDescription: "Identifies the central subject.",
+      cardName: "The Fool",
+      cardMeaning: "A fresh beginning.",
+      positionMeaning: "The explorer.",
+      sources: {
+        pipMeaning: { archetype: "The explorer", number_meaning: "Potential" },
+        pipCard: null,
+        tarotSummary: { general: "A new journey." },
+        symbolism: { visual_symbols: ["cliff", "white rose"] },
+        positionGuidance: {
+          how_it_crosses: "PRIVATE POSITION GUIDANCE",
+          cross_talks: ["PRIVATE CROSS-TALK GUIDANCE"]
+        }
+      }
+    }]
+  };
+  const noCredit = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: layoutBody
+  });
+  assert.equal(noCredit.response.status, 402);
+
+  db.prepare(`
+    INSERT INTO payment_orders
+      (paypal_order_id, status, amount, currency, service_id, account_id)
+    VALUES ('EXTENDED-READING-CREDIT', 'COMPLETED', '3.69', 'USD', 'automated-extended-reading', ?)
+  `).run(accountId);
+  const accountBefore = await request("/api/readings", { cookie: login.cookie });
+  assert.equal(accountBefore.data.availableReadingCredits, 1);
+
+  const result = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: layoutBody
+  });
+
+  assert.equal(result.response.status, 200);
+  assert.equal(
+    result.data.cardSummaries[0].ai_summary,
+    "A curious beginning invites a thoughtful leap into new possibilities."
+  );
+  assert.equal(
+    result.data.savedReading.slots[0].aiSummary,
+    "A curious beginning invites a thoughtful leap into new possibilities."
+  );
+  assert.equal(result.data.savedReading.meta.summary, undefined);
+  assert.equal(result.data.savedReading.slots[0].positionDescription, "Identifies the central subject.");
+  assert.match(result.data.savedReading.slots[0].cardMeaning, /The spark of potential standing at the precipice/);
+  assert.equal(result.data.savedReading.slots[0].positionMeaning, "The explorer.");
+  assert.doesNotMatch(result.data.savedReading.slots[0].meaning, /Identifies the central subject/);
+  assert.equal(result.data.availableReadingCredits, 0);
+  assert.equal(providerRequest.model, "test-model");
+  const prompt = providerRequest.messages[0].content;
+  assert.match(prompt, /The Fool/);
+  assert.match(prompt, /The spark of potential standing at the precipice/);
+  assert.doesNotMatch(prompt, /A fresh beginning\./);
+  assert.match(prompt, /number_meaning/);
+  assert.match(prompt, /visual_symbols/);
+  assert.match(prompt, /standalone tarot definition/);
+  assert.doesNotMatch(prompt, /PRIVATE CROSS-TALK GUIDANCE/);
+  assert.doesNotMatch(prompt, /Identifies the central subject/);
+  assert.doesNotMatch(JSON.stringify(result.data.savedReading), /PRIVATE CROSS-TALK GUIDANCE/);
+
+  const savedDefinitions = await request("/api/tarot/ai-meanings", { cookie: login.cookie });
+  assert.equal(savedDefinitions.response.status, 200);
+  assert.equal(savedDefinitions.data.meanings[0].card_name, "The Fool");
+  assert.equal(
+    savedDefinitions.data.meanings[0].ai_summary,
+    "A curious beginning invites a thoughtful leap into new possibilities."
+  );
+  assert.equal(
+    JSON.parse(readFileSync(aiTarotMeaningsPath, "utf8"))[0].card_name,
+    "The Fool"
+  );
+
+  const accountAfter = await request("/api/readings", { cookie: login.cookie });
+  assert.equal(accountAfter.data.availableReadingCredits, 0);
+  assert.equal(
+    accountAfter.data.readings.find((reading) => reading.paymentOrderId === "EXTENDED-READING-CREDIT").slots[0].aiSummary,
+    "A curious beginning invites a thoughtful leap into new possibilities."
+  );
+  assert.equal(
+    db.prepare("SELECT fulfillment_status FROM payment_orders WHERE paypal_order_id = ?")
+      .get("EXTENDED-READING-CREDIT").fulfillment_status,
+    "fulfilled"
+  );
+
+  const reusedCredit = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: layoutBody
+  });
+  assert.equal(reusedCredit.response.status, 402);
+
+  db.prepare(`
+    INSERT INTO payment_orders
+      (paypal_order_id, status, amount, currency, service_id, account_id)
+    VALUES ('EXTENDED-READING-CREDIT-2', 'COMPLETED', '3.69', 'USD', 'automated-extended-reading', ?)
+  `).run(accountId);
+  const cachedDefinitionReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: layoutBody
+  });
+  assert.equal(cachedDefinitionReading.response.status, 200);
+  assert.equal(providerCallCount, 1);
+  assert.equal(
+    cachedDefinitionReading.data.cardSummaries[0].ai_summary,
+    "A curious beginning invites a thoughtful leap into new possibilities."
+  );
+
+  const tooManyCards = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: {
+      kind: "layout_spread",
+      layoutName: "Too many cards",
+      cards: Array.from({ length: 11 }, () => ({}))
+    }
+  });
+  assert.equal(tooManyCards.response.status, 400);
+});
+
+test("10-card readings require and consume a separate purchased credit", async (t) => {
+  const { db, request } = await createHarness(t, {
+    aiApiKey: "test-key",
+    fetchImpl: async () => ({
+      ok: true,
+      status: 200,
+      json: async () => ({
+        choices: [{
+          message: {
+            content: JSON.stringify([{
+              card_name: "The Fool",
+              ai_summary: "An openhearted beginning."
+            }])
+          }
+        }]
+      })
+    })
+  });
+  const passwordHash = await hashPassword("Client#12");
+  const insertedUser = db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('tencardclient', 'ten-card@example.com', ?, 'client')
+  `).run(passwordHash);
+  const accountId = Number(insertedUser.lastInsertRowid);
+  const bootstrap = await request("/api/bootstrap");
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: bootstrap.cookie,
+    csrfToken: bootstrap.data.csrfToken,
+    body: { username: "tencardclient", password: "Client#12" }
+  });
+  db.prepare(`
+    UPDATE service_promo_codes
+    SET redeemed_by = ?, redeemed_at = ?
+    WHERE code_hash = ?
+  `).run(
+    accountId,
+    new Date().toISOString(),
+    "55e9c48f6ba4833377b2b36804ba7a7da87205c7652861a2c8b0e8b3e83b5bfb"
+  );
+
+  const tenCardLayout = {
+    kind: "layout_spread",
+    layoutName: "10-Card Deep Exploration Spread",
+    cards: Array.from({ length: 10 }, (_, index) => ({
+      position: `Card ${index + 1}`,
+      positionTitle: `Position ${index + 1}`,
+      cardName: "The Fool",
+      cardMeaning: "A fresh beginning.",
+      positionMeaning: "Reflect on the next step.",
+      sources: {}
+    }))
+  };
+  const lockedReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: tenCardLayout
+  });
+  assert.equal(lockedReading.response.status, 402);
+
+  const invalidTypeOrder = await request("/api/paypal/orders", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: { serviceId: "live-chat", accountPurchase: true, readingCreditType: "ten_card" }
+  });
+  assert.equal(invalidTypeOrder.response.status, 400);
+
+  const checkout = await request("/api/paypal/orders", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: {
+      serviceId: "automated-extended-reading",
+      accountPurchase: true,
+      readingCreditType: "ten_card"
+    }
+  });
+  assert.equal(checkout.response.status, 201);
+  const payment = db.prepare(`
+    SELECT reading_credit_type, status
+    FROM payment_orders
+    WHERE paypal_order_id = ?
+  `).get(checkout.data.id);
+  assert.equal(payment.reading_credit_type, "ten_card");
+  db.prepare(`
+    UPDATE payment_orders
+    SET status = 'COMPLETED', completed_at = datetime('now')
+    WHERE paypal_order_id = ?
+  `).run(checkout.data.id);
+
+  const accountWithCredit = await request("/api/readings", { cookie: login.cookie });
+  assert.equal(accountWithCredit.data.unlimitedReadingAccess, true);
+  assert.equal(accountWithCredit.data.availableReadingCredits, 0);
+  assert.equal(accountWithCredit.data.availableTenCardReadingCredits, 1);
+
+  const generated = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: tenCardLayout
+  });
+  assert.equal(generated.response.status, 200);
+  assert.equal(generated.data.availableTenCardReadingCredits, 0);
+  assert.equal(
+    db.prepare("SELECT fulfillment_status FROM payment_orders WHERE paypal_order_id = ?")
+      .get(checkout.data.id).fulfillment_status,
+    "fulfilled"
+  );
+
+  const secondReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: tenCardLayout
+  });
+  assert.equal(secondReading.response.status, 402);
+});
+
+async function createHarness(t, {
+  dataImportSecret = "",
+  nodeEnv = "test",
+  fetchImpl,
+  aiApiKey = "",
+  paypalWebhookId = "test-webhook"
+} = {}) {
   const directory = mkdtempSync(path.join(os.tmpdir(), "extended-reading-test-"));
   const db = openDatabase(path.join(directory, "test.sqlite"));
+  const aiTarotMeaningsPath = path.join(directory, "AI Tarot Meanings.json");
   const config = {
     nodeEnv,
-    paymentAmount: "77.77",
     paymentCurrency: "USD",
     paypalClientId: "test-client",
     paypalClientSecret: "test-secret",
-    paypalWebhookId: "test-webhook",
+    paypalWebhookId,
     paypalEnvironment: "sandbox",
+    paypalSubscriptionPlanId: "P-14D21301WN7748233NMG2EBY",
     aiApiKey,
     aiApiUrl: "https://provider.test/v1/chat/completions",
     aiModel: "test-model",
-    publicAppUrl: "",
     emailMode: "mock",
     adminUsername: "",
     adminEmail: "",
     adminPassword: "",
     dataImportSecret
   };
+  const paypalSubscriptions = new Map();
   const paypal = {
     isConfigured: () => true,
-    createOrder: async () => ({ id: "TEST", links: [] }),
+    createOrder: async () => ({
+      id: "TEST",
+      links: [{ rel: "approve", href: "https://www.paypal.com/checkoutnow?token=TEST" }]
+    }),
+    createSubscription: async () => ({
+      id: "TEST-SUBSCRIPTION",
+      links: [{ rel: "approve", href: "https://www.paypal.com/subscribe?token=TEST" }]
+    }),
     captureOrder: async () => ({ id: "TEST", status: "COMPLETED" }),
+    getSubscription: async (id) => {
+      if (!paypalSubscriptions.has(id)) throw new Error("PayPal subscription not found.");
+      return paypalSubscriptions.get(id);
+    },
     verifyWebhook: async () => ({ verification_status: "SUCCESS" })
   };
-  const app = createApplication({ db, config, paypal, fetchImpl });
+  const app = createApplication({ db, config, paypal, fetchImpl, aiTarotMeaningsPath });
   const server = app.listen(0);
   await once(server, "listening");
   const baseUrl = `http://127.0.0.1:${server.address().port}`;
@@ -119,7 +448,12 @@ async function createHarness(t, { dataImportSecret = "", nodeEnv = "test", fetch
     return { response, data, cookie: nextCookie };
   }
 
-  return { db, request };
+  return {
+    db,
+    aiTarotMeaningsPath,
+    request,
+    setPayPalSubscription: (id, subscription) => paypalSubscriptions.set(id, subscription)
+  };
 }
 
 test("admin seeding rejects a client username or email instead of converting the client", async (t) => {
@@ -616,4 +950,486 @@ test("a client receives their published reader readings separately from saved th
   assert.equal(readerReading.meta.title, "Published reading");
   assert.equal(readerReading.slots[0].meaning, "Keep faith.");
   assert.equal(savedReading.ai_summary, "A positive outlook.");
+});
+
+test("PayPal order creation returns the server-created approval link", async (t) => {
+  const { db, request } = await createHarness(t);
+  const bootstrap = await request("/api/bootstrap");
+  const order = await request("/api/paypal/orders", {
+    method: "POST",
+    cookie: bootstrap.cookie,
+    csrfToken: bootstrap.data.csrfToken,
+    body: { serviceId: "automated-extended-reading" }
+  });
+
+  assert.equal(order.response.status, 201);
+  assert.equal(order.data.id, "TEST");
+  assert.equal(order.data.approveUrl, "https://www.paypal.com/checkoutnow?token=TEST");
+  assert.equal(order.data.serviceId, "automated-extended-reading");
+  assert.equal(order.data.amount, "3.69");
+  assert.deepEqual(
+    bootstrap.data.services.map(({ name, amount }) => [name, amount]),
+    [
+      ["Automated Extended Reading", "3.69"],
+      ["Live Chat", "7.77"],
+      ["Both Extended & Live Chats", "17.77"],
+      ["Reading Recorded Live", "27.77"],
+      ["Live Presentation", "77.77"]
+    ]
+  );
+  assert.equal(
+    db.prepare("SELECT status FROM payment_orders WHERE paypal_order_id = ?").get("TEST").status,
+    "CREATED"
+  );
+});
+
+test("monthly subscription payments grant ten reading credits and one chat credit once per billing event", async (t) => {
+  const { db, request, setPayPalSubscription } = await createHarness(t);
+  const passwordHash = await hashPassword("Client#12");
+  db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('subscriptionclient', 'subscription@example.com', ?, 'client')
+  `).run(passwordHash);
+
+  const anonymous = await request("/api/bootstrap");
+  const guestIntent = await request("/api/paypal/subscriptions/intents", {
+    method: "POST",
+    cookie: anonymous.cookie,
+    csrfToken: anonymous.data.csrfToken,
+    body: {}
+  });
+  assert.equal(guestIntent.response.status, 403);
+
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: anonymous.cookie,
+    csrfToken: anonymous.data.csrfToken,
+    body: { username: "subscriptionclient", password: "Client#12" }
+  });
+  assert.equal(login.response.status, 200);
+
+  const intent = await request("/api/paypal/subscriptions/intents", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: {}
+  });
+  assert.equal(intent.response.status, 201);
+  assert.equal(intent.data.planId, "P-14D21301WN7748233NMG2EBY");
+  assert.equal(intent.data.approveUrl, "https://www.paypal.com/subscribe?token=TEST");
+
+  const subscription = {
+    id: "I-SUBSCRIPTION-1",
+    custom_id: intent.data.customId,
+    plan_id: intent.data.planId,
+    status: "ACTIVE",
+    billing_info: { next_billing_time: "2099-02-01T00:00:00Z" }
+  };
+  setPayPalSubscription(subscription.id, subscription);
+
+  const confirmation = await request("/api/paypal/subscriptions/confirm", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: { subscriptionId: subscription.id }
+  });
+  assert.equal(confirmation.response.status, 200);
+  assert.equal(confirmation.data.subscription.active, true);
+
+  await request("/api/paypal/webhook", {
+    method: "POST",
+    body: {
+      event_type: "BILLING.SUBSCRIPTION.ACTIVATED",
+      resource: subscription
+    }
+  });
+  const paymentEvent = {
+    event_type: "PAYMENT.SALE.COMPLETED",
+    create_time: "2099-01-01T00:00:00Z",
+    resource: {
+      id: "I-SALE-1",
+      billing_agreement_id: subscription.id,
+      amount: { total: "7.77", currency: "USD" },
+      create_time: "2099-01-01T00:00:00Z"
+    }
+  };
+  const firstDelivery = await request("/api/paypal/webhook", { method: "POST", body: paymentEvent });
+  const duplicateDelivery = await request("/api/paypal/webhook", { method: "POST", body: paymentEvent });
+
+  assert.equal(firstDelivery.response.status, 200);
+  assert.equal(duplicateDelivery.response.status, 200);
+  const invalidPayment = await request("/api/paypal/webhook", {
+    method: "POST",
+    body: {
+      ...paymentEvent,
+      resource: {
+        ...paymentEvent.resource,
+        id: "I-SALE-INVALID",
+        amount: { total: "7.76", currency: "USD" }
+      }
+    }
+  });
+  assert.equal(invalidPayment.response.status, 400);
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM payment_orders WHERE subscription_id = ? AND service_id = 'automated-extended-reading'")
+      .get(subscription.id).count,
+    10
+  );
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM payment_orders WHERE subscription_id = ? AND service_id = 'live-chat'")
+      .get(subscription.id).count,
+    1
+  );
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM subscription_billing_events WHERE transaction_id = ?")
+      .get("I-SALE-1").count,
+    1
+  );
+
+  const currentCredits = await request("/api/readings", { cookie: login.cookie });
+  assert.equal(currentCredits.data.subscription.remainingReadingCredits, 10);
+  assert.equal(currentCredits.data.subscription.remainingLiveChatCredits, 1);
+  assert.equal(currentCredits.data.availableReadingCredits, 10);
+  db.prepare("UPDATE payment_orders SET expires_at = '2000-01-01T00:00:00Z' WHERE subscription_id = ?")
+    .run(subscription.id);
+  const expiredCredits = await request("/api/readings", { cookie: login.cookie });
+  assert.equal(expiredCredits.data.subscription.remainingReadingCredits, 0);
+  assert.equal(expiredCredits.data.subscription.remainingLiveChatCredits, 0);
+  assert.equal(expiredCredits.data.availableReadingCredits, 0);
+  assert.equal(expiredCredits.data.readingQuota.unlimited, false);
+});
+
+test("a subscription promo code grants one 30-day no-charge subscription", async (t) => {
+ const { db, request } = await createHarness(t);
+ const passwordHash = await hashPassword("Client#12");
+ db.prepare(`
+   INSERT INTO users (username, email, password_hash, role)
+   VALUES ('promoclient', 'promo@example.com', ?, 'client')
+ `).run(passwordHash);
+ const anonymous = await request("/api/bootstrap");
+ const login = await request("/api/auth/login", {
+   method: "POST",
+   cookie: anonymous.cookie,
+   csrfToken: anonymous.data.csrfToken,
+   body: { username: "promoclient", password: "Client#12" }
+ });
+ const redemption = await request("/api/paypal/subscriptions/redeem", {
+   method: "POST",
+   cookie: login.cookie,
+   csrfToken: login.data.csrfToken,
+   body: { code: "ZENN30-ZANL-7UPT-4HYE-JXFY" }
+ });
+
+ assert.equal(redemption.response.status, 201);
+ assert.equal(redemption.data.subscription.active, true);
+ assert.equal(redemption.data.subscription.source, "promo");
+ assert.equal(redemption.data.subscription.status, "TRIAL");
+ assert.equal(redemption.data.subscription.remainingReadingCredits, 10);
+ assert.equal(redemption.data.subscription.remainingLiveChatCredits, 1);
+ const accountId = db.prepare("SELECT id FROM users WHERE username = 'promoclient'").get().id;
+ const redeemedAt = db.prepare(
+   "SELECT redeemed_at FROM subscription_promo_codes WHERE redeemed_by = ?"
+ ).get(accountId).redeemed_at;
+ const duration = Date.parse(redemption.data.subscription.nextBillingTime) - Date.parse(redeemedAt);
+ assert.ok(duration >= 30 * 24 * 60 * 60 * 1000);
+ assert.ok(duration < 30 * 24 * 60 * 60 * 1000 + 1000);
+ assert.equal(
+   db.prepare("SELECT COUNT(*) AS count FROM subscription_billing_events WHERE subscription_id LIKE 'PROMO-%'").get().count,
+   1
+ );
+ const secondCode = await request("/api/paypal/subscriptions/redeem", {
+   method: "POST",
+   cookie: login.cookie,
+   csrfToken: login.data.csrfToken,
+   body: { code: "ZENN30-VHQP-5M87-U3ZP-EDQJ" }
+ });
+ assert.equal(secondCode.response.status, 409);
+});
+
+test("service promo codes redeem only their matching service and create a complimentary order", async (t) => {
+ const { db, request } = await createHarness(t);
+ const unlimitedReadingCode = db.prepare(`
+   SELECT service_id, unlimited_reading_access
+   FROM service_promo_codes
+   WHERE code_hash = ?
+ `).get("55e9c48f6ba4833377b2b36804ba7a7da87205c7652861a2c8b0e8b3e83b5bfb");
+ assert.equal(unlimitedReadingCode.service_id, "automated-extended-reading");
+ assert.equal(unlimitedReadingCode.unlimited_reading_access, 1);
+ for (const serviceId of [
+   "automated-extended-reading",
+   "live-chat",
+   "live-chat-extended-reading",
+   "recorded-live-presentation",
+   "live-reader"
+ ]) {
+   assert.equal(
+     db.prepare("SELECT COUNT(*) AS count FROM service_promo_codes WHERE service_id = ?").get(serviceId).count,
+     5
+   );
+ }
+
+ const passwordHash = await hashPassword("Client#12");
+ db.prepare(`
+   INSERT INTO users (username, email, password_hash, role)
+   VALUES ('servicecodeclient', 'service-code@example.com', ?, 'client')
+ `).run(passwordHash);
+
+ const bootstrap = await request("/api/bootstrap");
+ const login = await request("/api/auth/login", {
+   method: "POST",
+   cookie: bootstrap.cookie,
+   csrfToken: bootstrap.data.csrfToken,
+   body: { username: "servicecodeclient", password: "Client#12" }
+ });
+ const accountId = db.prepare(
+   "SELECT id FROM users WHERE username = 'servicecodeclient'"
+ ).get().id;
+ const code = "ZENN-READ-TEST-CODE";
+ const codeHash = createHash("sha256").update(code).digest("hex");
+ db.prepare("INSERT INTO service_promo_codes (code_hash, service_id) VALUES (?, ?)")
+   .run(codeHash, "automated-extended-reading");
+
+ const wrongService = await request("/api/services/redeem", {
+   method: "POST",
+   cookie: login.cookie,
+   csrfToken: login.data.csrfToken,
+   body: { serviceId: "live-chat", code }
+ });
+ assert.equal(wrongService.response.status, 400);
+ assert.equal(
+   db.prepare("SELECT redeemed_by FROM service_promo_codes WHERE code_hash = ?").get(codeHash).redeemed_by,
+   null
+ );
+
+ const redemption = await request("/api/services/redeem", {
+   method: "POST",
+   cookie: login.cookie,
+   csrfToken: login.data.csrfToken,
+   body: { serviceId: "automated-extended-reading", code }
+ });
+ assert.equal(redemption.response.status, 201);
+ assert.equal(redemption.data.purchase.serviceId, "automated-extended-reading");
+ const purchase = db.prepare(`
+   SELECT status, amount, source, service_id, account_id
+   FROM payment_orders WHERE paypal_order_id = ?
+ `).get(redemption.data.purchase.orderId);
+ assert.equal(purchase.status, "COMPLETED");
+ assert.equal(purchase.amount, "0.00");
+ assert.equal(purchase.source, "admin_credit");
+ assert.equal(purchase.service_id, "automated-extended-reading");
+ assert.equal(purchase.account_id, accountId);
+
+ const reusedCode = await request("/api/services/redeem", {
+   method: "POST",
+   cookie: login.cookie,
+   csrfToken: login.data.csrfToken,
+   body: { serviceId: "automated-extended-reading", code }
+ });
+ assert.equal(reusedCode.response.status, 400);
+});
+
+test("legacy unlimited service-code redemptions remain active after database migration", async (t) => {
+  const directory = mkdtempSync(path.join(os.tmpdir(), "service-code-migration-test-"));
+  const databasePath = path.join(directory, "test.sqlite");
+  let db = openDatabase(databasePath);
+  t.after(() => {
+    if (db.open) db.close();
+    rmSync(directory, { recursive: true, force: true });
+  });
+
+  const passwordHash = await hashPassword("Client#12");
+  const account = db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('legacyunlimitedclient', 'legacy-unlimited@example.com', ?, 'client')
+  `).run(passwordHash);
+  const codeHash = createHash("sha256")
+    .update("ZENN-READ-4DDBEE7A7397E7E4E122")
+    .digest("hex");
+  const redeemedAt = new Date().toISOString();
+  db.prepare(`
+    UPDATE service_promo_codes
+    SET redeemed_by = ?, redeemed_at = ?
+    WHERE code_hash = ? AND unlimited_reading_access = 1
+  `).run(Number(account.lastInsertRowid), redeemedAt, codeHash);
+  db.close();
+
+  db = openDatabase(databasePath);
+  const migratedRedemption = db.prepare(`
+    SELECT account_id, redeemed_at
+    FROM service_promo_code_redemptions
+    WHERE code_hash = ? AND account_id = ?
+  `).get(codeHash, Number(account.lastInsertRowid));
+  assert.equal(migratedRedemption.account_id, Number(account.lastInsertRowid));
+  assert.equal(migratedRedemption.redeemed_at, redeemedAt);
+});
+
+test("unlimited reading promo access permanently unlocks repeated automated readings", async (t) => {
+  const { db, request } = await createHarness(t, {
+    aiApiKey: "test-key",
+    fetchImpl: async () => ({
+      ok: true,
+      status: 200,
+      json: async () => ({
+        choices: [{
+          message: {
+            content: JSON.stringify([{
+              card_name: "The Fool",
+              ai_summary: "A fresh beginning with room for curiosity."
+            }])
+          }
+        }]
+      })
+    })
+  });
+  const passwordHash = await hashPassword("Client#12");
+  const insertedUser = db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('unlimitedreadingclient', 'unlimited-reading@example.com', ?, 'client')
+  `).run(passwordHash);
+  const accountId = Number(insertedUser.lastInsertRowid);
+  const secondInsertedUser = db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('unlimitedreadingclient2', 'unlimited-reading2@example.com', ?, 'client')
+  `).run(passwordHash);
+  const secondAccountId = Number(secondInsertedUser.lastInsertRowid);
+  const bootstrap = await request("/api/bootstrap");
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: bootstrap.cookie,
+    csrfToken: bootstrap.data.csrfToken,
+    body: { username: "unlimitedreadingclient", password: "Client#12" }
+  });
+  const secondBootstrap = await request("/api/bootstrap");
+  const secondLogin = await request("/api/auth/login", {
+    method: "POST",
+    cookie: secondBootstrap.cookie,
+    csrfToken: secondBootstrap.data.csrfToken,
+    body: { username: "unlimitedreadingclient2", password: "Client#12" }
+  });
+  const code = "ZENN-READ-4DDBEE7A7397E7E4E122";
+  const codeHash = createHash("sha256").update(code).digest("hex");
+  assert.equal(
+    db.prepare("SELECT unlimited_reading_access FROM service_promo_codes WHERE code_hash = ?").get(codeHash)
+      .unlimited_reading_access,
+    1
+  );
+
+  const redemption = await request("/api/services/redeem", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: { serviceId: "automated-extended-reading", code }
+  });
+  assert.equal(redemption.response.status, 201);
+
+  const secondRedemption = await request("/api/services/redeem", {
+    method: "POST",
+    cookie: secondLogin.cookie,
+    csrfToken: secondLogin.data.csrfToken,
+    body: { serviceId: "automated-extended-reading", code }
+  });
+  assert.equal(secondRedemption.response.status, 201);
+  const repeatRedemption = await request("/api/services/redeem", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: { serviceId: "automated-extended-reading", code }
+  });
+  assert.equal(repeatRedemption.response.status, 200);
+  assert.equal(repeatRedemption.data.alreadyRedeemed, true);
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM service_promo_code_redemptions WHERE code_hash = ?")
+      .get(codeHash).count,
+    2
+  );
+
+  const layoutBody = {
+    kind: "layout_spread",
+    layoutName: "3-Card Quick Spread",
+    cards: [{
+      position: "Card 1",
+      positionTitle: "Who / What",
+      cardName: "The Fool",
+      cardMeaning: "A fresh beginning.",
+      positionMeaning: "The central subject.",
+      sources: {}
+    }]
+  };
+  const firstReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: layoutBody
+  });
+  const secondReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: layoutBody
+  });
+  assert.equal(firstReading.response.status, 200);
+  assert.equal(secondReading.response.status, 200);
+  assert.notEqual(firstReading.data.savedReading.paymentOrderId, secondReading.data.savedReading.paymentOrderId);
+  assert.equal(secondReading.data.unlimitedReadingAccess, true);
+
+  const account = await request("/api/readings", { cookie: login.cookie });
+  assert.equal(account.data.unlimitedReadingAccess, true);
+  assert.equal(account.data.availableReadingCredits, 0);
+  assert.equal(account.data.readings.length, 2);
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM payment_orders WHERE account_id = ? AND service_id = 'automated-extended-reading' AND status = 'COMPLETED'")
+      .get(accountId).count,
+    2
+  );
+  const secondAccount = await request("/api/readings", { cookie: secondLogin.cookie });
+  assert.equal(secondAccount.data.unlimitedReadingAccess, true);
+  const secondAccountReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: secondLogin.cookie,
+    csrfToken: secondLogin.data.csrfToken,
+    body: layoutBody
+  });
+  assert.equal(secondAccountReading.response.status, 200);
+  assert.equal(secondAccountReading.data.unlimitedReadingAccess, true);
+  const secondAccountSecondReading = await request("/api/readings/generate", {
+    method: "POST",
+    cookie: secondLogin.cookie,
+    csrfToken: secondLogin.data.csrfToken,
+    body: layoutBody
+  });
+  assert.equal(secondAccountSecondReading.response.status, 200);
+  assert.equal(secondAccountSecondReading.data.unlimitedReadingAccess, true);
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM payment_orders WHERE account_id = ? AND service_id = 'automated-extended-reading' AND status = 'COMPLETED'")
+      .get(secondAccountId).count,
+    2
+  );
+});
+
+test("subscription checkout requires a PayPal webhook configuration", async (t) => {
+  const { db, request } = await createHarness(t, { paypalWebhookId: "" });
+  const passwordHash = await hashPassword("Client#12");
+  db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('subscriptionclient', 'subscription@example.com', ?, 'client')
+  `).run(passwordHash);
+
+  const anonymous = await request("/api/bootstrap");
+  assert.equal(anonymous.data.subscriptionPlan.id, "");
+  const login = await request("/api/auth/login", {
+    method: "POST",
+    cookie: anonymous.cookie,
+    csrfToken: anonymous.data.csrfToken,
+    body: { username: "subscriptionclient", password: "Client#12" }
+  });
+  assert.equal(login.response.status, 200);
+
+  const intent = await request("/api/paypal/subscriptions/intents", {
+    method: "POST",
+    cookie: login.cookie,
+    csrfToken: login.data.csrfToken,
+    body: {}
+  });
+  assert.equal(intent.response.status, 503);
+  assert.match(intent.data.error, /subscription plan is not configured/i);
 });

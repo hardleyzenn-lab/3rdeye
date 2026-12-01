@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      html, body { margin: 0; min-height: 48px; background: transparent; color: #fecaca; font: 13px system-ui, sans-serif; }
+      #message { padding-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <div id="paypal-button"></div>
+    <div id="message" role="alert"></div>
+    <script>
+      const message = document.getElementById("message");
+      const notify = (type, detail = {}) => {
+        window.parent.postMessage({ type, ...detail }, window.location.origin);
+      };
+      const showError = (error) => {
+        message.textContent = error?.message || "PayPal subscription checkout could not start.";
+        notify("paypal-subscription-error", { message: message.textContent });
+      };
+      const request = async (path, csrfToken, body) => {
+        const response = await fetch(path, {
+          method: "POST",
+          credentials: "same-origin",
+          headers: {
+            "Content-Type": "application/json",
+            "X-CSRF-Token": csrfToken
+          },
+          body: JSON.stringify(body)
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(data.error || `The request failed (${response.status}).`);
+        return data;
+      };
+
+      fetch("/api/bootstrap", { credentials: "same-origin" })
+        .then((response) => response.json())
+        .then((state) => {
+          if (!state.paypal?.configured || !state.paypal.clientId) {
+            throw new Error("PayPal is not configured on this server yet.");
+          }
+          if (!state.subscriptionPlan?.id) {
+            throw new Error("A subscription plan is not configured for this PayPal environment.");
+          }
+          if (state.user?.role !== "client") {
+            throw new Error("Sign in to a client account before subscribing.");
+          }
+
+          const script = document.createElement("script");
+          const params = new URLSearchParams({
+            "client-id": state.paypal.clientId,
+            currency: state.subscriptionPlan.currency,
+            vault: "true",
+            intent: "subscription",
+            components: "buttons",
+            "disable-funding": "card,paylater"
+          });
+          script.src = `https://www.paypal.com/sdk/js?${params}`;
+          script.onload = () => {
+            if (!window.paypal) {
+              showError(new Error("PayPal subscription checkout could not load."));
+              return;
+            }
+
+            window.paypal.Buttons({
+              fundingSource: window.paypal.FUNDING.PAYPAL,
+              style: {
+                shape: "pill",
+                color: "blue",
+                height: 44,
+                layout: "vertical",
+                label: "subscribe",
+                tagline: false
+              },
+              createSubscription: async (data, actions) => {
+                const enrollment = await request(
+                  "/api/paypal/subscriptions/intents",
+                  state.csrfToken,
+                  {}
+                );
+                return actions.subscription.create({
+                  plan_id: enrollment.planId,
+                  custom_id: enrollment.customId
+                });
+              },
+              onApprove: async (data) => {
+                try {
+                  if (!data.subscriptionID) {
+                    throw new Error("PayPal did not provide a subscription reference.");
+                  }
+                  await request(
+                    "/api/paypal/subscriptions/confirm",
+                    state.csrfToken,
+                    { subscriptionId: data.subscriptionID }
+                  );
+                  notify("paypal-subscription-complete");
+                } catch (error) {
+                  showError(error);
+                }
+              },
+              onCancel: () => {
+                message.textContent = "Subscription checkout was cancelled.";
+              },
+              onError: showError
+            }).render("#paypal-button").catch(showError);
+          };
+          script.onerror = () => showError(new Error("PayPal subscription checkout could not load."));
+          document.head.appendChild(script);
+        })
+        .catch(showError);
+    </script>
+  </body>
+</html>

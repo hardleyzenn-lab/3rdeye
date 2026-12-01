@@ -460,7 +460,7 @@
             </h3>
             <div class="rounded-xl overflow-hidden border border-brand-border bg-black aspect-video w-full max-w-4xl mx-auto shadow-2xl">
               <iframe 
-                :src="activeClientReading.media.embedUrl" 
+                :src="withVideoAutoplay(activeClientReading.media.embedUrl)"
                 class="w-full h-full" 
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                 allowfullscreen
@@ -967,8 +967,9 @@
           <template x-if="adminForm.media.embedUrl">
             <div class="mt-4 rounded-xl overflow-hidden border border-brand-border bg-black aspect-video w-full max-w-2xl mx-auto">
               <iframe 
-                :src="adminForm.media.embedUrl" 
+                :src="withVideoAutoplay(adminForm.media.embedUrl)"
                 class="w-full h-full" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen
               ></iframe>
             </div>
@@ -1254,28 +1255,28 @@
         // Spread Slot Layout Presets
         spreadPresets: {
           '3-card': [
-            { id: 1, position: 'Past / Cause', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 2, position: 'Present / Situation', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 3, position: 'Future / Outcome', cardName: '', reversed: false, meaning: '', showDropdown: false }
+            { id: 1, position: 'Who/What', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 2, position: 'Action/Enviroment', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 3, position: 'Most Likely Outcome', cardName: '', reversed: false, meaning: '', showDropdown: false }
           ],
           '5-card': [
-            { id: 1, position: 'Present Core', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 2, position: 'Past Foundation', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 3, position: 'Future Horizon', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 4, position: 'Underlying Mind', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 5, position: 'Action Path', cardName: '', reversed: false, meaning: '', showDropdown: false }
+            { id: 1, position: 'Present Situation', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 2, position: 'Past Influence', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 3, position: 'Root Cause', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 4, position: 'Advice', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 5, position: 'Potential Outcome', cardName: '', reversed: false, meaning: '', showDropdown: false }
           ],
           'celtic': [
-            { id: 1, position: '1. Present / Self', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 2, position: '2. The Challenge', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 3, position: '3. Past Foundation', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 4, position: '4. Recent Past', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 5, position: '5. Best Outcome', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 6, position: '6. Near Future', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 7, position: '7. Your Attitude', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 8, position: '8. Environment', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 9, position: '9. Hopes & Fears', cardName: '', reversed: false, meaning: '', showDropdown: false },
-            { id: 10, position: '10. Final Outcome', cardName: '', reversed: false, meaning: '', showDropdown: false }
+            { id: 1, position: 'Current Situation', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 2, position: 'Challenge', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 3, position: 'Need to Focus On', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 4, position: 'Past Influences', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 5, position: 'Strengths', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 6, position: 'Root Cause', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 7, position: 'Advice', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 8, position: 'Environment', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 9, position: 'Hopes & Fears', cardName: '', reversed: false, meaning: '', showDropdown: false },
+            { id: 10, position: 'Potential Outcome', cardName: '', reversed: false, meaning: '', showDropdown: false }
           ]
         },
 
@@ -1771,6 +1772,26 @@
           return found ? found.img : null;
         },
 
+        withVideoAutoplay(url) {
+          if (typeof url !== 'string') return '';
+          try {
+            const parsed = new URL(url);
+            if (
+              parsed.hostname === 'www.youtube.com'
+              || parsed.hostname === 'youtube.com'
+              || parsed.hostname === 'youtu.be'
+              || parsed.hostname === 'www.youtube-nocookie.com'
+            ) {
+              parsed.searchParams.set('autoplay', '1');
+              parsed.searchParams.set('mute', '1');
+              if (!parsed.searchParams.has('rel')) parsed.searchParams.set('rel', '0');
+            }
+            return parsed.href;
+          } catch {
+            return url;
+          }
+        },
+
         updateAdminMediaEmbed() {
           let url = this.adminForm.media.url.trim();
           if (!url) {
@@ -1796,7 +1817,7 @@
               videoId = url.split('watch?v=')[1].split('&')[0];
             }
             if (videoId) {
-              this.adminForm.media.embedUrl = `https://www.youtube.com/embed/${videoId}`;
+              this.adminForm.media.embedUrl = `https://www.youtube.com/embed/${videoId}?rel=0&autoplay=1&mute=1`;
               return;
             }
           }

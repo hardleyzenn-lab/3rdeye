@@ -1,13 +1,41 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Download, Loader2 } from "lucide-react";
+import { Link } from "react-router-dom";
 import { getTarotCardImage } from "./tarotData";
+import defaultSpreadDocument from "../../../carddefine/Tarot Meanings Action_Environment.json";
+
+function getPositionDescription(payload, slot) {
+  if (typeof slot.positionDescription === "string" && slot.positionDescription) {
+    return slot.positionDescription;
+  }
+  if (payload.meta?.subtitle?.toLowerCase() !== "automated extended reading") {
+    return "";
+  }
+
+  const positionName = typeof slot.position === "string"
+    ? slot.position.split(" · ")[0].trim()
+    : "";
+  const spread = defaultSpreadDocument.spreads?.find((item) => item.spread_name === payload.spreadName);
+  const positions = Array.isArray(spread?.positions)
+    ? spread.positions
+    : spread?.sections?.flatMap((section) => section.positions || []) || [];
+  return positions.find((position) => position.position === positionName)?.description || "";
+}
+
+function removeLegacyPositionDescription(meaning, positionDescription) {
+  if (typeof meaning !== "string" || !positionDescription) return meaning;
+  const suffix = `\n\n${positionDescription}`;
+  if (meaning.endsWith(suffix)) return meaning.slice(0, -suffix.length).trimEnd();
+  return meaning === positionDescription ? "" : meaning;
+}
 
 function ReaderPublishedReadingCard({ reading }) {
   const payload = reading.payload || reading;
   const meta = payload.meta || {};
   const client = payload.client || {};
   const media = payload.media || {};
+  const isAutomatedExtendedReading = meta.subtitle?.trim().toLowerCase() === "automated extended reading";
   const slots = Array.isArray(payload.slots) ? payload.slots : [];
   const dateValue = meta.date || reading.createdAt || reading.created_date || reading.updatedAt;
   const parsedDate = dateValue
@@ -47,9 +75,24 @@ function ReaderPublishedReadingCard({ reading }) {
     }
   };
 
-  const embedUrl = typeof media.embedUrl === "string" && /^https:\/\//i.test(media.embedUrl)
+  let embedUrl = typeof media.embedUrl === "string" && /^https:\/\//i.test(media.embedUrl)
     ? media.embedUrl
     : "";
+  if (embedUrl) {
+    try {
+      const parsed = new URL(embedUrl);
+      if (
+        ["youtube.com", "www.youtube.com", "youtu.be", "www.youtube-nocookie.com"].includes(parsed.hostname)
+      ) {
+        parsed.searchParams.set("autoplay", "1");
+        parsed.searchParams.set("mute", "1");
+        if (!parsed.searchParams.has("rel")) parsed.searchParams.set("rel", "0");
+        embedUrl = parsed.href;
+      }
+    } catch {
+      embedUrl = "";
+    }
+  }
 
   return (
     <motion.article
@@ -77,40 +120,42 @@ function ReaderPublishedReadingCard({ reading }) {
         )}
       </header>
 
-      <section className="rounded-xl border border-purple-800/30 bg-black/20 p-4">
-        <h3 className="mb-3 text-xs font-semibold uppercase tracking-widest text-amber-300">Astrological placements</h3>
-        <dl className="grid gap-3 sm:grid-cols-3">
-          {[
-            ["Sun", client.sun],
-            ["Moon", client.moon],
-            ["Rising", client.rising],
-          ].map(([label, value]) => (
-            <div key={label} className="rounded-lg bg-black/30 p-3">
-              <dt className="text-[10px] uppercase text-gray-500">{label}</dt>
-              <dd className="mt-1 text-sm text-gray-200">{value || "Not specified"}</dd>
-            </div>
-          ))}
-        </dl>
-        {client.astrologyNotes && (
-          <p className="mt-3 whitespace-pre-wrap rounded-lg bg-black/30 p-3 text-sm text-gray-300">
-            {client.astrologyNotes}
-          </p>
-        )}
-        {reading.hasBirthChartPdf && (
-          <div className="mt-3">
-            <button
-              type="button"
-              onClick={downloadBirthChart}
-              disabled={downloading}
-              className="button-link border-purple-700/40 bg-purple-900/30 text-sm text-purple-100 hover:bg-purple-800/40 disabled:opacity-50"
-            >
-              {downloading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Download className="h-4 w-4" />}
-              Download birth chart PDF
-            </button>
-            {downloadError && <p role="alert" className="mt-2 text-xs text-red-300">{downloadError}</p>}
-          </div>
-        )}
-      </section>
+      {!isAutomatedExtendedReading && (
+        <section className="rounded-xl border border-purple-800/30 bg-black/20 p-4">
+          <h3 className="mb-3 text-xs font-semibold uppercase tracking-widest text-amber-300">Astrological placements</h3>
+          <dl className="grid gap-3 sm:grid-cols-3">
+            {[
+              ["Sun", client.sun],
+              ["Moon", client.moon],
+              ["Rising", client.rising],
+            ].map(([label, value]) => (
+              <div key={label} className="rounded-lg bg-black/30 p-3">
+                <dt className="text-[10px] uppercase text-gray-500">{label}</dt>
+                <dd className="mt-1 text-sm text-gray-200">{value || "Not specified"}</dd>
+              </div>
+            ))}
+          </dl>
+          {client.astrologyNotes && (
+            <p className="mt-3 whitespace-pre-wrap rounded-lg bg-black/30 p-3 text-sm text-gray-300">
+              {client.astrologyNotes}
+            </p>
+          )}
+        </section>
+      )}
+      {reading.hasBirthChartPdf && (
+        <div>
+          <button
+            type="button"
+            onClick={downloadBirthChart}
+            disabled={downloading}
+            className="button-link border-purple-700/40 bg-purple-900/30 text-sm text-purple-100 hover:bg-purple-800/40 disabled:opacity-50"
+          >
+            {downloading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Download className="h-4 w-4" />}
+            Download birth chart PDF
+          </button>
+          {downloadError && <p role="alert" className="mt-2 text-xs text-red-300">{downloadError}</p>}
+        </div>
+      )}
 
       {embedUrl && (
         <section className="rounded-xl border border-purple-800/30 bg-black/20 p-4">
@@ -133,28 +178,60 @@ function ReaderPublishedReadingCard({ reading }) {
         </h3>
         {slots.length ? (
           <div className="grid gap-3 md:grid-cols-2">
-            {slots.map((slot, index) => (
-              <article key={slot.id || `${slot.position || "position"}-${index}`} className="rounded-lg border border-purple-800/20 bg-black/30 p-4">
-                <p className="text-[10px] font-semibold uppercase tracking-widest text-purple-300">
-                  Position {index + 1}{slot.position ? `: ${slot.position}` : ""}
-                </p>
-                <h4 className="mt-2 font-semibold text-white">{slot.cardName || "Card not selected"}</h4>
-                <p className="mt-1 text-xs text-gray-400">{slot.reversed ? "Reversed orientation" : "Upright orientation"}</p>
-                {getTarotCardImage(slot.cardName) && (
-                  <div className="mt-3 aspect-[2/3] max-w-40 overflow-hidden rounded-lg border border-amber-700/40">
-                    <img
-                      src={getTarotCardImage(slot.cardName)}
-                      alt={slot.cardName}
-                      className={`h-full w-full object-cover${slot.reversed ? " rotate-180" : ""}`}
-                      loading="lazy"
-                    />
-                  </div>
-                )}
-                <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-gray-300">
-                  {slot.meaning || "No written interpretation provided for this card position."}
-                </p>
-              </article>
-            ))}
+            {slots.map((slot, index) => {
+              const positionDescription = getPositionDescription(payload, slot);
+              const legacyMeaning = removeLegacyPositionDescription(slot.meaning, positionDescription);
+              return (
+                <article key={slot.id || `${slot.position || "position"}-${index}`} className="rounded-lg border border-purple-800/20 bg-black/30 p-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-widest text-purple-300">
+                    {slot.position || `Card ${index + 1}`}
+                  </p>
+                  {positionDescription && (
+                    <p className="mt-1 text-xs text-gray-400">{positionDescription}</p>
+                  )}
+                  <h4 className="mt-2 font-semibold text-white">{slot.cardName || "Card not selected"}</h4>
+                  <p className="mt-1 text-xs text-gray-400">{slot.reversed ? "Reversed orientation" : "Upright orientation"}</p>
+                  {getTarotCardImage(slot.cardName) && (
+                    <div className="mt-3 aspect-[2/3] max-w-40 overflow-hidden rounded-lg border border-amber-700/40">
+                      <img
+                        src={getTarotCardImage(slot.cardName)}
+                        alt={slot.cardName}
+                        className={`h-full w-full object-cover${slot.reversed ? " rotate-180" : ""}`}
+                        loading="lazy"
+                      />
+                    </div>
+                  )}
+                  {slot.cardMeaning || slot.positionMeaning || slot.aiSummary ? (
+                    <>
+                      {slot.cardMeaning && (
+                        <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-gray-300">
+                          {slot.cardMeaning}
+                        </p>
+                      )}
+                      {slot.positionMeaning && (
+                        <p className="mt-2 whitespace-pre-wrap text-sm leading-relaxed text-gray-400">
+                          {slot.positionMeaning}
+                        </p>
+                      )}
+                      {slot.aiSummary && (
+                        <div className="mt-3 border-t border-purple-800/30 pt-3">
+                          <p className="text-[10px] font-semibold uppercase tracking-wide text-amber-300">
+                            GPT card definition
+                          </p>
+                          <p className="mt-1 whitespace-pre-wrap text-sm leading-relaxed text-gray-200">
+                            {slot.aiSummary}
+                          </p>
+                        </div>
+                      )}
+                    </>
+                  ) : (
+                    <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-gray-300">
+                      {legacyMeaning || "No written interpretation provided for this card position."}
+                    </p>
+                  )}
+                </article>
+              );
+            })}
           </div>
         ) : (
           <p className="text-sm text-gray-400">Your reader is preparing the card spread.</p>
@@ -223,6 +300,16 @@ export default function ReadingCard({ reading }) {
           <p className="text-gray-300 leading-relaxed whitespace-pre-wrap">{summary}</p>
         </div>
       ) : <p className="text-gray-500 text-sm">Your reader is preparing the interpretation.</p>}
+
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-purple-800/30 pt-4">
+        <p className="text-sm text-gray-400">Want a deeper reading?</p>
+        <Link
+          to="/offers?service=automated-extended-reading"
+          className="button-link text-sm"
+        >
+          Get an automated extended reading
+        </Link>
+      </div>
     </motion.div>
   );
 }

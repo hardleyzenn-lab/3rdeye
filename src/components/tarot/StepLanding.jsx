@@ -39,7 +39,7 @@ export default function StepLanding({ onNext, onZodiacReading, onYesNo }) {
         <div className="absolute inset-0 bg-gradient-to-r from-red-900 via-red-800 to-purple-900 group-hover:from-red-800 group-hover:via-red-700 group-hover:to-purple-800 transition-all duration-300" />
         <div className="absolute inset-0 border border-red-600/30 rounded-full" />
         <span className="relative z-10 flex items-center justify-center gap-2">
-          ✦ Draw Your Card
+          ✦ Draw Your Cards
         </span>
       </motion.button>
 

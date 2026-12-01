@@ -7,7 +7,8 @@
     "node": ">=22.13"
   },
   "scripts": {
-    "dev": "concurrently -k -n api,web \"npm:serve:api\" \"vite --host 127.0.0.1\"",
+    "dev": "concurrently -k -n api,web \"npm:dev:api\" \"vite --host 127.0.0.1\"",
+    "dev:api": "npm --prefix admin run dev",
     "serve:api": "npm --prefix admin start",
     "build": "vite build",
     "start": "npm run build && npm --prefix admin start",

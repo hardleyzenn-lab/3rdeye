@@ -1,5 +1,6 @@
-import React, { useState, useCallback, useEffect } from "react";
+import React, { useState, useCallback, useEffect, useRef } from "react";
 import { AnimatePresence } from "framer-motion";
+import { useLocation, useNavigate } from "react-router-dom";
 
 import CosmicBackground from "@/components/tarot/CosmicBackground";
 import StickyCTA from "@/components/tarot/StickyCTA";
@@ -38,9 +39,39 @@ const STEPS = {
 
 // Steps where the sticky CTA should be hidden
 const HIDE_CTA_STEPS = new Set([STEPS.ZODIAC]);
+const READING_PROGRESS_KEY = "3rdeye_reading_progress";
+const HOME_HASH = "#home";
+
+function readReadingProgress() {
+  try {
+    const saved = sessionStorage.getItem(READING_PROGRESS_KEY);
+    if (!saved) return null;
+
+    const progress = JSON.parse(saved);
+    if (
+      !progress
+      || progress.version !== 1
+      || !Object.values(STEPS).includes(progress.step)
+      || !progress.userData
+      || typeof progress.userData !== "object"
+      || !Array.isArray(progress.spreadCards)
+    ) {
+      sessionStorage.removeItem(READING_PROGRESS_KEY);
+      return null;
+    }
+
+    return progress;
+  } catch (error) {
+    console.error("Unable to restore saved reading progress.", error);
+    return null;
+  }
+}
 
 export default function Home() {
   const { user, isLoadingAuth } = useAuth();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const wasHomeEntry = useRef(location.hash === HOME_HASH);
   const params = new URLSearchParams(window.location.search);
   const startAtCategory = params.get("start") === "category";
   const [step, setStep] = useState(
@@ -60,10 +91,71 @@ export default function Home() {
   const [profileLoading, setProfileLoading] = useState(true);
   const [profileError, setProfileError] = useState("");
   const [pendingReadingContinue, setPendingReadingContinue] = useState(false);
+  const [progressInitialized, setProgressInitialized] = useState(false);
+  const [progressError, setProgressError] = useState("");
 
   const updateUserData = useCallback((updates) => {
     setUserData((prev) => ({ ...prev, ...updates }));
   }, []);
+
+  const restoreProgress = useCallback((progress) => {
+    setStep(progress.step);
+    setUserData(progress.userData);
+    setInitialCard(progress.initialCard || null);
+    setMysticalMessage(progress.mysticalMessage || "");
+    setSpreadCards(progress.spreadCards);
+    setCategory(progress.category || "");
+    setSubCategory(progress.subCategory || "");
+  }, []);
+
+  useEffect(() => {
+    if (isLoadingAuth || progressInitialized) return;
+
+    const progress = location.hash === HOME_HASH ? null : readReadingProgress();
+    if (progress && progress.userId === (user?.id ?? null)) {
+      restoreProgress(progress);
+    } else if (progress) {
+      sessionStorage.removeItem(READING_PROGRESS_KEY);
+    }
+    setProgressInitialized(true);
+  }, [isLoadingAuth, location.hash, progressInitialized, restoreProgress, user?.id]);
+
+  useEffect(() => {
+    if (location.hash === HOME_HASH) {
+      wasHomeEntry.current = true;
+      setStep(STEPS.LANDING);
+      return;
+    }
+    if (!wasHomeEntry.current || !progressInitialized) return;
+
+    wasHomeEntry.current = false;
+    const progress = readReadingProgress();
+    if (progress && progress.userId === (user?.id ?? null)) {
+      restoreProgress(progress);
+    }
+  }, [location.hash, progressInitialized, restoreProgress, user?.id]);
+
+  useEffect(() => {
+    if (!progressInitialized || step === STEPS.LANDING) return;
+
+    try {
+      sessionStorage.setItem(READING_PROGRESS_KEY, JSON.stringify({
+        version: 1,
+        userId: user?.id ?? null,
+        step,
+        userData,
+        initialCard,
+        mysticalMessage,
+        spreadCards,
+        category,
+        subCategory,
+      }));
+      setProgressError("");
+    } catch (error) {
+      console.error("Unable to save reading progress for browser navigation.", error);
+      setProgressError("Your reading couldn't be saved for browser navigation. Please keep this tab open.");
+    }
+  }, [category, initialCard, mysticalMessage, progressInitialized, spreadCards, step, subCategory, user?.id, userData]);
 
   useEffect(() => {
     if (isLoadingAuth) return undefined;
@@ -113,7 +205,14 @@ export default function Home() {
   };
 
   const handleStartDraw = () => {
-    setUserData((previous) => user ? { ...previous, readingSummary: "" } : {});
+    if (location.hash === HOME_HASH) {
+      wasHomeEntry.current = false;
+      navigate(`${location.pathname}${location.search}`, { replace: true });
+    }
+    setProgressError("");
+    setUserData((previous) => user
+      ? { ...previous, readingSummary: "", readingAiSummary: "" }
+      : {});
     setSpreadCards([]);
     setCategory("");
     setSubCategory("");
@@ -147,15 +246,22 @@ export default function Home() {
     goToStep(STEPS.THREE_CARD);
   };
 
-  const handleSaveReading = (readingSummary) => {
-    setUserData((prev) => ({ ...prev, readingSummary }));
+  const handleReturnHome = () => {
+    if (step !== STEPS.LANDING) {
+      navigate(`${location.pathname}${location.search}${HOME_HASH}`);
+    }
+    goToStep(STEPS.LANDING);
+  };
+
+  const handleSaveReading = (readingSummary, readingAiSummary) => {
+    setUserData((prev) => ({ ...prev, readingSummary, readingAiSummary }));
   };
 
   const handleAnotherReading = () => {
     setCategory("");
     setSubCategory("");
     setSpreadCards([]);
-    setUserData((prev) => ({ ...prev, readingSummary: "" }));
+    setUserData((prev) => ({ ...prev, readingSummary: "", readingAiSummary: "" }));
     goToStep(STEPS.CATEGORY);
   };
 
@@ -219,14 +325,19 @@ export default function Home() {
 
       {/* Sticky CTA — hidden during the full-screen zodiac reading */}
       {showCTA && (
-        <StickyCTA onHome={() => goToStep(STEPS.LANDING)} onDrawCard={handleStartDraw} />
+        <StickyCTA onHome={handleReturnHome} onDrawCard={handleStartDraw} />
       )}
 
       {/* Push content below sticky bar when shown */}
-      <div className={`relative z-10 max-w-lg mx-auto ${showCTA ? "pt-14" : ""}`}>
+      <div className={`relative z-10 max-w-lg mx-auto ${showCTA ? "pt-16" : ""}`}>
         {profileError && (
           <p role="alert" className="mx-5 mb-4 rounded-lg border border-red-800/40 bg-red-950/40 p-3 text-sm text-red-200">
             {profileError}
+          </p>
+        )}
+        {progressError && (
+          <p role="alert" className="mx-5 mb-4 rounded-lg border border-red-800/40 bg-red-950/40 p-3 text-sm text-red-200">
+            {progressError}
           </p>
         )}
         <AnimatePresence mode="wait">
@@ -329,6 +440,7 @@ export default function Home() {
               onSave={handleSaveReading}
               onBack={() => goToStep(STEPS.LOCATION)}
               onRestart={handleAnotherReading}
+              onUpdateBirthDate={() => goToStep(STEPS.READING_FORM)}
             />
           )}
 

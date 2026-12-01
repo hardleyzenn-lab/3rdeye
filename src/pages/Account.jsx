@@ -1,12 +1,19 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useNavigate } from "react-router-dom";
-import { BookOpen, CalendarDays, Clock3, Loader2, LogOut, MapPin, Pencil, Receipt, RefreshCw, Save, Search, Sparkles, UserRound, X } from "lucide-react";
+import { BookOpen, CalendarDays, Clock3, Loader2, LockKeyhole, MapPin, Pencil, Receipt, RefreshCw, Save, Search, Sparkles, UserRound, X } from "lucide-react";
 import CosmicBackground from "@/components/tarot/CosmicBackground";
 import ReadingCard from "@/components/tarot/ReadingCard";
 import { getZodiacSign } from "@/components/tarot/tarotData";
+import LayoutReading from "@/components/tarot/LayoutReading";
+import StickyCTA from "@/components/tarot/StickyCTA";
+import ServiceCatalog from "@/components/checkout/ServiceCatalog";
+import ServiceCodeRedemption from "@/components/checkout/ServiceCodeRedemption";
 import { apiRequest } from "@/api/client";
 import { useAuth } from "@/lib/AuthContext";
 import PasswordInput from "@/components/PasswordInput";
+
+const STANDARD_SPREAD_CARD_COUNTS = [3, 5];
+const TEN_CARD_SPREAD_CARD_COUNTS = [10];
 
 function PersonalDetailsEditor({ profile, onSave, onCancel }) {
   const alreadyConsented = profile?.consent === true || Boolean(profile?.date_of_birth && profile?.location);
@@ -341,7 +348,15 @@ function AccountIdentityEditor({ user, onSave, onCancel }) {
 export default function Account() {
   const { user, isLoadingAuth, logout, updateUser } = useAuth();
   const navigate = useNavigate();
-  const [data, setData] = useState({ profile: null, readings: [], purchases: [], readingQuota: null });
+  const [data, setData] = useState({
+    profile: null,
+    readings: [],
+    purchases: [],
+    readingQuota: null,
+    availableReadingCredits: 0,
+    availableTenCardReadingCredits: 0,
+    unlimitedReadingAccess: false,
+  });
   const [tab, setTab] = useState("readings");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -367,6 +382,11 @@ export default function Account() {
   useEffect(() => {
     if (accountId) loadAccount();
     else if (!isLoadingAuth) setLoading(false);
+    const refreshAccount = () => {
+      if (accountId) loadAccount();
+    };
+    window.addEventListener("service-code-redeemed", refreshAccount);
+    return () => window.removeEventListener("service-code-redeemed", refreshAccount);
   }, [accountId, isLoadingAuth]);
 
   if (isLoadingAuth || loading) {
@@ -393,6 +413,8 @@ export default function Account() {
   ));
   const myReadings = data.readings.filter((reading) => reading.isThreeCardReading);
   const readerReadings = data.readings.filter((reading) => reading.isReaderReading);
+  const canUseExtendedReadings = data.unlimitedReadingAccess || data.availableReadingCredits > 0;
+  const canUseTenCardReadings = data.availableTenCardReadingCredits > 0;
   const birthDate = personalDetails?.date_of_birth
     ? new Date(`${personalDetails.date_of_birth}T00:00:00`)
     : null;
@@ -412,26 +434,44 @@ export default function Account() {
     setEditingDetails(false);
     setProfileNotice("Personal details updated.");
   };
+  const handleExtendedReadingSaved = ({
+    availableReadingCredits,
+    availableTenCardReadingCredits,
+    unlimitedReadingAccess,
+    savedReading,
+  }) => {
+    setData((current) => ({
+      ...current,
+      availableReadingCredits,
+      availableTenCardReadingCredits: availableTenCardReadingCredits ?? current.availableTenCardReadingCredits,
+      unlimitedReadingAccess: unlimitedReadingAccess ?? current.unlimitedReadingAccess,
+      readings: [
+        savedReading,
+        ...current.readings.filter((reading) => reading.paymentOrderId !== savedReading.paymentOrderId),
+      ],
+      purchases: current.purchases.map((purchase) => (
+        purchase.orderId === savedReading.paymentOrderId
+          ? { ...purchase, fulfillmentStatus: "fulfilled", hasReading: true }
+          : purchase
+      )),
+    }));
+  };
 
   return (
     <div className="min-h-screen relative">
       <CosmicBackground />
-      <main className="relative z-10 max-w-2xl mx-auto px-4 py-8">
-        <div className="flex items-start justify-between gap-4 mb-8">
+      <StickyCTA
+        onHome={() => navigate("/")}
+        onDrawCard={() => navigate("/?start=category")}
+        onSignOut={handleLogout}
+      />
+      <main className="relative z-10 max-w-2xl mx-auto px-4 pb-8 pt-20">
+        <div className="mb-8">
           <div>
-            <Link to="/" className="button-link">← 3rdEye</Link>
             <h1 className="text-2xl font-bold text-white mt-3">
               Welcome back{user.username ? `, ${user.username}` : ""}
             </h1>
             <p className="text-gray-400 text-sm mt-1">{user.email}</p>
-          </div>
-          <div className="flex flex-col gap-2 sm:flex-row">
-            <Link to="/?start=category" className="button-link border-purple-700/40 bg-purple-900/30 text-purple-100 hover:bg-purple-800/40">
-              ✦ Draw Your Card
-            </Link>
-            <button onClick={handleLogout} className="button-link border-white/10 bg-white/5 px-4 text-gray-200 hover:bg-white/10">
-              <LogOut className="w-4 h-4" /> Sign out
-            </button>
           </div>
         </div>
 
@@ -441,113 +481,133 @@ export default function Account() {
           </a>
         )}
 
-        <section className="mb-6 rounded-2xl border border-purple-800/30 bg-white/5 p-5">
-          <div className="mb-4 flex items-start justify-between gap-3">
-            <div>
-              <h2 className="text-lg font-semibold text-white">Account details</h2>
-              <p className="mt-1 text-xs text-gray-500">Username and email used to sign in</p>
+        <details className="mb-6 rounded-2xl border border-purple-800/30 bg-white/5 p-5">
+          <summary className="cursor-pointer text-lg font-semibold text-white">
+            Account and Personal Details
+          </summary>
+          <section className="mt-4 border-t border-purple-800/30 pt-4">
+            <div className="mb-4 flex items-start justify-between gap-3">
+              <h2 className="text-base font-semibold text-white">Account details</h2>
+              {!editingAccount && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setAccountNotice("");
+                    setEditingAccount(true);
+                  }}
+                  className="button-link border-purple-700/40 bg-purple-900/30 px-3 text-sm text-purple-100 hover:bg-purple-800/40"
+                >
+                  <Pencil className="h-4 w-4" /> Edit account
+                </button>
+              )}
             </div>
-            {!editingAccount && (
-              <button
-                type="button"
-                onClick={() => {
-                  setAccountNotice("");
-                  setEditingAccount(true);
-                }}
-                className="button-link border-purple-700/40 bg-purple-900/30 px-3 text-sm text-purple-100 hover:bg-purple-800/40"
-              >
-                <Pencil className="h-4 w-4" /> Edit account
-              </button>
+            {accountNotice && !editingAccount && (
+              <p role="status" className="mb-3 text-sm text-green-300">{accountNotice}</p>
             )}
-          </div>
-          {accountNotice && !editingAccount && (
-            <p role="status" className="mb-3 text-sm text-green-300">{accountNotice}</p>
-          )}
-          {editingAccount ? (
-            <AccountIdentityEditor
-              user={user}
-              onSave={(updatedUser) => {
-                updateUser(updatedUser);
-                setEditingAccount(false);
-                setAccountNotice("Account details updated.");
-              }}
-              onCancel={() => setEditingAccount(false)}
-            />
-          ) : (
-            <dl className="grid gap-4 sm:grid-cols-2">
-              <div>
-                <dt className="text-xs text-gray-500">Username</dt>
-                <dd className="mt-1 break-words text-sm text-gray-200">{user.username}</dd>
-              </div>
-              <div>
-                <dt className="text-xs text-gray-500">Email address</dt>
-                <dd className="mt-1 break-words text-sm text-gray-200">{user.email}</dd>
-              </div>
-            </dl>
-          )}
-        </section>
-
-        <section className="mb-6 rounded-2xl border border-purple-800/30 bg-white/5 p-5">
-          <div className="mb-4 flex items-start justify-between gap-3">
-            <div>
-              <h2 className="text-lg font-semibold text-white">Personal details</h2>
-              <p className="mt-1 text-xs text-gray-500">Saved to your account for future readings</p>
-            </div>
-            {!editingDetails && (
-              <button
-                type="button"
-                onClick={() => {
-                  setProfileNotice("");
-                  setEditingDetails(true);
+            {editingAccount ? (
+              <AccountIdentityEditor
+                user={user}
+                onSave={(updatedUser) => {
+                  updateUser(updatedUser);
+                  setEditingAccount(false);
+                  setAccountNotice("Account details updated.");
                 }}
-                className="button-link border-purple-700/40 bg-purple-900/30 px-3 text-sm text-purple-100 hover:bg-purple-800/40"
-              >
-                <Pencil className="h-4 w-4" /> {personalDetails ? "Edit details" : "Add details"}
-              </button>
-            )}
-          </div>
-          {profileNotice && !editingDetails && (
-            <p role="status" className="mb-3 text-sm text-green-300">{profileNotice}</p>
-          )}
-          {editingDetails ? (
-            <PersonalDetailsEditor
-              profile={personalDetails}
-              onSave={handleProfileSave}
-              onCancel={() => setEditingDetails(false)}
-            />
-          ) : personalDetails ? (
-            <dl className="grid gap-4 sm:grid-cols-2">
-              {detailItems.map(({ label, value, icon: Icon }) => (
-                <div key={label} className="flex min-w-0 items-start gap-3">
-                  <Icon className="mt-0.5 h-4 w-4 shrink-0 text-purple-300" />
-                  <div className="min-w-0">
-                    <dt className="text-xs text-gray-500">{label}</dt>
-                    <dd className="mt-1 break-words text-sm text-gray-200">
-                      {value || "Not provided"}
-                    </dd>
-                  </div>
+                onCancel={() => setEditingAccount(false)}
+              />
+            ) : (
+              <dl className="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <dt className="text-xs text-gray-500">Username</dt>
+                  <dd className="mt-1 break-words text-sm text-gray-200">{user.username}</dd>
                 </div>
-              ))}
-            </dl>
-          ) : (
-            <p className="text-sm text-gray-400">
-              Your birth details will appear here after you add them.
-            </p>
-          )}
-        </section>
+                <div>
+                  <dt className="text-xs text-gray-500">Email address</dt>
+                  <dd className="mt-1 break-words text-sm text-gray-200">{user.email}</dd>
+                </div>
+              </dl>
+            )}
+          </section>
+
+          <section className="mt-6 border-t border-purple-800/30 pt-5">
+            <div className="mb-4 flex items-start justify-between gap-3">
+              <div>
+                <h2 className="text-base font-semibold text-white">Personal details</h2>
+                <p className="mt-1 text-xs text-gray-500">Saved to your account for future readings</p>
+              </div>
+              {!editingDetails && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setProfileNotice("");
+                    setEditingDetails(true);
+                  }}
+                  className="button-link border-purple-700/40 bg-purple-900/30 px-3 text-sm text-purple-100 hover:bg-purple-800/40"
+                >
+                  <Pencil className="h-4 w-4" /> {personalDetails ? "Edit details" : "Add details"}
+                </button>
+              )}
+            </div>
+            {profileNotice && !editingDetails && (
+              <p role="status" className="mb-3 text-sm text-green-300">{profileNotice}</p>
+            )}
+            {editingDetails ? (
+              <PersonalDetailsEditor
+                profile={personalDetails}
+                onSave={handleProfileSave}
+                onCancel={() => setEditingDetails(false)}
+              />
+            ) : personalDetails ? (
+              <dl className="grid gap-4 sm:grid-cols-2">
+                {detailItems.map(({ label, value, icon: Icon }) => (
+                  <div key={label} className="flex min-w-0 items-start gap-3">
+                    <Icon className="mt-0.5 h-4 w-4 shrink-0 text-purple-300" />
+                    <div className="min-w-0">
+                      <dt className="text-xs text-gray-500">{label}</dt>
+                      <dd className="mt-1 break-words text-sm text-gray-200">
+                        {value || "Not provided"}
+                      </dd>
+                    </div>
+                  </div>
+                ))}
+              </dl>
+            ) : (
+              <p className="text-sm text-gray-400">
+                Your birth details will appear here after you add them.
+              </p>
+            )}
+          </section>
+        </details>
 
         <div className="flex flex-wrap gap-2 mb-5">
           <button
             onClick={() => setTab("readings")}
             className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm ${tab === "readings" ? "border-purple-500 bg-purple-900/40 text-white" : "border-purple-800/30 text-gray-400"}`}
           >
-            <BookOpen className="w-4 h-4" /> My readings
+            <BookOpen className="w-4 h-4" /> My Free Readings
           </button>
           <button
             onClick={() => setTab("reader-readings")}
             className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm ${tab === "reader-readings" ? "border-purple-500 bg-purple-900/40 text-white" : "border-purple-800/30 text-gray-400"}`}
           >
-            <Sparkles className="w-4 h-4" /> Reader Readings
+            <Sparkles className="w-4 h-4" /> My Readings
+          </button>
+          <button
+            onClick={() => setTab("spreads")}
+            className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm ${tab === "spreads" ? "border-purple-500 bg-purple-900/40 text-white" : "border-purple-800/30 text-gray-400"}`}
+          >
+            {canUseExtendedReadings
+              ? <Sparkles className="w-4 h-4" />
+              : <LockKeyhole className="w-4 h-4" />}
+            Automated Extended Readings
+          </button>
+          <button
+            onClick={() => setTab("ten-card")}
+            className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm ${tab === "ten-card" ? "border-purple-500 bg-purple-900/40 text-white" : "border-purple-800/30 text-gray-400"}`}
+          >
+            {canUseTenCardReadings
+              ? <Sparkles className="w-4 h-4" />
+              : <LockKeyhole className="w-4 h-4" />}
+            10 Card Spread
           </button>
           <button
             onClick={() => setTab("orders")}
@@ -561,6 +621,57 @@ export default function Account() {
         </div>
 
         {error && <p role="alert" className="mb-4 rounded-lg border border-red-800/40 bg-red-950/40 p-3 text-red-200 text-sm">{error}</p>}
+
+        {tab === "spreads" && data.unlimitedReadingAccess && (
+          <p role="status" className="mb-4 rounded-xl border border-green-800/40 bg-green-950/20 px-4 py-3 text-sm text-green-200">
+            Unlimited automated extended readings are enabled for your account.
+          </p>
+        )}
+
+        {tab === "spreads" && (canUseExtendedReadings ? (
+          <LayoutReading
+            cardCounts={STANDARD_SPREAD_CARD_COUNTS}
+            onCreditUsed={handleExtendedReadingSaved}
+          />
+        ) : (
+          <section className="rounded-2xl border border-purple-800/30 bg-white/5 p-8 text-center">
+            <LockKeyhole className="mx-auto h-8 w-8 text-purple-300" />
+            <h2 className="mt-3 text-lg font-semibold text-white">Automated Extended Readings are locked</h2>
+            <p className="mt-2 text-sm text-gray-400">
+              An available reading credit is required to draw an extended spread.
+            </p>
+            <ServiceCodeRedemption
+              serviceId="automated-extended-reading"
+              serviceName="Automated Extended Reading"
+              buttonClassName="button-link border-purple-700/40 bg-purple-900/30 px-5 text-purple-100 hover:bg-purple-800/40"
+              containerClassName="mt-5 flex flex-col items-center"
+            />
+          </section>
+        ))}
+
+        {tab === "ten-card" && (canUseTenCardReadings ? (
+          <LayoutReading
+            cardCounts={TEN_CARD_SPREAD_CARD_COUNTS}
+            heading="10 Card Spread"
+            onCreditUsed={handleExtendedReadingSaved}
+          />
+        ) : (
+          <section className="rounded-2xl border border-purple-800/30 bg-white/5 p-8 text-center">
+            <LockKeyhole className="mx-auto h-8 w-8 text-purple-300" />
+            <h2 className="mt-3 text-lg font-semibold text-white">10 Card Spread is locked</h2>
+            <p className="mt-2 text-sm text-gray-400">
+              A separate 10-card reading credit is required to draw this spread.
+            </p>
+            <div className="mt-5">
+              <ServiceCatalog
+                serviceId="automated-extended-reading"
+                readingCreditType="ten_card"
+                checkoutButtonOnly
+                checkoutButtonLabel="Purchase 10-card credit"
+              />
+            </div>
+          </section>
+        ))}
 
         {tab === "readings" && data.readingQuota && (
           <p role="status" className="mb-4 rounded-xl border border-purple-800/30 bg-white/5 px-4 py-3 text-sm text-gray-300">
@@ -598,33 +709,64 @@ export default function Account() {
         )}
 
         {tab === "orders" && (
-          data.purchases.length ? (
-            <div className="flex flex-col gap-3">
-              {data.purchases.map((purchase) => (
-                <article key={purchase.orderId} className="rounded-2xl border border-purple-800/30 bg-white/5 p-4">
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <h2 className="text-white font-semibold">{purchase.serviceName}</h2>
-                      <p className="text-gray-500 text-xs mt-1">Order {purchase.orderId}</p>
-                    </div>
-                    <p className="text-amber-300 font-bold">${Number(purchase.amount).toFixed(2)} {purchase.currency}</p>
+          <div className="flex flex-col gap-8">
+            <section>
+              <h2 className="mb-4 text-lg font-semibold text-white">My orders</h2>
+              {data.purchases.length ? (
+                <div className="flex flex-col gap-3">
+                  {data.purchases.map((purchase) => (
+                    <article key={purchase.orderId} className="rounded-2xl border border-purple-800/30 bg-white/5 p-4">
+                      <div className="flex items-start justify-between gap-3">
+                        <div>
+                          <h3 className="text-white font-semibold">{purchase.serviceName}</h3>
+                          <p className="text-gray-500 text-xs mt-1">Order {purchase.orderId}</p>
+                        </div>
+                        <p className="text-amber-300 font-bold">
+                          {purchase.subscriptionId
+                            ? "Included"
+                            : `$${Number(purchase.amount).toFixed(2)} ${purchase.currency}`}
+                        </p>
+                      </div>
+                      <div className="flex flex-wrap gap-2 mt-3 text-xs">
+                        <span className="rounded-full border border-green-800/50 bg-green-950/30 px-2.5 py-1 text-green-300">Payment confirmed</span>
+                        <span className="rounded-full border border-purple-800/40 px-2.5 py-1 text-gray-300">
+                          Fulfillment: {purchase.fulfillmentStatus.replace("_", " ")}
+                        </span>
+                        {purchase.subscriptionId && purchase.expiresAt && (
+                          <span className="rounded-full border border-amber-800/40 px-2.5 py-1 text-amber-200">
+                            Credit expires {new Date(purchase.expiresAt).toLocaleDateString()}
+                          </span>
+                        )}
+                        {purchase.hasReading && <span className="rounded-full border border-blue-800/40 px-2.5 py-1 text-blue-300">Reading published</span>}
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              ) : (
+                <div className="rounded-2xl border border-purple-800/30 bg-white/5 p-8 text-center">
+                  <p className="text-gray-300">No purchases yet.</p>
+                </div>
+              )}
+            </section>
+
+            <section>
+              <h2 className="mb-1 text-lg font-semibold text-white">Available services</h2>
+              <p className="mb-4 text-sm text-gray-400">Choose a service or subscription.</p>
+              <div className="mb-5 rounded-2xl border border-purple-800/30 bg-white/5 p-5">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="font-semibold text-white">🔮 Another Reading</h3>
+                    <p className="mt-1 text-xs text-gray-400">Draw again for new guidance</p>
                   </div>
-                  <div className="flex flex-wrap gap-2 mt-3 text-xs">
-                    <span className="rounded-full border border-green-800/50 bg-green-950/30 px-2.5 py-1 text-green-300">Payment confirmed</span>
-                    <span className="rounded-full border border-purple-800/40 px-2.5 py-1 text-gray-300">
-                      Fulfillment: {purchase.fulfillmentStatus.replace("_", " ")}
-                    </span>
-                    {purchase.hasReading && <span className="rounded-full border border-blue-800/40 px-2.5 py-1 text-blue-300">Reading published</span>}
-                  </div>
-                </article>
-              ))}
-            </div>
-          ) : (
-            <div className="rounded-2xl border border-purple-800/30 bg-white/5 p-8 text-center">
-              <p className="text-gray-300">No purchases yet.</p>
-              <Link to="/offers" className="button-link mt-4">Browse services</Link>
-            </div>
-          )
+                  <span className="font-bold text-green-400">Free</span>
+                </div>
+                <Link to="/?start=category" className="button-link mt-4">
+                  Start another reading
+                </Link>
+              </div>
+              <ServiceCatalog />
+            </section>
+          </div>
         )}
       </main>
     </div>
