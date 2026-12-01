@@ -88,8 +88,12 @@ function validateDestination(value) {
 
 async function main() {
   const destination = process.argv[2];
+  const skipConflictingAccounts = process.argv[3] === "--skip-conflicts";
+  if (process.argv.length > 4 || (process.argv[3] && !skipConflictingAccounts)) {
+    throw new Error("The only supported option is --skip-conflicts.");
+  }
   if (!destination) {
-    throw new Error("Usage: npm --prefix admin run import:demo-data -- https://threerdeye-m6wp.onrender.com");
+    throw new Error("Usage: npm --prefix admin run import:demo-data -- https://threerdeye-m6wp.onrender.com [--skip-conflicts]");
   }
 
   const secret = process.env.DATA_IMPORT_SECRET;
@@ -100,6 +104,7 @@ async function main() {
   const databasePath = path.resolve(adminDirectory, "../data/extended-reading.sqlite");
   const payload = readLocalData(databasePath);
   if (payload.users.length === 0) throw new Error("No client accounts were found in the local demo database.");
+  payload.skipConflictingAccounts = skipConflictingAccounts;
 
   const serialized = JSON.stringify(payload);
   const response = await fetch(validateDestination(destination), {

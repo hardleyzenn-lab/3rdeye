@@ -722,7 +722,9 @@ function createApplication({
     express.json({ limit: "50mb" }),
     (req, res) => {
       try {
-        const imported = mergeClientData(db, req.body);
+        const imported = mergeClientData(db, req.body, {
+          skipConflictingAccounts: req.body?.skipConflictingAccounts === true
+        });
         res.status(201).json({ imported });
       } catch (error) {
         if (error instanceof DataImportError) {

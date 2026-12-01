@@ -222,7 +222,7 @@ function validatePayload(payload) {
   }
 }
 
-export function mergeClientData(db, payload) {
+export function mergeClientData(db, payload, { skipConflictingAccounts = false } = {}) {
   validatePayload(payload);
 
   const merge = db.transaction(() => {
@@ -233,6 +233,7 @@ export function mergeClientData(db, payload) {
     const imported = {
       accounts: 0,
       matchedAccounts: 0,
+      skippedAccounts: 0,
       paymentOrders: 0,
       readings: 0,
       threeCardReadings: 0,
@@ -240,6 +241,7 @@ export function mergeClientData(db, payload) {
       attachments: 0
     };
     const accountIds = new Map();
+    const skippedAccountIds = new Set();
     const selectUsername = db.prepare("SELECT id, email, role FROM users WHERE username = ? COLLATE NOCASE");
     const selectEmail = db.prepare("SELECT id, username, role FROM users WHERE email = ? COLLATE NOCASE");
     const insertUser = db.prepare(`
@@ -258,7 +260,12 @@ export function mergeClientData(db, payload) {
           || byUsername.role !== "client"
           || byEmail.role !== "client"
         ) {
-          throw new DataImportError("An account username or email conflicts with an existing live account.", 409);
+          if (!skipConflictingAccounts) {
+            throw new DataImportError("An account username or email conflicts with an existing live account.", 409);
+          }
+          skippedAccountIds.add(user.id);
+          imported.skippedAccounts += 1;
+          continue;
         }
         accountIds.set(user.id, byUsername.id);
         imported.matchedAccounts += 1;
@@ -267,6 +274,10 @@ export function mergeClientData(db, payload) {
         accountIds.set(user.id, Number(result.lastInsertRowid));
         imported.accounts += 1;
       }
+    }
+
+    if (imported.accounts + imported.matchedAccounts === 0) {
+      throw new DataImportError("All imported accounts conflict with existing live accounts.", 409);
     }
 
     const orderIds = new Map();
@@ -284,6 +295,7 @@ export function mergeClientData(db, payload) {
     `);
 
     for (const order of payload.payment_orders) {
+      if (skippedAccountIds.has(order.account_id)) continue;
       const accountId = accountIds.get(order.account_id);
       const byOrderId = selectOrder.get(order.paypal_order_id);
       if (byOrderId) {
@@ -337,6 +349,7 @@ export function mergeClientData(db, payload) {
       VALUES (?, ?, ?, ?, ?, ?)
     `);
     for (const reading of payload.readings) {
+      if (skippedAccountIds.has(reading.account_id)) continue;
       const accountId = accountIds.get(reading.account_id);
       const paymentOrderId = orderIds.get(reading.payment_order_id);
       const existing = selectReading.get(paymentOrderId);
@@ -364,6 +377,7 @@ export function mergeClientData(db, payload) {
       VALUES (?, ?, ?)
     `);
     for (const reading of payload.three_card_readings) {
+      if (skippedAccountIds.has(reading.account_id)) continue;
       insertThreeCardReading.run(
         accountIds.get(reading.account_id),
         reading.payload,
@@ -380,6 +394,7 @@ export function mergeClientData(db, payload) {
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `);
     for (const profile of payload.reading_profiles) {
+      if (skippedAccountIds.has(profile.account_id)) continue;
       const accountId = accountIds.get(profile.account_id);
       if (selectProfile.get(accountId)) continue;
       insertProfile.run(
@@ -406,6 +421,7 @@ export function mergeClientData(db, payload) {
     `);
     for (const attachment of payload.reading_attachments) {
       const readingId = readingIds.get(attachment.reading_id);
+      if (readingId === undefined) continue;
       if (selectAttachment.get(readingId)) continue;
       insertAttachment.run(
         readingId,

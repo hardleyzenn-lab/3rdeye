@@ -40,9 +40,9 @@ The one-time import transfers client accounts and their payment orders, publishe
 1. Back up anything currently in the live app. A Free Render service has ephemeral storage; deploying or restarting it may erase the live database, and imported data is not durable.
 2. Deploy the importer code to the Render service, then create a random 64-character hexadecimal secret locally with `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`.
 3. Set that value as `DATA_IMPORT_SECRET` in the Render service environment and in the local, untracked `admin\.env` file. Do not send the secret or database file in chat or commit either one.
-4. From the repository root, run `npm --prefix admin run import:demo-data -- https://threerdeye-m6wp.onrender.com`. The script reads the local database read-only and sends only the selected client data directly to that HTTPS service.
+4. From the repository root, run `npm --prefix admin run import:demo-data -- https://threerdeye-m6wp.onrender.com`. The script reads the local database read-only and sends only the selected client data directly to that HTTPS service. If a client username or email conflicts with a live account and that client should be left out, add `--skip-conflicts`; that client's related records are skipped too, while the rest are imported.
 5. Confirm the returned counts. Do not redeploy or restart afterward if you need the temporary Free-tier copy; it may be lost at any restart or redeploy.
-If an imported client's username or email belongs to an existing live account, the entire import is rejected rather than attaching the client to the admin or changing the live account's role. Existing client accounts and credentials are preserved.
+By default, if an imported client's username or email belongs to an existing live account, the entire import is rejected rather than attaching the client to the admin or changing the live account's role. With `--skip-conflicts`, conflicting client accounts and their associated records are left out; existing live accounts and credentials are preserved.
 
 CLIENT FLOW
 

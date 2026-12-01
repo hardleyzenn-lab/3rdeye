@@ -706,6 +706,144 @@ test("the data importer rejects a client whose email belongs to the live admin a
     db.prepare("SELECT COUNT(*) AS count FROM payment_orders WHERE paypal_order_id = 'CONVERTED-CLIENT-ORDER'").get().count,
     0
   );
+
+  const allConflicts = await request("/api/admin/data-import", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${secret}` },
+    body: { ...payload, skipConflictingAccounts: true }
+  });
+  assert.equal(allConflicts.response.status, 409);
+  assert.match(allConflicts.data.error, /All imported accounts conflict/);
+  assert.equal(db.prepare("SELECT COUNT(*) AS count FROM data_import_guard").get().count, 0);
+});
+
+test("the data importer can skip conflicting clients and their associated records", async (t) => {
+  const secret = "c".repeat(64);
+  const { db, request } = await createHarness(t, {
+    dataImportSecret: secret,
+    nodeEnv: "production"
+  });
+  const adminHash = await hashPassword("Admin#12345678");
+  db.prepare(`
+    INSERT INTO users (username, email, password_hash, role)
+    VALUES ('demo', 'shared@example.com', ?, 'admin')
+  `).run(adminHash);
+
+  const passwordHash = await hashPassword("Client#12");
+  const timestamp = "2024-01-01 00:00:00";
+  const pdfData = Buffer.from("%PDF-test").toString("base64");
+  const payload = {
+    version: 1,
+    skipConflictingAccounts: true,
+    users: [
+      {
+        id: 8,
+        username: "conflictedclient",
+        email: "shared@example.com",
+        password_hash: passwordHash,
+        role: "client",
+        created_at: timestamp
+      },
+      {
+        id: 9,
+        username: "retainedclient",
+        email: "retained@example.com",
+        password_hash: passwordHash,
+        role: "client",
+        created_at: timestamp
+      }
+    ],
+    payment_orders: [8, 9].map((accountId) => ({
+      paypal_order_id: `CLIENT-${accountId}-ORDER`,
+      capture_id: null,
+      status: "COMPLETED",
+      amount: "7.77",
+      currency: "USD",
+      source: "paypal",
+      service_id: "automated-extended-reading",
+      fulfillment_status: "fulfilled",
+      account_id: accountId,
+      created_at: timestamp,
+      completed_at: timestamp
+    })),
+    readings: [8, 9].map((accountId) => ({
+      id: accountId,
+      account_id: accountId,
+      payment_order_id: `CLIENT-${accountId}-ORDER`,
+      title: `Reading ${accountId}`,
+      payload: JSON.stringify({ meta: { title: `Reading ${accountId}` } }),
+      created_at: timestamp,
+      updated_at: timestamp
+    })),
+    three_card_readings: [8, 9].map((accountId) => ({
+      id: accountId,
+      account_id: accountId,
+      payload: JSON.stringify({ cards: [] }),
+      created_at: timestamp
+    })),
+    reading_profiles: [8, 9].map((accountId) => ({
+      account_id: accountId,
+      date_of_birth: "2000-01-01",
+      full_birth_name: "",
+      married_name: "",
+      birth_time: "Unknown",
+      location: "Test City",
+      location_id: "test-city",
+      location_latitude: 0,
+      location_longitude: 0,
+      consent: 1,
+      updated_at: timestamp
+    })),
+    reading_attachments: [8, 9].map((readingId) => ({
+      reading_id: readingId,
+      filename: `reading-${readingId}.pdf`,
+      content_type: "application/pdf",
+      data: pdfData,
+      size_bytes: Buffer.from(pdfData, "base64").length,
+      updated_at: timestamp
+    }))
+  };
+
+  const result = await request("/api/admin/data-import", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${secret}` },
+    body: payload
+  });
+
+  assert.equal(result.response.status, 201);
+  assert.deepEqual(result.data.imported, {
+    accounts: 1,
+    matchedAccounts: 0,
+    skippedAccounts: 1,
+    paymentOrders: 1,
+    readings: 1,
+    threeCardReadings: 1,
+    profiles: 1,
+    attachments: 1
+  });
+  assert.equal(
+    db.prepare("SELECT role FROM users WHERE username = 'demo'").get().role,
+    "admin"
+  );
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM users WHERE username = 'retainedclient' AND role = 'client'").get().count,
+    1
+  );
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM users WHERE username = 'conflictedclient'").get().count,
+    0
+  );
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM payment_orders WHERE paypal_order_id = 'CLIENT-8-ORDER'").get().count,
+    0
+  );
+  assert.equal(
+    db.prepare("SELECT COUNT(*) AS count FROM readings WHERE payment_order_id = 'CLIENT-8-ORDER'").get().count,
+    0
+  );
+  assert.equal(db.prepare("SELECT COUNT(*) AS count FROM three_card_readings").get().count, 1);
+  assert.equal(db.prepare("SELECT COUNT(*) AS count FROM reading_profiles").get().count, 1);
+  assert.equal(db.prepare("SELECT COUNT(*) AS count FROM reading_attachments").get().count, 1);
 });
 
 test("a client demo account can use the login gateway", async (t) => {
