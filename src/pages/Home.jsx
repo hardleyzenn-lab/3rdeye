@@ -187,7 +187,7 @@ export default function Home() {
       })
       .catch((error) => {
         if (active && error.status !== 404) {
-          setProfileError("We couldn't load your saved details. Please enter them for this reading.");
+          console.error("Unable to load saved reading details.", error);
         }
       })
       .finally(() => {

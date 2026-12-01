@@ -99,7 +99,7 @@ export default function StepLanding({ onNext, onZodiacReading, onYesNo }) {
       </button>
       <button
         type="button"
-        onClick={() => navigate("/login")}
+        onClick={() => navigate("/login?mode=signup")}
         className="button-link mt-2 w-full max-w-xs"
       >
         New here? Create an account →
